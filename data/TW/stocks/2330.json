@@ -2,7 +2,7 @@
   "metadata": {
     "ticker": "2330",
     "market": "TW",
-    "ts": "2026-12-01T10:19:15.258560"
+    "ts": "2026-12-02T17:09:45.377570"
   },
   "financials": {
     "annual": {
@@ -124,34 +124,6 @@
           "2024-12-31T00:00:00.000": 1322053000000.0,
           "2023-12-31T00:00:00.000": 921465600000.0,
           "2022-12-31T00:00:00.000": 1121278900000.0,
-          "2021-12-31T00:00:00.000": null
-        },
-        "Diluted Average Shares": {
-          "2025-12-31T00:00:00.000": 25930600000.0,
-          "2024-12-31T00:00:00.000": 25929645000.0,
-          "2023-12-31T00:00:00.000": 25929267000.0,
-          "2022-12-31T00:00:00.000": 25929190000.0,
-          "2021-12-31T00:00:00.000": null
-        },
-        "Basic Average Shares": {
-          "2025-12-31T00:00:00.000": 25928300000.0,
-          "2024-12-31T00:00:00.000": 25927556000.0,
-          "2023-12-31T00:00:00.000": 25929223000.0,
-          "2022-12-31T00:00:00.000": 25929190000.0,
-          "2021-12-31T00:00:00.000": null
-        },
-        "Diluted EPS": {
-          "2025-12-31T00:00:00.000": 65.47,
-          "2024-12-31T00:00:00.000": 45.25,
-          "2023-12-31T00:00:00.000": 32.34,
-          "2022-12-31T00:00:00.000": 39.2,
-          "2021-12-31T00:00:00.000": null
-        },
-        "Basic EPS": {
-          "2025-12-31T00:00:00.000": 65.47,
-          "2024-12-31T00:00:00.000": 45.25,
-          "2023-12-31T00:00:00.000": 32.34,
-          "2022-12-31T00:00:00.000": 39.2,
           "2021-12-31T00:00:00.000": null
         },
         "Diluted NI Availto Com Stockholders": {
@@ -1183,38 +1155,6 @@
           "2026-03-31T00:00:00.000": 658966142000.0,
           "2025-12-31T00:00:00.000": 564902436000.0,
           "2025-09-30T00:00:00.000": 500684818000.0,
-          "2025-06-30T00:00:00.000": null
-        },
-        "Diluted Average Shares": {
-          "2026-09-30T00:00:00.000": 25931952000.0,
-          "2026-06-30T00:00:00.000": 25931771000.0,
-          "2026-03-31T00:00:00.000": 25931285000.0,
-          "2025-12-31T00:00:00.000": 25931000000.0,
-          "2025-09-30T00:00:00.000": 25930043000.0,
-          "2025-06-30T00:00:00.000": null
-        },
-        "Basic Average Shares": {
-          "2026-09-30T00:00:00.000": 25930729000.0,
-          "2026-06-30T00:00:00.000": 25930549000.0,
-          "2026-03-31T00:00:00.000": 25929767000.0,
-          "2025-12-31T00:00:00.000": 25931000000.0,
-          "2025-09-30T00:00:00.000": 25928614000.0,
-          "2025-06-30T00:00:00.000": null
-        },
-        "Diluted EPS": {
-          "2026-09-30T00:00:00.000": 29.43,
-          "2026-06-30T00:00:00.000": 27.25,
-          "2026-03-31T00:00:00.000": 22.08,
-          "2025-12-31T00:00:00.000": 19.5,
-          "2025-09-30T00:00:00.000": null,
-          "2025-06-30T00:00:00.000": 15.36
-        },
-        "Basic EPS": {
-          "2026-09-30T00:00:00.000": 29.43,
-          "2026-06-30T00:00:00.000": 27.25,
-          "2026-03-31T00:00:00.000": 22.08,
-          "2025-12-31T00:00:00.000": 19.5,
-          "2025-09-30T00:00:00.000": 17.44,
           "2025-06-30T00:00:00.000": null
         },
         "Diluted NI Availto Com Stockholders": {
@@ -27294,23 +27234,9 @@
       {
         "date": "2026-12-01",
         "stock_id": "2330",
-        "buy": 25022879,
-        "name": "Foreign_Investor",
-        "sell": 26172254
-      },
-      {
-        "date": "2026-12-01",
-        "stock_id": "2330",
         "buy": 0,
         "name": "Foreign_Dealer_Self",
         "sell": 0
-      },
-      {
-        "date": "2026-12-01",
-        "stock_id": "2330",
-        "buy": 488759,
-        "name": "Investment_Trust",
-        "sell": 1057536
       },
       {
         "date": "2026-12-01",
@@ -27325,6 +27251,55 @@
         "buy": 207482,
         "name": "Dealer_Hedging",
         "sell": 171578
+      },
+      {
+        "date": "2026-12-01",
+        "stock_id": "2330",
+        "buy": 25605879,
+        "name": "Foreign_Investor",
+        "sell": 26755254
+      },
+      {
+        "date": "2026-12-01",
+        "stock_id": "2330",
+        "buy": 582759,
+        "name": "Investment_Trust",
+        "sell": 1073546
+      },
+      {
+        "date": "2026-12-02",
+        "stock_id": "2330",
+        "buy": 0,
+        "name": "Foreign_Dealer_Self",
+        "sell": 0
+      },
+      {
+        "date": "2026-12-02",
+        "stock_id": "2330",
+        "buy": 352000,
+        "name": "Dealer_self",
+        "sell": 497000
+      },
+      {
+        "date": "2026-12-02",
+        "stock_id": "2330",
+        "buy": 224775,
+        "name": "Dealer_Hedging",
+        "sell": 482066
+      },
+      {
+        "date": "2026-12-02",
+        "stock_id": "2330",
+        "buy": 20464759,
+        "name": "Foreign_Investor",
+        "sell": 14292333
+      },
+      {
+        "date": "2026-12-02",
+        "stock_id": "2330",
+        "buy": 164613,
+        "name": "Investment_Trust",
+        "sell": 512408
       }
     ],
     "margin_trading": [],
@@ -27332,458 +27307,30 @@
   },
   "news": [
     {
-      "id": "49e8c1f8-2608-30b0-83d2-70e0a0f0b51c",
+      "id": "b6e4c373-51c6-3f32-88c3-ddfe56d5c8af",
       "content": {
-        "id": "49e8c1f8-2608-30b0-83d2-70e0a0f0b51c",
+        "id": "b6e4c373-51c6-3f32-88c3-ddfe56d5c8af",
         "contentType": "STORY",
-        "title": "Market Chatter: Update: Amazon Prepares to Sell AI Chips to Outside Customers",
+        "title": "Not Anthropic. Not SpaceX. The Real Winners of the Artificial Intelligence (AI) IPO Wave Are These 3 Stocks.",
         "description": null,
-        "summary": "(Updates with Amazon's response in the fourth paragraph.) Amazon.com (AMZN) is preparing to expan",
-        "pubDate": "2026-12-01T09:12:45Z",
-        "displayTime": "2026-12-01T09:12:45Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": null,
-        "provider": {
-          "displayName": "MT Newswires",
-          "url": "https://www.mtnewswires.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-amazon-prepares-sell-091245252.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-amazon-prepares-sell-091245252.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": true
-          },
-          "stockTickers": [
-            {
-              "symbol": "AMZN"
-            },
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "TSM"
-            },
-            {
-              "symbol": "ANT"
-            },
-            {
-              "symbol": "OPAI.PVT"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "5704f195-6a0f-3e61-9a11-f5ad0d3cdaba",
-      "content": {
-        "id": "5704f195-6a0f-3e61-9a11-f5ad0d3cdaba",
-        "contentType": "STORY",
-        "title": "Warning for TSMC: SemiAnalysis Sees “Order Cancellations and Freezes” After a US Rule on Chinese Chip Designers",
-        "description": null,
-        "summary": "Key TakeawaysSemiAnalysis says a Nov. 19 US rule on Chinese chip designers is already causing “order cancellations and freezes.",
-        "pubDate": "2026-12-01T03:08:01Z",
-        "displayTime": "2026-12-01T03:08:01Z",
+        "summary": "Much of the money raised by the recent AI IPOs will trickle down to these companies.",
+        "pubDate": "2026-12-02T16:34:02Z",
+        "displayTime": "2026-12-02T16:34:02Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/fafa3c989f1875e372ba170f48968a31",
-          "originalWidth": 1280,
-          "originalHeight": 720,
+          "originalUrl": "https://media.zenfs.com/en/motleyfool.com/308454f59c29f4f261189d8ef723e624.png",
+          "originalWidth": 1285,
+          "originalHeight": 734,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/tikr_258/fafa3c989f1875e372ba170f48968a31",
-              "width": 1280,
-              "height": 720,
+              "url": "https://media.zenfs.com/en/motleyfool.com/308454f59c29f4f261189d8ef723e624.png",
+              "width": 1285,
+              "height": 734,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/cb14a3e1d27f033d3dc579828cd9b17aac4b3872ae80ff0556a4ea2e531cf1e3/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Ffafa3c989f1875e372ba170f48968a31",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "TIKR",
-          "url": "https://www.tikr.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/warning-for-tsmc-semianalysis-sees-order-cancellations-and-freezes-after-a-us-rule-on-chinese-chip-designers?ref=yahoofinance&tlnk=yf-261130-53886x73"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/articles/warning-tsmc-semianalysis-sees-order-030801482.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "TSM"
-            },
-            {
-              "symbol": "BABA"
-            },
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "005930.KS"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "fc50dc2c-7ccc-30f9-a2f7-f23a3c50e603",
-      "content": {
-        "id": "fc50dc2c-7ccc-30f9-a2f7-f23a3c50e603",
-        "contentType": "STORY",
-        "title": "Seagate (STX) Is Giving Investors Another Reason to Cheer",
-        "description": null,
-        "summary": "Seagate Technology Holdings (NASDAQ:STX) is one of the 10 Stocks Delivering Eye-Popping Gains. Seagate Technology grew its share price by 10.58 percent on Monday to end at $563.59 apiece, as investor sentiment was bolstered by its addition to Morgan Stanley’s buy list. In a market note on the same day, Morgan Stanley added 10 companies […]",
-        "pubDate": "2026-12-01T02:23:33Z",
-        "displayTime": "2026-12-01T02:23:33Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/insidermonkey.com/3056323f330665cf458bcbe4dd30a2f1.jpg",
-          "originalWidth": 1920,
-          "originalHeight": 1280,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/insidermonkey.com/3056323f330665cf458bcbe4dd30a2f1.jpg",
-              "width": 1920,
-              "height": 1280,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/cba71599af32e77a09fd8c73d9ab51f1ae430066bd89feb10ce5fe582a4bb342/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F3056323f330665cf458bcbe4dd30a2f1.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Insider Monkey",
-          "url": "http://www.insidermonkey.com"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-stx-giving-investors-another-022333123.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-stx-giving-investors-another-022333123.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "STX"
-            },
-            {
-              "symbol": "AVGO"
-            },
-            {
-              "symbol": "TSM"
-            },
-            {
-              "symbol": "ASML"
-            },
-            {
-              "symbol": "BE"
-            },
-            {
-              "symbol": "HUT"
-            },
-            {
-              "symbol": "GEV"
-            },
-            {
-              "symbol": "LRCX"
-            },
-            {
-              "symbol": "GOOGN"
-            },
-            {
-              "symbol": "LOW"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "1f8adeaa-f1be-375a-b186-20b2ef6dc1b0",
-      "content": {
-        "id": "1f8adeaa-f1be-375a-b186-20b2ef6dc1b0",
-        "contentType": "STORY",
-        "title": "Taiwan Semiconductor Manufacturing (TSM) is Officially the #6 Stock Among Hedge Funds",
-        "description": null,
-        "summary": "We just published our quarterly rankings of the 30 Most Popular Stocks Among Hedge Funds and Taiwan Semiconductor Manufacturing Company Limited (TSM) ranks #6. Crushing the stock market consistently is the ultimate challenge in investing. While passive investing simply mirrors the broader market, settling for index funds guarantees average, middle-of-the-pack returns. Spotting generational businesses before […]",
-        "pubDate": "2026-11-30T22:40:53Z",
-        "displayTime": "2026-11-30T22:40:53Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/insidermonkey.com/8e0b8358d7dfe085f2ad179f75d96a7d.jpg",
-          "originalWidth": 2622,
-          "originalHeight": 1748,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/insidermonkey.com/8e0b8358d7dfe085f2ad179f75d96a7d.jpg",
-              "width": 2622,
-              "height": 1748,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/b77e9ab7ef17606307a8c7b145faefa93702da7b995843530535734730f5f5b3/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F8e0b8358d7dfe085f2ad179f75d96a7d.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Insider Monkey",
-          "url": "http://www.insidermonkey.com"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-officially-224053160.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-officially-224053160.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "TSM"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2564755b-36a6-31b2-8eec-d4f2cc8e7d81",
-      "content": {
-        "id": "2564755b-36a6-31b2-8eec-d4f2cc8e7d81",
-        "contentType": "STORY",
-        "title": "Gavin Baker Says Fast Memory Expansion Would Be “Terrible.” Micron’s Capex Is Expected to Rise 78%",
-        "description": null,
-        "summary": "Key TakeawaysAtreides Management’s Gavin Baker said a quick 300% to 400% capacity expansion at chipmakers like Micron and TSMC would be bad news, since shortages keep AI from overbuilding. Analysts expect Micron’s capital spending to rise 78% to $54.",
-        "pubDate": "2026-11-30T22:10:20Z",
-        "displayTime": "2026-11-30T22:10:20Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/59270de0062bfecb89627d28278bd1be",
-          "originalWidth": 1280,
-          "originalHeight": 720,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/tikr_258/59270de0062bfecb89627d28278bd1be",
-              "width": 1280,
-              "height": 720,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/17d8e97e4eb7430c27c87945c36c5676454bfc4706e1d6c5d938df5af881defa/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F59270de0062bfecb89627d28278bd1be",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "TIKR",
-          "url": "https://www.tikr.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/gavin-baker-says-fast-memory-expansion-would-be-terrible-microns-capex-is-expected-to-rise-78?ref=yahoofinance&tlnk=yf-261130-4xpx5jmr"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/gavin-baker-says-fast-memory-221020529.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "MU"
-            },
-            {
-              "symbol": "TSM"
-            },
-            {
-              "symbol": "ASML"
-            },
-            {
-              "symbol": "LRCX"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "4f24afa9-d27d-3d90-966a-1d328e30c957",
-      "content": {
-        "id": "4f24afa9-d27d-3d90-966a-1d328e30c957",
-        "contentType": "STORY",
-        "title": "Stock Picks That Billionaires Love",
-        "description": null,
-        "summary": "Billionaire investors are scooping up tech stocks, whether they're on sale or riding the AI wave.",
-        "pubDate": "2026-11-30T21:53:02Z",
-        "displayTime": "2026-11-30T21:53:02Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/kiplinger_425/3cc46a32b63974c1d32a1dff3a5abe73.jpg",
-          "originalWidth": 1920,
-          "originalHeight": 1203,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/kiplinger_425/3cc46a32b63974c1d32a1dff3a5abe73.jpg",
-              "width": 1920,
-              "height": 1203,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/4ddebf084a4d08d72a13b0ef56d6b3e13414f517642d2e728053eb73021ec630/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkiplinger_425%2F3cc46a32b63974c1d32a1dff3a5abe73.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Kiplinger",
-          "url": "https://www.kiplinger.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.kiplinger.com/investing/stocks/stocks-to-buy/604302/stock-picks-that-billionaires-love"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-picks-billionaires-love-204941647.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "AMZN"
-            },
-            {
-              "symbol": "MU"
-            },
-            {
-              "symbol": "MSFT"
-            },
-            {
-              "symbol": "TSM"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "15a0c13b-96b6-398b-ace8-4ac4a5bec178",
-      "content": {
-        "id": "15a0c13b-96b6-398b-ace8-4ac4a5bec178",
-        "contentType": "STORY",
-        "title": "Amazon’s new AI chip plan won’t derail Nvidia stock anytime soon",
-        "description": null,
-        "summary": "The real threat may arrive much later.",
-        "pubDate": "2026-11-30T21:23:00Z",
-        "displayTime": "2026-11-30T21:23:00Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/thestreet_881/eb5ad7bc9477b5e45096f26c86a95ebe.jpg",
-          "originalWidth": 3840,
-          "originalHeight": 2560,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/thestreet_881/eb5ad7bc9477b5e45096f26c86a95ebe.jpg",
-              "width": 3840,
-              "height": 2560,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/88f92fdede16a85b74cf8dc8ba5a32d28d14ebbf205ee58d0d94160c91ee66e6/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2Feb5ad7bc9477b5e45096f26c86a95ebe.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "TheStreet",
-          "url": "https://www.thestreet.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.thestreet.com/investing/stocks/nvidia-amazon-trainium-2027"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/amazon-ai-chip-plan-won-212300728.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "AMZN"
-            },
-            {
-              "symbol": "TSM"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "31db2e0f-3294-39b3-bb0b-4f3896d4f61e",
-      "content": {
-        "id": "31db2e0f-3294-39b3-bb0b-4f3896d4f61e",
-        "contentType": "STORY",
-        "title": "Nvidia vs. Taiwan Semiconductor: Which Is the Better Buy for 2027?",
-        "description": null,
-        "summary": "Both are great businesses, but recent events give one of them more upside.",
-        "pubDate": "2026-11-30T20:50:01Z",
-        "displayTime": "2026-11-30T20:50:01Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/motleyfool.com/6ea4a643d131fa23510f00d646214124.jpg",
-          "originalWidth": 1400,
-          "originalHeight": 787,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/motleyfool.com/6ea4a643d131fa23510f00d646214124.jpg",
-              "width": 1400,
-              "height": 787,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/e06eec35ee5a903dd62417d64611c1a8a1e78d3c3dd1876f20ad1b89510ffe30/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F6ea4a643d131fa23510f00d646214124.jpg",
+              "url": "https://s.yimg.com/lo/mysterio/api/91796a420b254193831d962ebbfd05cfd384d8097f0bb7ba38ac887525d2a3e2/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F308454f59c29f4f261189d8ef723e624.png",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -27795,10 +27342,10 @@
           "url": "http://www.fool.com/"
         },
         "canonicalUrl": {
-          "url": "https://www.fool.com/investing/2026/11/30/nvidia-vs-taiwan-semiconductor-which-is-the-better-buy-for-2027/"
+          "url": "https://www.fool.com/investing/2026/12/02/not-anthropic-not-spacex-the-real-winners-of-the-artificial-intelligence-ai-ipo-wave-are-these-3-stocks/"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-vs-taiwan-semiconductor-better-205001974.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/not-anthropic-not-spacex-real-163402527.html"
         },
         "finance": {
           "premiumFinance": {
@@ -27806,69 +27353,13 @@
           },
           "stockTickers": [
             {
-              "symbol": "NVDA"
+              "symbol": "SPCX"
             },
             {
-              "symbol": "TSM"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "e2487221-f51b-3328-a654-ee90bd15d2d6",
-      "content": {
-        "id": "e2487221-f51b-3328-a654-ee90bd15d2d6",
-        "contentType": "STORY",
-        "title": "5 Stocks That Will Make You Rich in 10 Years",
-        "description": null,
-        "summary": "The advice from a number of Wall Street’s most prominent investment strategists lately has been pretty much the same: don’t let the short-term market noise get the better of you. UBS’ Chief Investment Office is telling investors to stick to their long-term plan through the market noise, pointing out that if you get out of […]",
-        "pubDate": "2026-11-30T20:34:21Z",
-        "displayTime": "2026-11-30T20:34:21Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/insidermonkey.com/3f109bf6746a4914cd2ef217b27ca4b2.jpg",
-          "originalWidth": 1920,
-          "originalHeight": 1282,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/insidermonkey.com/3f109bf6746a4914cd2ef217b27ca4b2.jpg",
-              "width": 1920,
-              "height": 1282,
-              "tag": "original"
+              "symbol": "ANT"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/32a2811a5cd3996d1c88de0a5e468dacfa8d54bfacfab2e388c2568c76e8e8ec/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F3f109bf6746a4914cd2ef217b27ca4b2.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Insider Monkey",
-          "url": "http://www.insidermonkey.com"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-10-years-203421454.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-10-years-203421454.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "STX"
-            },
-            {
-              "symbol": "LLY"
-            },
-            {
-              "symbol": "AVGO"
+              "symbol": "MU"
             },
             {
               "symbol": "TSM"
@@ -27881,30 +27372,30 @@
       }
     },
     {
-      "id": "ddbcafab-e9ed-4d53-94dc-57c0216d88a1",
+      "id": "76fe845c-a581-493f-a784-af58cf8dd6e8",
       "content": {
-        "id": "ddbcafab-e9ed-4d53-94dc-57c0216d88a1",
+        "id": "76fe845c-a581-493f-a784-af58cf8dd6e8",
         "contentType": "VIDEO",
-        "title": "Is Jensen Huang's week in Washington a clearing event?",
-        "description": "<p>Market Hang previews Jensen Huang's testimony before Congress and debates whether a 6-12 month overhang on Nvidia opens the door for AMD, Amazon's chips, and Huawei.</p>",
-        "summary": "Market Hang previews Jensen Huang's testimony before Congress and debates whether a 6-12 month overhang on Nvidia opens the door for AMD, Amazon's chips, and Huawei.",
-        "pubDate": "2026-11-30T18:55:17Z",
-        "displayTime": "2026-11-30T18:55:17Z",
+        "title": "Warren Buffett dies at 96: What the greatest investor taught us",
+        "description": "<p>Warren Buffett has died at 96, and the 8:30 team, joined by Yahoo Finance Executive Editor Brian Sozzi, remembers the man who turned $25 Berkshire shares into $850,000. Smead Capital CIO Bill Smead, a Berkshire shareholder for 34 years, shares the one Buffett mistake everyone gets wrong, why Buffett's death lands at the exact moment active investing is most hated, and what Greg Abel must now prove.</p>",
+        "summary": "Warren Buffett has died at 96, and the 8:30 team, joined by Yahoo Finance Executive Editor Brian Sozzi, remembers the man who turned $25 Berkshire shares into $850,000. Smead Capital CIO Bill Smead, a Berkshire shareholder for 34 years, shares the one Buffett mistake everyone gets wrong, why Buffett's death lands at the exact moment active investing is most hated, and what Greg Abel must now prove.",
+        "pubDate": "2026-12-02T15:30:56Z",
+        "displayTime": "2026-12-02T15:30:56Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/screenshot-2026-11-30-at-15410-pm_3590.png",
+          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/screenshot-2026-12-02-at-102943-am_1214.png",
           "originalWidth": 3454,
           "originalHeight": 1848,
           "resolutions": [
             {
-              "url": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/screenshot-2026-11-30-at-15410-pm_3590.png",
+              "url": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/screenshot-2026-12-02-at-102943-am_1214.png",
               "width": 3454,
               "height": 1848,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/5d02831eceafc29d822557743d4a25a7e1954ecc95955e4e195b44f4dc750afd/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fscreenshot-2026-11-30-at-15410-pm_3590.png",
+              "url": "https://s.yimg.com/lo/mysterio/api/bb14f9e0ba12cb676c23bd2db8c3bfb1bede046ecc21de047b277c2bd085ad81/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fscreenshot-2026-12-02-at-102943-am_1214.png",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -27916,10 +27407,238 @@
           "url": "https://finance.yahoo.com/"
         },
         "canonicalUrl": {
-          "url": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html"
+          "url": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html"
+          "url": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "AAPL"
+            },
+            {
+              "symbol": "GOOG"
+            },
+            {
+              "symbol": "KO"
+            },
+            {
+              "symbol": "BRK-A"
+            },
+            {
+              "symbol": "STT"
+            },
+            {
+              "symbol": "F"
+            },
+            {
+              "symbol": "MRVL"
+            },
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "NVDA"
+            },
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "MSFT"
+            },
+            {
+              "symbol": "AMZN"
+            },
+            {
+              "symbol": "PYPL"
+            },
+            {
+              "symbol": "EBAY"
+            },
+            {
+              "symbol": "XYZ"
+            },
+            {
+              "symbol": "GS"
+            },
+            {
+              "symbol": "AXP"
+            },
+            {
+              "symbol": "BRK-B"
+            },
+            {
+              "symbol": "GOOGN"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "9b2621a2-ba00-3a03-8437-22ac703d1c1d",
+      "content": {
+        "id": "9b2621a2-ba00-3a03-8437-22ac703d1c1d",
+        "contentType": "STORY",
+        "title": "Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing",
+        "description": null,
+        "summary": "Tesla (TSLA), SpaceX's (SPCX) Terafab is facing delays in its semiconductor manufacturing plans, wit",
+        "pubDate": "2026-12-02T15:19:44Z",
+        "displayTime": "2026-12-02T15:19:44Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": null,
+        "provider": {
+          "displayName": "MT Newswires",
+          "url": "https://www.mtnewswires.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-tesla-spacex-joint-151944533.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-tesla-spacex-joint-151944533.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": true
+          },
+          "stockTickers": [
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "SPCX"
+            },
+            {
+              "symbol": "TSLA"
+            },
+            {
+              "symbol": "INTC"
+            },
+            {
+              "symbol": "ASML"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "7b8ae60c-e9b6-3778-b75d-198c6ee2b03e",
+      "content": {
+        "id": "7b8ae60c-e9b6-3778-b75d-198c6ee2b03e",
+        "contentType": "STORY",
+        "title": "NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips",
+        "description": null,
+        "summary": "Federal prosecutors want NVIDIA's help tracing chips that may have slipped into China, and Jensen Huang faces Senate questions this week. Meanwhile, Intel and AMD executives sounded oddly bullish, so why did their shares slide too?",
+        "pubDate": "2026-12-02T14:58:12Z",
+        "displayTime": "2026-12-02T14:58:12Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/8b42531e4b76177e9720f23de9302696.jpg",
+          "originalWidth": 1366,
+          "originalHeight": 767,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/24_7_wall_st__718/8b42531e4b76177e9720f23de9302696.jpg",
+              "width": 1366,
+              "height": 767,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/dee462550878f20f8bb428e8f39c56998f44f0e76e6201886d76d76dc0963216/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F8b42531e4b76177e9720f23de9302696.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "24/7 Wall St.",
+          "url": "https://247wallst.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://247wallst.com/investing/2026/12/02/nvidia-falls-3-as-doj-subpoenas-it-in-china-chip-smuggling-probes-intel-slips-3-despite-topping-a-5b-custom-chip-run-rate-amd-dips/"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-falls-3-doj-subpoenas-145812238.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "NVDA"
+            },
+            {
+              "symbol": "INTC"
+            },
+            {
+              "symbol": "AMD"
+            },
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "AVGO"
+            },
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "^NDX"
+            },
+            {
+              "symbol": "^GSPC"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "8a249876-70b3-4e69-800f-29102cffbeef",
+      "content": {
+        "id": "8a249876-70b3-4e69-800f-29102cffbeef",
+        "contentType": "STORY",
+        "title": "Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck",
+        "description": null,
+        "summary": "Chip stocks are giving back some of a $2 trillion rebound as Nvidia's Capitol Hill hearings continue.",
+        "pubDate": "2026-12-02T14:43:28Z",
+        "displayTime": "2026-12-02T14:43:28Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/2026-12/4df1e3a5-907b-47a9-8157-0adbc328c0b8",
+          "originalWidth": 6500,
+          "originalHeight": 4335,
+          "resolutions": [
+            {
+              "url": "https://d29szjachogqwa.cloudfront.net/images/2026-12/4df1e3a5-907b-47a9-8157-0adbc328c0b8",
+              "width": 6500,
+              "height": 4335,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/c42163775af8eac66b8cb1a2c38cd7f583b702bf0c0956cff2d56a3991975015/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F4df1e3a5-907b-47a9-8157-0adbc328c0b8",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-after-a-2-trillion-rebound-as-washington-scrutiny-builds-alphacheck-144328031.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-after-a-2-trillion-rebound-as-washington-scrutiny-builds-alphacheck-144328031.html"
         },
         "finance": {
           "premiumFinance": {
@@ -27933,58 +27652,347 @@
               "symbol": "AMD"
             },
             {
-              "symbol": "AMZN"
-            },
-            {
-              "symbol": "GOOG"
-            },
-            {
-              "symbol": "UBER"
-            },
-            {
-              "symbol": "SNDK"
-            },
-            {
-              "symbol": "MRVL"
-            },
-            {
-              "symbol": "HPE"
-            },
-            {
-              "symbol": "DELL"
-            },
-            {
-              "symbol": "PLTR"
-            },
-            {
-              "symbol": "TSLA"
-            },
-            {
-              "symbol": "ANT"
-            },
-            {
-              "symbol": "AAPL"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "MSFT"
-            },
-            {
-              "symbol": "BABA"
+              "symbol": "^SOX"
             },
             {
               "symbol": "TSM"
             },
             {
-              "symbol": "GOOGN"
+              "symbol": "LITE"
             },
             {
-              "symbol": "005380.KS"
+              "symbol": "ARM"
             },
             {
-              "symbol": "0992.HK"
+              "symbol": "MRVL"
+            },
+            {
+              "symbol": "MU"
+            },
+            {
+              "symbol": "AVGO"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "16ec0d64-4081-3508-a48f-72cf6daedb91",
+      "content": {
+        "id": "16ec0d64-4081-3508-a48f-72cf6daedb91",
+        "contentType": "STORY",
+        "title": "AMAT Surges 30% in a Year: Time to Buy, Sell or Hold the Stock?",
+        "description": null,
+        "summary": "Applied Materials' AI-driven demand for advanced memory and packaging strengthens its growth outlook, but customer concentration, China exposure and fab delays pose risks.",
+        "pubDate": "2026-12-02T14:40:00Z",
+        "displayTime": "2026-12-02T14:40:00Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/zacks.com/a37bf1952483e0b1b3ad5c99eff1e8e8.jpg_up.jpg",
+          "originalWidth": 1280,
+          "originalHeight": 807,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/zacks.com/a37bf1952483e0b1b3ad5c99eff1e8e8.jpg_up.jpg",
+              "width": 1280,
+              "height": 807,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/ca5595cd6dbf0f58b272f93e9fa22c29d3abb77c6a230ffd8fd04162c8dd0a0e/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2Fa37bf1952483e0b1b3ad5c99eff1e8e8.jpg_up.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Zacks",
+          "url": "http://www.zacks.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amat-surges-30-time-buy-144000305.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amat-surges-30-time-buy-144000305.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "AMAT"
+            },
+            {
+              "symbol": "INTC"
+            },
+            {
+              "symbol": "MU"
+            },
+            {
+              "symbol": "TSM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "789ef1e1-d6c8-3b2a-b55e-5be64389e8b4",
+      "content": {
+        "id": "789ef1e1-d6c8-3b2a-b55e-5be64389e8b4",
+        "contentType": "STORY",
+        "title": "10 Big Funds Bought Charles Schwab Last Quarter, While 11 Sold. Who’s Right?",
+        "description": null,
+        "summary": "Key TakeawaysOf the 460 big funds that have filed 13Fs for the third quarter, 10 bought Charles Schwab and 11 sold it. Viking Global sold its whole Schwab stake, worth about $982 million, and some sellers added Taiwan Semiconductor in the same quarter.",
+        "pubDate": "2026-12-02T14:27:19Z",
+        "displayTime": "2026-12-02T14:27:19Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/697f29fd7cf9a2b9467a75b884387740",
+          "originalWidth": 1280,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/tikr_258/697f29fd7cf9a2b9467a75b884387740",
+              "width": 1280,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/26caca7c78617b0f05635971c28d796f17257e55cb1ad4e0a8617fcddec71895/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F697f29fd7cf9a2b9467a75b884387740",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "TIKR",
+          "url": "https://www.tikr.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.tikr.com/blog/10-big-funds-bought-charles-schwab-last-quarter-while-11-sold-whos-right?ref=yahoofinance&tlnk=yf-261202-fvhwcxq6"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/10-big-funds-bought-charles-142719116.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "SCHW"
+            },
+            {
+              "symbol": "TSM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "49ab3a16-6f76-33f3-9946-8889376eea2c",
+      "content": {
+        "id": "49ab3a16-6f76-33f3-9946-8889376eea2c",
+        "contentType": "STORY",
+        "title": "The Real AI Bottleneck Isn’t New Fabs—It’s ASML Slots Priced Into 2030",
+        "description": null,
+        "summary": "Chipmakers can pour concrete and sign power deals on their own schedule, but one supplier makes them wait in line. Customers are now paying painful deposits to reserve a place, and a Washington proposal could still upend it.",
+        "pubDate": "2026-12-02T13:45:34Z",
+        "displayTime": "2026-12-02T13:45:34Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/57bb3c1ff28241cea089f487b213ff6d.jpg",
+          "originalWidth": 1366,
+          "originalHeight": 767,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/24_7_wall_st__718/57bb3c1ff28241cea089f487b213ff6d.jpg",
+              "width": 1366,
+              "height": 767,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/ae9eaad7de5a51448a33363cb8078769cf1beaa3c74354f362c0f026b8ca6c71/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F57bb3c1ff28241cea089f487b213ff6d.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "24/7 Wall St.",
+          "url": "https://247wallst.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://247wallst.com/investing/2026/12/02/the-real-ai-bottleneck-isnt-new-fabs-its-asml-slots-priced-into-2030/"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/real-ai-bottleneck-isn-t-134534956.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "ASML"
+            },
+            {
+              "symbol": "AMAT"
+            },
+            {
+              "symbol": "LRCX"
+            },
+            {
+              "symbol": "ASML"
+            },
+            {
+              "symbol": "JPM"
+            },
+            {
+              "symbol": "TSM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "d84b707c-4dea-3d17-b4af-791648be1d52",
+      "content": {
+        "id": "d84b707c-4dea-3d17-b4af-791648be1d52",
+        "contentType": "STORY",
+        "title": "Taiwan Semiconductor is Down 10% in 6 Months: This Wall Street Desk Says 165% Gains to Come",
+        "description": null,
+        "summary": "A margin squeeze, a record chip rout, and a fresh export-control scare knocked TSMC far below its highs, yet analysts keep raising estimates. One outlier desk sees a vastly higher price, so who has this stock figured out?",
+        "pubDate": "2026-12-02T13:45:25Z",
+        "displayTime": "2026-12-02T13:45:25Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/0496a3e481b08856fac612f0e4d581a9",
+          "originalWidth": 2560,
+          "originalHeight": 1440,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/24_7_wall_st__718/0496a3e481b08856fac612f0e4d581a9",
+              "width": 2560,
+              "height": 1440,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/df53a15eb434767a5c91e1c949d84ca5f75d5ab239a6bd55195cf04458838779/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F0496a3e481b08856fac612f0e4d581a9",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "24/7 Wall St.",
+          "url": "https://247wallst.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://247wallst.com/investing/2026/12/02/taiwan-semiconductor-is-down-10-in-6-months-this-wall-street-desk-says-165-gains-to-come/"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-down-10-6-134525778.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "INTC"
+            },
+            {
+              "symbol": "GFS"
+            },
+            {
+              "symbol": "SMH"
+            },
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "UMC"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "56567bf7-f2d0-334e-9ea5-e9b53ad675f5",
+      "content": {
+        "id": "56567bf7-f2d0-334e-9ea5-e9b53ad675f5",
+        "contentType": "STORY",
+        "title": "5 Dividend Growth Stocks to Buy Ahead of Friday's US Job Data Release",
+        "description": null,
+        "summary": "With Friday's US jobs report approaching, five dividend growth stocks offer solid fundamentals and earnings potential to help investors navigate market volatility.",
+        "pubDate": "2026-12-02T12:30:00Z",
+        "displayTime": "2026-12-02T12:30:00Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/zacks.com/fcfa260efd46be54e9e6a92bfcc16781.jpg_up.jpg",
+          "originalWidth": 1280,
+          "originalHeight": 1280,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/zacks.com/fcfa260efd46be54e9e6a92bfcc16781.jpg_up.jpg",
+              "width": 1280,
+              "height": 1280,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/0da993d2a11d1a0a2b585662dc6fae0afcacab374885d54f6abb3fe623f3e642/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2Ffcfa260efd46be54e9e6a92bfcc16781.jpg_up.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Zacks",
+          "url": "http://www.zacks.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-dividend-growth-stocks-buy-123000397.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-dividend-growth-stocks-buy-123000397.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "CL=F"
+            },
+            {
+              "symbol": "TPR"
+            },
+            {
+              "symbol": "LMT"
+            },
+            {
+              "symbol": "CHE"
+            },
+            {
+              "symbol": "SU"
+            },
+            {
+              "symbol": "TSM"
             }
           ]
         }
@@ -27992,6 +28000,267 @@
     }
   ],
   "info": {
+    "address1": "Hsinchu Science Park",
+    "address2": "No. 8, Li-Hsin Road 6",
+    "city": "Hsinchu City",
+    "zip": "300096",
+    "country": "Taiwan",
+    "phone": "886 3 563 6688",
+    "fax": "886 3 563 7000",
+    "website": "https://www.tsmc.com",
+    "industry": "Semiconductors",
+    "industryKey": "semiconductors",
+    "industryDisp": "Semiconductors",
+    "sector": "Technology",
+    "sectorKey": "technology",
+    "sectorDisp": "Technology",
+    "longBusinessSummary": "Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiaries, manufactures, packages, tests, and sells integrated circuits and other semiconductor devices in Taiwan, China, Europe, the Middle East, Africa, Japan, the United States, and internationally. It provides various wafer fabrication processes, such as processes to manufacture complementary metal- oxide-semiconductor (CMOS) logic, mixed-signal, radio frequency, embedded memory, bipolar CMOS mixed-signal, and others. The company also involved in providing customer and engineering support services; manufacturing of masks; investment in technology start-up companies; research, designing, developing, manufacturing, packaging, testing, and sale of color filters; and investment activities. Its products are used in high performance computing, smartphones, Internet of things, automotive, and digital consumer electronics. Taiwan Semiconductor Manufacturing Company Limited was incorporated in 1987 and is headquartered in Hsinchu City, Taiwan.",
+    "fullTimeEmployees": 76907,
+    "companyOfficers": [
+      {
+        "maxAge": 1,
+        "name": "Dr. C. C.  Wei Ph.D.",
+        "title": "Chairman & CEO",
+        "fiscalYear": 2025,
+        "totalPay": 2055600000,
+        "exercisedValue": 0,
+        "unexercisedValue": 0
+      },
+      {
+        "maxAge": 1,
+        "name": "Mr. Jen-Chau  Huang",
+        "title": "Senior VP, CFO & Spokesperson",
+        "fiscalYear": 2025,
+        "totalPay": 297800000,
+        "exercisedValue": 0,
+        "unexercisedValue": 0
+      },
+      {
+        "maxAge": 1,
+        "name": "Mr. Y. P.  Chyn",
+        "title": "Executive VP & Co-COO",
+        "fiscalYear": 2025,
+        "exercisedValue": 0,
+        "unexercisedValue": 0
+      },
+      {
+        "maxAge": 1,
+        "name": "Dr. Y. J.  Mii",
+        "title": "Executive VP & Co-COO",
+        "fiscalYear": 2025,
+        "exercisedValue": 0,
+        "unexercisedValue": 0
+      },
+      {
+        "maxAge": 1,
+        "name": "Dr. Min  Cao",
+        "title": "VP of Research, Development, Pathfinding & Corporate Research and CTO",
+        "fiscalYear": 2025,
+        "exercisedValue": 0,
+        "unexercisedValue": 0
+      },
+      {
+        "maxAge": 1,
+        "name": "Dr. Horng-Dar  Lin",
+        "title": "Vice President of Corporate Information Technology & Chief Information Officer",
+        "fiscalYear": 2025,
+        "exercisedValue": 0,
+        "unexercisedValue": 0
+      },
+      {
+        "maxAge": 1,
+        "name": "Mr. Jeff  Su",
+        "title": "Director of Investor Relations",
+        "fiscalYear": 2025,
+        "exercisedValue": 0,
+        "unexercisedValue": 0
+      },
+      {
+        "maxAge": 1,
+        "name": "Ms. Sylvia  Fang",
+        "title": "Senior VP, General Counsel & Corporate Governance Officer",
+        "fiscalYear": 2025,
+        "exercisedValue": 0,
+        "unexercisedValue": 0
+      },
+      {
+        "maxAge": 1,
+        "name": "Mr. Pei-Hong  Chen",
+        "title": "Vice President of the Human Resources",
+        "fiscalYear": 2025,
+        "exercisedValue": 0,
+        "unexercisedValue": 0
+      },
+      {
+        "maxAge": 1,
+        "name": "Dr. Wei-Jen  Lo",
+        "title": "Senior Vice President of Corporate Strategy Development",
+        "fiscalYear": 2025,
+        "exercisedValue": 0,
+        "unexercisedValue": 0
+      }
+    ],
+    "compensationAsOfEpochDate": 1767139200,
+    "irWebsite": "http://www.tsmc.com/english/investorRelations/index.htm",
+    "executiveTeam": [],
+    "maxAge": 86400,
+    "priceHint": 2,
+    "previousClose": 2280.0,
+    "open": 2340.0,
+    "dayLow": 2280.0,
+    "dayHigh": 2350.0,
+    "regularMarketPreviousClose": 2280.0,
+    "regularMarketOpen": 2340.0,
+    "regularMarketDayLow": 2280.0,
+    "regularMarketDayHigh": 2350.0,
+    "dividendRate": 24.0,
+    "dividendYield": 1.05,
+    "exDividendDate": 1796860800,
+    "payoutRatio": 0.24620001,
+    "fiveYearAvgDividendYield": 1.5,
+    "beta": 1.233,
+    "trailingPE": 23.6996,
+    "forwardPE": 15.404823,
+    "volume": 29738013,
+    "regularMarketVolume": 29738013,
+    "averageVolume": 30285042,
+    "averageVolume10days": 49775388,
+    "averageDailyVolume10Day": 49775388,
+    "bid": 2305.0,
+    "ask": 2310.0,
+    "bidSize": 0,
+    "askSize": 0,
+    "marketCap": 59903766953984,
+    "fiftyTwoWeekLow": 1415.0,
+    "fiftyTwoWeekHigh": 2590.0,
+    "allTimeHigh": 2590.0,
+    "allTimeLow": 26.918774,
+    "fulldayPrice": 2310.0,
+    "fulldayChange": 30.0,
+    "fulldayChangePercent": 1.3157895,
+    "priceToSalesTrailing12Months": 12.114454,
+    "fiftyDayAverage": 2357.1,
+    "twoHundredDayAverage": 2259.35,
+    "trailingAnnualDividendRate": 28.0,
+    "trailingAnnualDividendYield": 0.012280702,
+    "currency": "TWD",
+    "tradeable": false,
+    "enterpriseValue": 57001862234112,
+    "profitMargins": 0.51116,
+    "floatShares": 23651872822,
+    "sharesOutstanding": 25932364970,
+    "heldPercentInsiders": 0.0005,
+    "heldPercentInstitutions": 0.43285,
+    "impliedSharesOutstanding": 25932364970,
+    "bookValue": 269.852,
+    "priceToBook": 8.560248,
+    "lastFiscalYearEnd": 1767139200,
+    "nextFiscalYearEnd": 1798675200,
+    "mostRecentQuarter": 1790726400,
+    "earningsQuarterlyGrowth": 0.687,
+    "netIncomeToCommon": 2527571476480,
+    "trailingEps": 97.47,
+    "forwardEps": 149.95303,
+    "pegRatio": 0.67,
+    "lastSplitFactor": "1.005:1",
+    "lastSplitDate": 1247616000,
+    "enterpriseToRevenue": 11.528,
+    "enterpriseToEbitda": 15.833,
+    "52WeekChange": 0.5724138,
+    "SandP52WeekChange": 0.08094931,
+    "lastDividendValue": 9.0,
+    "lastDividendDate": 1804723200,
+    "quoteType": "EQUITY",
+    "currentPrice": 2310.0,
+    "targetHighPrice": 5000.0,
+    "targetLowPrice": 2700.0,
+    "targetMeanPrice": 3417.0,
+    "targetMedianPrice": 3320.0,
+    "recommendationMean": 1.30556,
+    "recommendationKey": "strong_buy",
+    "numberOfAnalystOpinions": 35,
+    "totalCash": 4016968302592,
+    "totalCashPerShare": 154.902,
+    "ebitda": 3600238510080,
+    "totalDebt": 1069741834240,
+    "quickRatio": 2.287,
+    "currentRatio": 2.584,
+    "totalRevenue": 4944817553408,
+    "debtToEquity": 15.188,
+    "revenuePerShare": 190.698,
+    "returnOnAssets": 0.20581,
+    "returnOnEquity": 0.4186,
+    "grossProfits": 3255971610624,
+    "freeCashflow": 1042594725888,
+    "operatingCashflow": 3127625383936,
+    "earningsGrowth": 0.687,
+    "revenueGrowth": 0.509,
+    "grossMargins": 0.65846,
+    "ebitdaMargins": 0.72808,
+    "operatingMargins": 0.57961,
+    "financialCurrency": "TWD",
+    "symbol": "2330.TW",
+    "language": "en-US",
+    "region": "US",
+    "typeDisp": "Equity",
+    "quoteSourceName": "Delayed Quote",
+    "triggerable": false,
+    "customPriceAlertConfidence": "LOW",
+    "exchange": "TAI",
+    "fiftyDayAverageChange": -47.100098,
+    "fiftyDayAverageChangePercent": -0.019982222,
+    "twoHundredDayAverageChange": 50.649902,
+    "twoHundredDayAverageChangePercent": 0.022417909,
+    "sourceInterval": 20,
+    "exchangeDataDelayedBy": 20,
+    "averageAnalystRating": "1.3 - Strong Buy",
+    "cryptoTradeable": false,
+    "fullExchangeName": "Taiwan",
+    "averageDailyVolume3Month": 30285042,
+    "fiftyTwoWeekLowChange": 895.0,
+    "fiftyTwoWeekLowChangePercent": 0.6325088,
+    "fiftyTwoWeekRange": "1415.0 - 2590.0",
+    "fiftyTwoWeekHighChange": -280.0,
+    "fiftyTwoWeekHighChangePercent": -0.10810811,
+    "fiftyTwoWeekChangePercent": 57.24138,
+    "earningsTimestamp": 1792042200,
+    "earningsTimestampStart": 1799920800,
+    "earningsTimestampEnd": 1799920800,
+    "earningsCallTimestampStart": 1792044000,
+    "earningsCallTimestampEnd": 1792044000,
+    "isEarningsDateEstimate": true,
+    "epsTrailingTwelveMonths": 97.47,
+    "epsForward": 149.95303,
+    "epsCurrentYear": 110.62572,
+    "priceEpsCurrentYear": 20.88122,
+    "shortName": "TAIWAN SEMICONDUCTOR MANUFACTUR",
+    "longName": "Taiwan Semiconductor Manufacturing Company Limited",
+    "corporateActions": [
+      {
+        "header": "Dividend",
+        "message": "2330.TW announced a cash dividend of TWD 7.00 with an ex-date of Dec. 10, 2026",
+        "meta": {
+          "eventType": "DIVIDEND",
+          "dateEpochMs": 1796832000000,
+          "amount": "7.00"
+        }
+      }
+    ],
+    "regularMarketTime": 1796189402,
+    "messageBoardId": "finmb_380075",
+    "exchangeTimezoneName": "Asia/Taipei",
+    "exchangeTimezoneShortName": "CST",
+    "gmtOffSetMilliseconds": 28800000,
+    "market": "tw_market",
+    "esgPopulated": false,
+    "marketState": "PREPRE",
+    "regularMarketChange": 30.0,
+    "regularMarketChangePercent": 1.3157895,
+    "regularMarketPrice": 2310.0,
+    "regularMarketDayRange": "2280.0 - 2350.0",
+    "hasPrePostMarketData": false,
+    "firstTradeDateMilliseconds": 946947600000,
+    "isCMEFuture": false,
     "trailingPegRatio": null
   }
 }
