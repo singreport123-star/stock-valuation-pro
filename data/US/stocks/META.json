@@ -1,7 +1,7 @@
 {
   "metadata": {
     "ticker": "META",
-    "ts": "2026-12-02T17:09:50.257511",
+    "ts": "2026-12-03T21:16:33.547580",
     "ver": "V10-Final-Union"
   },
   "fundamental_summary": {
@@ -136,47 +136,46 @@
     "executiveTeam": [],
     "maxAge": 86400,
     "priceHint": 2,
-    "previousClose": 647.97,
-    "open": 651.38,
-    "dayLow": 637.707,
-    "dayHigh": 655.75,
-    "regularMarketPreviousClose": 647.97,
-    "regularMarketOpen": 651.38,
-    "regularMarketDayLow": 637.707,
-    "regularMarketDayHigh": 655.75,
+    "previousClose": 646.3,
+    "open": 636.37,
+    "dayLow": 625.0,
+    "dayHigh": 636.97,
+    "regularMarketPreviousClose": 646.3,
+    "regularMarketOpen": 636.37,
+    "regularMarketDayLow": 625.0,
+    "regularMarketDayHigh": 636.97,
     "dividendRate": 2.1,
     "dividendYield": 0.32,
     "exDividendDate": 1789948800,
     "payoutRatio": 0.0716,
     "beta": 1.279,
-    "trailingPE": 21.270704,
-    "forwardPE": 18.131374,
-    "volume": 4480205,
-    "regularMarketVolume": 4480205,
-    "averageVolume": 21140500,
-    "averageVolume10days": 15982470,
-    "averageDailyVolume10Day": 15982470,
-    "bid": 608.13,
-    "ask": 645.25,
+    "trailingPE": 21.409418,
+    "forwardPE": 17.58955,
+    "volume": 9968489,
+    "regularMarketVolume": 9968489,
+    "averageVolume": 21016962,
+    "averageVolume10days": 15893070,
+    "averageDailyVolume10Day": 15893070,
+    "bid": 629.56,
+    "ask": 628.9,
     "bidSize": 4,
-    "askSize": 9,
-    "marketCap": 1648047030272,
-    "nonDilutedMarketCap": 1433642344332,
+    "askSize": 4,
+    "marketCap": 1604066869248,
     "fiftyTwoWeekLow": 520.26,
     "fiftyTwoWeekHigh": 779.82,
     "allTimeHigh": 796.25,
     "allTimeLow": 17.55,
-    "fulldayPrice": 644.715,
-    "fulldayChange": -3.2549438,
-    "fulldayChangePercent": -0.5023294,
-    "priceToSalesTrailing12Months": 6.8212457,
-    "fiftyDayAverage": 668.8386,
-    "twoHundredDayAverage": 627.2922,
+    "fulldayPrice": 627.5,
+    "fulldayChange": -18.799988,
+    "fulldayChangePercent": -2.908864,
+    "priceToSalesTrailing12Months": 6.639212,
+    "fiftyDayAverage": 667.0326,
+    "twoHundredDayAverage": 627.3272,
     "trailingAnnualDividendRate": 2.1,
-    "trailingAnnualDividendYield": 0.0032408908,
+    "trailingAnnualDividendYield": 0.003249265,
     "currency": "USD",
     "tradeable": false,
-    "enterpriseValue": 1688760614912,
+    "enterpriseValue": 1684491730944,
     "profitMargins": 0.31145,
     "floatShares": 2211225371,
     "sharesOutstanding": 2214472367,
@@ -186,28 +185,28 @@
     "dateShortInterest": 1794528000,
     "sharesPercentSharesOut": 0.0234,
     "heldPercentInsiders": 0.0016699999,
-    "heldPercentInstitutions": 0.78734,
+    "heldPercentInstitutions": 0.78739,
     "shortRatio": 2.61,
     "shortPercentOfFloat": 0.0271,
     "impliedSharesOutstanding": 2556241253,
     "bookValue": 106.567,
-    "priceToBook": 6.049856,
+    "priceToBook": 5.888408,
     "lastFiscalYearEnd": 1767139200,
     "nextFiscalYearEnd": 1798675200,
     "mostRecentQuarter": 1790726400,
     "earningsQuarterlyGrowth": 2.64,
     "netIncomeToCommon": 75249000448,
-    "trailingEps": 30.31,
-    "forwardEps": 35.55798,
-    "pegRatio": 1.35,
-    "enterpriseToRevenue": 6.99,
-    "enterpriseToEbitda": 14.534,
-    "52WeekChange": 0.013086319,
-    "SandP52WeekChange": 0.08094931,
+    "trailingEps": 29.31,
+    "forwardEps": 35.67516,
+    "pegRatio": 1.38,
+    "enterpriseToRevenue": 6.972,
+    "enterpriseToEbitda": 14.498,
+    "52WeekChange": -0.023022413,
+    "SandP52WeekChange": 0.07935405,
     "lastDividendValue": 0.525,
     "lastDividendDate": 1789948800,
     "quoteType": "EQUITY",
-    "currentPrice": 644.715,
+    "currentPrice": 627.51,
     "targetHighPrice": 1050.0,
     "targetLowPrice": 685.0,
     "targetMeanPrice": 844.2607,
@@ -239,23 +238,25 @@
     "language": "en-US",
     "region": "US",
     "typeDisp": "Equity",
+    "quoteSourceName": "Nasdaq Real Time Price",
     "triggerable": true,
     "customPriceAlertConfidence": "HIGH",
-    "marketState": "REGULAR",
-    "averageDailyVolume3Month": 21140500,
-    "fiftyTwoWeekLowChange": 124.45502,
-    "fiftyTwoWeekLowChangePercent": 0.23921695,
-    "fiftyTwoWeekRange": "520.26 - 779.82",
-    "fiftyTwoWeekHighChange": -135.10498,
-    "fiftyTwoWeekHighChangePercent": -0.1732515,
-    "fiftyTwoWeekChangePercent": 1.3086319,
-    "hasPrePostMarketData": true,
-    "firstTradeDateMilliseconds": 1337347800000,
-    "regularMarketChange": -3.2549438,
-    "regularMarketChangePercent": -0.5023294,
-    "regularMarketPrice": 644.715,
-    "regularMarketDayRange": "637.707 - 655.75",
+    "exchange": "NMS",
+    "postMarketChangePercent": -0.0015951564,
+    "postMarketPrice": 627.5,
+    "postMarketChange": -0.010009766,
+    "regularMarketChange": -18.789978,
+    "regularMarketChangePercent": -2.9073153,
+    "regularMarketPrice": 627.51,
+    "regularMarketDayRange": "625.0 - 636.97",
     "fullExchangeName": "NasdaqGS",
+    "averageDailyVolume3Month": 21016962,
+    "fiftyTwoWeekLowChange": 107.25,
+    "fiftyTwoWeekLowChangePercent": 0.20614693,
+    "fiftyTwoWeekRange": "520.26 - 779.82",
+    "fiftyTwoWeekHighChange": -152.31,
+    "fiftyTwoWeekHighChangePercent": -0.1953143,
+    "fiftyTwoWeekChangePercent": -2.3022413,
     "dividendDate": 1790553600,
     "earningsTimestamp": 1792612800,
     "earningsTimestampStart": 1801083600,
@@ -263,35 +264,38 @@
     "earningsCallTimestampStart": 1792612800,
     "earningsCallTimestampEnd": 1792612800,
     "isEarningsDateEstimate": true,
-    "epsTrailingTwelveMonths": 30.31,
-    "epsForward": 35.55798,
+    "epsTrailingTwelveMonths": 29.31,
+    "epsForward": 35.67516,
     "epsCurrentYear": 29.35775,
-    "shortName": "Meta Platforms, Inc.",
-    "longName": "Meta Platforms, Inc.",
-    "priceEpsCurrentYear": 21.960642,
-    "fiftyDayAverageChange": -24.123596,
-    "fiftyDayAverageChangePercent": -0.03606789,
-    "twoHundredDayAverageChange": 17.422852,
-    "twoHundredDayAverageChangePercent": 0.027774699,
+    "priceEpsCurrentYear": 21.374596,
+    "fiftyDayAverageChange": -39.522583,
+    "fiftyDayAverageChangePercent": -0.059251353,
+    "twoHundredDayAverageChange": 0.1828003,
+    "twoHundredDayAverageChangePercent": 0.00029139544,
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 15,
     "ipoExpectedDate": "2022-06-09",
     "prevName": "Facebook, Inc.",
-    "nameChangeDate": "2026-12-01",
+    "nameChangeDate": "2026-12-03",
     "averageAnalystRating": "1.4 - Strong Buy",
     "cryptoTradeable": false,
+    "hasPrePostMarketData": true,
+    "shortName": "Meta Platforms, Inc.",
     "corporateActions": [],
-    "regularMarketTime": 1796231383,
-    "exchange": "NMS",
+    "postMarketTime": 1796332563,
+    "regularMarketTime": 1796331601,
+    "marketState": "POST",
     "messageBoardId": "finmb_20765463",
     "exchangeTimezoneName": "America/New_York",
     "exchangeTimezoneShortName": "EST",
     "gmtOffSetMilliseconds": -18000000,
     "market": "us_market",
     "esgPopulated": false,
+    "longName": "Meta Platforms, Inc.",
+    "firstTradeDateMilliseconds": 1337347800000,
     "displayName": "Meta Platforms",
     "isCMEFuture": false,
-    "trailingPegRatio": 0.729
+    "trailingPegRatio": null
   },
   "financial_statements": {
     "income": {
@@ -445,42 +449,6 @@
         "2026-03-31T00:00:00.000": 22872000000.0,
         "2025-12-31T00:00:00.000": 24745000000.0,
         "2025-09-30T00:00:00.000": 20535000000.0,
-        "2025-06-30T00:00:00.000": null,
-        "2025-03-31T00:00:00.000": null
-      },
-      "Diluted Average Shares": {
-        "2026-09-30T00:00:00.000": 2573000000.0,
-        "2026-06-30T00:00:00.000": 2566000000.0,
-        "2026-03-31T00:00:00.000": 2564000000.0,
-        "2025-12-31T00:00:00.000": 2565000000.0,
-        "2025-09-30T00:00:00.000": 2572000000.0,
-        "2025-06-30T00:00:00.000": null,
-        "2025-03-31T00:00:00.000": null
-      },
-      "Basic Average Shares": {
-        "2026-09-30T00:00:00.000": 2552000000.0,
-        "2026-06-30T00:00:00.000": 2543000000.0,
-        "2026-03-31T00:00:00.000": 2534000000.0,
-        "2025-12-31T00:00:00.000": 2525000000.0,
-        "2025-09-30T00:00:00.000": 2517000000.0,
-        "2025-06-30T00:00:00.000": null,
-        "2025-03-31T00:00:00.000": null
-      },
-      "Diluted EPS": {
-        "2026-09-30T00:00:00.000": 3.83,
-        "2026-06-30T00:00:00.000": 6.18,
-        "2026-03-31T00:00:00.000": 10.44,
-        "2025-12-31T00:00:00.000": 8.88,
-        "2025-09-30T00:00:00.000": 1.05,
-        "2025-06-30T00:00:00.000": null,
-        "2025-03-31T00:00:00.000": null
-      },
-      "Basic EPS": {
-        "2026-09-30T00:00:00.000": 3.86,
-        "2026-06-30T00:00:00.000": 6.23,
-        "2026-03-31T00:00:00.000": 10.57,
-        "2025-12-31T00:00:00.000": 9.02,
-        "2025-09-30T00:00:00.000": 1.08,
         "2025-06-30T00:00:00.000": null,
         "2025-03-31T00:00:00.000": null
       },
@@ -1592,30 +1560,30 @@
   },
   "news": [
     {
-      "id": "76fe845c-a581-493f-a784-af58cf8dd6e8",
+      "id": "20197d5a-4ca0-427d-8380-2069f42e523a",
       "content": {
-        "id": "76fe845c-a581-493f-a784-af58cf8dd6e8",
+        "id": "20197d5a-4ca0-427d-8380-2069f42e523a",
         "contentType": "VIDEO",
-        "title": "Warren Buffett dies at 96: What the greatest investor taught us",
-        "description": "<p>Warren Buffett has died at 96, and the 8:30 team, joined by Yahoo Finance Executive Editor Brian Sozzi, remembers the man who turned $25 Berkshire shares into $850,000. Smead Capital CIO Bill Smead, a Berkshire shareholder for 34 years, shares the one Buffett mistake everyone gets wrong, why Buffett's death lands at the exact moment active investing is most hated, and what Greg Abel must now prove.</p>",
-        "summary": "Warren Buffett has died at 96, and the 8:30 team, joined by Yahoo Finance Executive Editor Brian Sozzi, remembers the man who turned $25 Berkshire shares into $850,000. Smead Capital CIO Bill Smead, a Berkshire shareholder for 34 years, shares the one Buffett mistake everyone gets wrong, why Buffett's death lands at the exact moment active investing is most hated, and what Greg Abel must now prove.",
-        "pubDate": "2026-12-02T15:30:56Z",
-        "displayTime": "2026-12-02T15:30:56Z",
+        "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+        "description": "<p>Jensen Huang just spent three hours getting grilled by a bipartisan Senate panel, and Nvidia stock slid to $150, down from $200 a month ago. In special coverage, Yahoo Finance's Julie Hyman, Brooke DiPalma, Pras Subramanian, Jake Conley, and Brian Sozzi break down what investors actually learned.</p>\n<p>0:00 – What we learned from Jensen's three-hour Senate hearing<br>1:39 – Sozzi: \"This is not Nvidia six months ago\"<br>3:32 – Two disconnects: \"we moved too fast\" and know-your-customer rules<br>4:31 – The security clearance Jensen didn't disclose<br>6:01 – Not reading the room: the GTC \"sorry I was gone\" joke<br>8:07 – Worse than Boeing and Zuckerberg? Why Congress isn't letting go<br>10:00 – Government stake, breakup talk and the board getting called in<br>11:22 – AMD up 6% and the \"Jensen discount\" on tech<br>12:16 – Soundbite: Jensen on why Nvidia has no heir apparent<br>14:34 – Soundbite: the Alice Wong and MegaSpeed timeline<br>16:26 – Is Jensen still the right CEO?<br>18:02 – What's next: Lutnick, Bessent, Rubio and the board<br>20:38 – Tech decouples: Nasdaq up, Nvidia down, Amazon's chip edge<br>21:53 – Can the AI trade survive without Nvidia's financing?<br>24:29 – Soundbite: Sen. Kennedy's \"Do you think Elvis is still alive?\"<br>26:02 – The genocide question and vague answers on Chinese officials<br>27:18 – \"How can we trust you?\" and the Kimberly Powell problem<br>31:04 – Trump weighs in on Truth Social; sign-off</p>",
+        "summary": "Jensen Huang just spent three hours getting grilled by a bipartisan Senate panel, and Nvidia stock slid to $150, down from $200 a month ago. In special coverage, Yahoo Finance's Julie Hyman, Brooke DiPalma, Pras Subramanian, Jake Conley, and Brian Sozzi break down what investors actually learned.\n\n0:00 – What we learned from Jensen's three-hour Senate hearing1:39 – Sozzi: \"This is not Nvidia six months ago\"3:32 – Two disconnects: \"we moved too fast\" and know-your-customer rules4:31 – The security clearance Jensen didn't disclose6:01 – Not reading the room: the GTC \"sorry I was gone\" joke8:07 – Worse than Boeing and Zuckerberg? Why Congress isn't letting go10:00 – Government stake, breakup talk and the board getting called in11:22 – AMD up 6% and the \"Jensen discount\" on tech12:16 – Soundbite: Jensen on why Nvidia has no heir apparent14:34 – Soundbite: the Alice Wong and MegaSpeed timeline16:26 – Is Jensen still the right CEO?18:02 – What's next: Lutnick, Bessent, Rubio and the board20:38 – Tech decouples: Nasdaq up, Nvidia down, Amazon's chip edge21:53 – Can the AI trade survive without Nvidia's financing?24:29 – Soundbite: Sen. Kennedy's \"Do you think Elvis is still alive?\"26:02 – The genocide question and vague answers on Chinese officials27:18 – \"How can we trust you?\" and the Kimberly Powell problem31:04 – Trump weighs in on Truth Social; sign-off",
+        "pubDate": "2026-12-03T20:11:23Z",
+        "displayTime": "2026-12-03T20:11:23Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/screenshot-2026-12-02-at-102943-am_1214.png",
+          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/screenshot-2026-12-03-at-30713-pm_7902.png",
           "originalWidth": 3454,
           "originalHeight": 1848,
           "resolutions": [
             {
-              "url": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/screenshot-2026-12-02-at-102943-am_1214.png",
+              "url": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/screenshot-2026-12-03-at-30713-pm_7902.png",
               "width": 3454,
               "height": 1848,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/bb14f9e0ba12cb676c23bd2db8c3bfb1bede046ecc21de047b277c2bd085ad81/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fscreenshot-2026-12-02-at-102943-am_1214.png",
+              "url": "https://s.yimg.com/lo/mysterio/api/02c8ac7b1f2a819d4da128d5ff2f13901aed9fab338ebf7eafc518d9abc91459/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fscreenshot-2026-12-03-at-30713-pm_7902.png",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -1627,10 +1595,10 @@
           "url": "https://finance.yahoo.com/"
         },
         "canonicalUrl": {
-          "url": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html"
+          "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/video/warren-buffett-dies-at-96-what-the-greatest-investor-taught-us-153056992.html"
+          "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html"
         },
         "finance": {
           "premiumFinance": {
@@ -1638,330 +1606,76 @@
           },
           "stockTickers": [
             {
-              "symbol": "AAPL"
-            },
-            {
-              "symbol": "GOOG"
-            },
-            {
-              "symbol": "KO"
-            },
-            {
-              "symbol": "BRK-A"
-            },
-            {
-              "symbol": "STT"
-            },
-            {
-              "symbol": "F"
-            },
-            {
-              "symbol": "MRVL"
-            },
-            {
-              "symbol": "TSM"
-            },
-            {
               "symbol": "NVDA"
             },
             {
-              "symbol": "META"
+              "symbol": "AMD"
             },
             {
-              "symbol": "MSFT"
+              "symbol": "AVGO"
             },
             {
               "symbol": "AMZN"
             },
             {
-              "symbol": "PYPL"
+              "symbol": "RTX"
             },
             {
-              "symbol": "EBAY"
+              "symbol": "LMT"
             },
             {
-              "symbol": "XYZ"
+              "symbol": "BLK"
             },
             {
-              "symbol": "GS"
+              "symbol": "APO"
             },
             {
-              "symbol": "AXP"
-            },
-            {
-              "symbol": "BRK-B"
-            },
-            {
-              "symbol": "GOOGN"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "d07ac0d6-1894-3dbb-97f4-97b3368891c9",
-      "content": {
-        "id": "d07ac0d6-1894-3dbb-97f4-97b3368891c9",
-        "contentType": "STORY",
-        "title": "Scotiabank Makes Surprising U-Turn on Meta Stock",
-        "description": null,
-        "summary": "Wall Street's biggest concern could be overshadowing an opportunity.",
-        "pubDate": "2026-12-02T16:41:45Z",
-        "displayTime": "2026-12-02T16:41:45Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": null,
-        "provider": {
-          "displayName": "GuruFocus.com",
-          "url": "http://www.gurufocus.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/scotiabank-makes-surprising-u-turn-164145977.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/scotiabank-makes-surprising-u-turn-164145977.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "BNS"
-            },
-            {
-              "symbol": "SMWB"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2c44bf12-5bde-3148-a96c-0367ef8700d7",
-      "content": {
-        "id": "2c44bf12-5bde-3148-a96c-0367ef8700d7",
-        "contentType": "STORY",
-        "title": "Thermo Fisher Scientific (TMO) Rebounds as Organic Revenue Growth Improves",
-        "description": null,
-        "summary": "Coronation Fund Managers, an independent global investment manager, released its third-quarter 2026 investor letter for the “Coronation Global Equity Strategy”. The letter can be downloaded here. The strategy focuses on capital growth through strategic investments in both developed and emerging market equities. The aim is to outperform the MSCI All Country World Index over five […]",
-        "pubDate": "2026-12-02T16:12:37Z",
-        "displayTime": "2026-12-02T16:12:37Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/insidermonkey.com/84efc8e3a29cbc288bdb8dc793a14ea8.jpg",
-          "originalWidth": 3024,
-          "originalHeight": 4032,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/insidermonkey.com/84efc8e3a29cbc288bdb8dc793a14ea8.jpg",
-              "width": 3024,
-              "height": 4032,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/1d2d085d8b87bfc50c1b810e93e5b3e1e74cc1000884c08ec6f15f4c7df2cb1c/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F84efc8e3a29cbc288bdb8dc793a14ea8.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Insider Monkey",
-          "url": "http://www.insidermonkey.com"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/healthcare/articles/thermo-fisher-scientific-tmo-rebounds-161237647.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/healthcare/articles/thermo-fisher-scientific-tmo-rebounds-161237647.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "300750.SZ"
-            },
-            {
-              "symbol": "TMO"
-            },
-            {
-              "symbol": "CML.JO"
+              "symbol": "WFC"
             },
             {
               "symbol": "META"
             },
             {
-              "symbol": "AG1.DE"
+              "symbol": "BA"
+            },
+            {
+              "symbol": "LSCC"
+            },
+            {
+              "symbol": "CRWV"
+            },
+            {
+              "symbol": "GOOG"
             }
           ]
         }
       }
     },
     {
-      "id": "70f1d7c0-c76d-3b4c-988e-ff1bbdb2b283",
+      "id": "de02ea11-9584-4e7c-af12-8431fb58491e",
       "content": {
-        "id": "70f1d7c0-c76d-3b4c-988e-ff1bbdb2b283",
+        "id": "de02ea11-9584-4e7c-af12-8431fb58491e",
         "contentType": "STORY",
-        "title": "Here’s What Protects IQVIA Holdings (IQV) Against AI Replication",
+        "title": "Meta considers smartphone and 'constellation' of other AI devices",
         "description": null,
-        "summary": "Coronation Fund Managers, an independent global investment manager, released its third-quarter 2026 investor letter for the “Coronation Global Equity Strategy”. The letter can be downloaded here. The strategy focuses on capital growth through strategic investments in both developed and emerging market equities. The aim is to outperform the MSCI All Country World Index over five […]",
-        "pubDate": "2026-12-02T16:09:48Z",
-        "displayTime": "2026-12-02T16:09:48Z",
+        "summary": "Meta is open to developing a smartphone-like device.",
+        "pubDate": "2026-12-03T18:57:35Z",
+        "displayTime": "2026-12-03T18:57:35Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/insidermonkey.com/0b60ae71d40bd95950944d0469de84b4.jpg",
-          "originalWidth": 3024,
-          "originalHeight": 4032,
+          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/meta-muse-charm_0066.jpg",
+          "originalWidth": 3840,
+          "originalHeight": 2160,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/insidermonkey.com/0b60ae71d40bd95950944d0469de84b4.jpg",
-              "width": 3024,
-              "height": 4032,
+              "url": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/meta-muse-charm_0066.jpg",
+              "width": 3840,
+              "height": 2160,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/fe588f58c1bc1258f597efc3621ded68e4038525194e1a096e6833e40d4cf78d/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F0b60ae71d40bd95950944d0469de84b4.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Insider Monkey",
-          "url": "http://www.insidermonkey.com"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/healthcare/articles/protects-iqvia-holdings-iqv-against-160948035.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/healthcare/articles/protects-iqvia-holdings-iqv-against-160948035.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "300750.SZ"
-            },
-            {
-              "symbol": "CML.JO"
-            },
-            {
-              "symbol": "IQV"
-            },
-            {
-              "symbol": "AG1.DE"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "TMO"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "ed3a57a7-df5e-3420-9307-d3aae4e54ee2",
-      "content": {
-        "id": "ed3a57a7-df5e-3420-9307-d3aae4e54ee2",
-        "contentType": "STORY",
-        "title": "Meta Platforms’ (META) Unmatched Distribution Powers Muse to 5 Million U.S. Downloads in Record 22 Days",
-        "description": null,
-        "summary": "Coronation Fund Managers, an independent global investment manager, released its third-quarter 2026 investor letter for the “Coronation Global Equity Strategy”. The letter can be downloaded here. The strategy focuses on capital growth through strategic investments in both developed and emerging market equities. The aim is to outperform the MSCI All Country World Index over five […]",
-        "pubDate": "2026-12-02T16:06:58Z",
-        "displayTime": "2026-12-02T16:06:58Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/insidermonkey.com/e2a5b5f65ec073b51964942a1a69cccd.jpg",
-          "originalWidth": 3024,
-          "originalHeight": 4032,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/insidermonkey.com/e2a5b5f65ec073b51964942a1a69cccd.jpg",
-              "width": 3024,
-              "height": 4032,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/86e386c88c722c0df4d83c58b8093324b978f80404b3112fcaff989286332e0c/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2Fe2a5b5f65ec073b51964942a1a69cccd.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Insider Monkey",
-          "url": "http://www.insidermonkey.com"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-unmatched-distribution-160658946.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-unmatched-distribution-160658946.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "300750.SZ"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "CML.JO"
-            },
-            {
-              "symbol": "AG1.DE"
-            },
-            {
-              "symbol": "TMO"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "0639dd90-c9c6-4445-b515-5d59e6527c2b",
-      "content": {
-        "id": "0639dd90-c9c6-4445-b515-5d59e6527c2b",
-        "contentType": "STORY",
-        "title": "Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart",
-        "description": null,
-        "summary": "Chipmakers are building AI models, cloud providers are designing chips, and chatbot makers are getting into gadgets. The same companies increasingly compete and do business with one another, sometimes in the same market.",
-        "pubDate": "2026-12-02T16:06:27Z",
-        "displayTime": "2026-12-02T16:06:27Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/2026-12/5e16f90f-6395-4a5d-8634-5a59ec6cf311",
-          "originalWidth": 5137,
-          "originalHeight": 3425,
-          "resolutions": [
-            {
-              "url": "https://d29szjachogqwa.cloudfront.net/images/2026-12/5e16f90f-6395-4a5d-8634-5a59ec6cf311",
-              "width": 5137,
-              "height": 3425,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/d9969abe92544df65c5db56bca770009b5972f82bdb3f0dbb84c2608f1ded97e/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F5e16f90f-6395-4a5d-8634-5a59ec6cf311",
+              "url": "https://s.yimg.com/lo/mysterio/api/6c9dbcd9ac0b2239b5f250951b2108aa3f8c4ce0a65c7033f08cd7dae2418fd2/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fmeta-muse-charm_0066.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -1973,10 +1687,10 @@
           "url": "https://finance.yahoo.com/"
         },
         "canonicalUrl": {
-          "url": "https://finance.yahoo.com/technology/article/amazon-nvidia-and-openai-cant-stay-out-of-each-others-business-chart-160627907.html"
+          "url": "https://finance.yahoo.com/technology/article/meta-considers-smartphone-and-constellation-of-other-ai-devices-185735414.html"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/article/amazon-nvidia-and-openai-cant-stay-out-of-each-others-business-chart-160627907.html"
+          "url": "https://finance.yahoo.com/technology/article/meta-considers-smartphone-and-constellation-of-other-ai-devices-185735414.html"
         },
         "finance": {
           "premiumFinance": {
@@ -1984,13 +1698,66 @@
           },
           "stockTickers": [
             {
-              "symbol": "AMZN"
+              "symbol": "META"
             },
             {
-              "symbol": "NVDA"
+              "symbol": "AAPL"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "11ec341f-af44-373a-bb2b-82dda880a915",
+      "content": {
+        "id": "11ec341f-af44-373a-bb2b-82dda880a915",
+        "contentType": "STORY",
+        "title": "Market Sell-Off: 2 Consumer Tech Giants Trading Below 20 Times Forward Earnings",
+        "description": null,
+        "summary": "The market sell-off has knocked two of the most familiar names in consumer tech down to reasonable prices.",
+        "pubDate": "2026-12-03T20:50:02Z",
+        "displayTime": "2026-12-03T20:50:02Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/motleyfool.com/0998ebbc80f3f9a00517d4ab15575497.jpg",
+          "originalWidth": 1400,
+          "originalHeight": 841,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/motleyfool.com/0998ebbc80f3f9a00517d4ab15575497.jpg",
+              "width": 1400,
+              "height": 841,
+              "tag": "original"
             },
             {
-              "symbol": "OPAI.PVT"
+              "url": "https://s.yimg.com/lo/mysterio/api/43cec24685a6ccc42109e0351e2deefa3f65687aed15c66c208539a883193135/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F0998ebbc80f3f9a00517d4ab15575497.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Motley Fool",
+          "url": "http://www.fool.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.fool.com/investing/2026/12/03/market-sell-off-2-consumer-tech-giants-trading-below-20-times-forward-earnings/"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/market-sell-off-2-consumer-205002189.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "NFLX"
+            },
+            {
+              "symbol": "^IXIC"
             },
             {
               "symbol": "META"
@@ -2000,30 +1767,304 @@
       }
     },
     {
-      "id": "9eed0de6-1e79-3f60-b689-4c5057e9ecb3",
+      "id": "25815099-934c-3cf7-a5eb-44d459165915",
       "content": {
-        "id": "9eed0de6-1e79-3f60-b689-4c5057e9ecb3",
+        "id": "25815099-934c-3cf7-a5eb-44d459165915",
         "contentType": "STORY",
-        "title": "Arista Networks Just Gained 16% in a Week: Take Profits, or Buy More?",
+        "title": "This Jeff Bezos Quote Shows Why Agentic AI Shopping Is Taking Off. Which Stocks Will Win?",
         "description": null,
-        "summary": "Key TakeawaysArista Networks shares rose 16. 1% in the past week as AI networking stocks, Broadcom and Credo among them, recovered from a late-November selloff.",
-        "pubDate": "2026-12-02T16:05:43Z",
-        "displayTime": "2026-12-02T16:05:43Z",
+        "summary": "This holiday season could ring in the new shopping technology.",
+        "pubDate": "2026-12-03T19:50:02Z",
+        "displayTime": "2026-12-03T19:50:02Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/365982ade605694f9841b822cd35a09a",
+          "originalUrl": "https://media.zenfs.com/en/motleyfool.com/cb19922bbc8271fb361b9e48eb69778a.png",
+          "originalWidth": 1280,
+          "originalHeight": 853,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/motleyfool.com/cb19922bbc8271fb361b9e48eb69778a.png",
+              "width": 1280,
+              "height": 853,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/b48dd360c7d3f23eb1a90bbde1696263a34c4e0f692cd267560a2a3474e13c72/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fcb19922bbc8271fb361b9e48eb69778a.png",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Motley Fool",
+          "url": "http://www.fool.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.fool.com/investing/2026/12/03/this-jeff-bezos-quote-shows-why-agentic-ai-shopping-is-taking-off-which-stocks-will-win/"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jeff-bezos-quote-shows-why-195002845.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "OPAI.PVT"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "e8cf3734-1aed-3087-8d78-144827118cc8",
+      "content": {
+        "id": "e8cf3734-1aed-3087-8d78-144827118cc8",
+        "contentType": "STORY",
+        "title": "BofA calls MongoDB stock 'good but not good enough' after beat",
+        "description": null,
+        "summary": "The database company topped estimates, yet one missing ingredient keeps MongoDB stock from earning a richer valuation.",
+        "pubDate": "2026-12-03T19:37:27Z",
+        "displayTime": "2026-12-03T19:37:27Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/thestreet_881/a29e9e38085f875ba06b5accfd7fdde0.jpg",
+          "originalWidth": 3840,
+          "originalHeight": 2559,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/thestreet_881/a29e9e38085f875ba06b5accfd7fdde0.jpg",
+              "width": 3840,
+              "height": 2559,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/68ff2143001318ff80ec7ec520deb6903aa5b67da0a6c852aef79650a08e7208/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2Fa29e9e38085f875ba06b5accfd7fdde0.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "TheStreet",
+          "url": "https://www.thestreet.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.thestreet.com/investing/bofa-mongodb-stock-good-not-good-enough"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-calls-mongodb-stock-good-193727696.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "MDB"
+            },
+            {
+              "symbol": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "cb475a76-510e-39f9-b3d1-6af98dffb5ae",
+      "content": {
+        "id": "cb475a76-510e-39f9-b3d1-6af98dffb5ae",
+        "contentType": "VIDEO",
+        "title": "Bro makes $600K MRR hunting down copycats on the internet 🤯",
+        "description": "Meet the guy Oliver. He started Tabs Chocolate at 19, scaled it to $11M a year, and sold it for millions. Now he’s building Bustem, which finds and takes down the copycats, counterfeits, and unauthorized resellers ripping off e-commerce brands.<br><br>Version one was pure software. He beta tested it for free with about 30 brands.<br><br>Full video: <a href=\"https://www.youtube.com/watch?v=PoEJ9t9rUb4\">https://www.youtube.com/watch?v=PoEJ9t9rUb4</a>",
+        "summary": "Meet the guy Oliver. He started Tabs Chocolate at 19, scaled it to $11M a year, and sold it for millions. Now he’s building Bustem, which finds and takes down the copycats, counterfeits, and unauthorized resellers ripping off e-commerce brands.Version one was pure software. He beta tested it for free with about 30 brands.Full video: https://www.youtube.com/watch?v=PoEJ9t9rUb4",
+        "pubDate": "2026-12-03T19:33:36Z",
+        "displayTime": "2026-12-03T19:33:36Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6415665815001/5535ff8c-90a2-4a1c-8449-7fc00ef4e564/main/1280x720/24s114ms/match/image.jpg",
           "originalWidth": 1280,
           "originalHeight": 720,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/tikr_258/365982ade605694f9841b822cd35a09a",
+              "url": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6415665815001/5535ff8c-90a2-4a1c-8449-7fc00ef4e564/main/1280x720/24s114ms/match/image.jpg",
               "width": 1280,
               "height": 720,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/ced3fd02986cd86f3a30b2ef1104f0e46b79c610f3cd34c76af56146891f1c9d/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F365982ade605694f9841b822cd35a09a",
+              "url": "https://s.yimg.com/lo/mysterio/api/e8da738a19378aac81a6954699a5ef7361216cc641ae73de4902718684866582/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fcf-images.us-east-1.prod.boltdns.net%2Fv1%2Fjit%2F6415665815001%2F5535ff8c-90a2-4a1c-8449-7fc00ef4e564%2Fmain%2F1280x720%2F24s114ms%2Fmatch%2Fimage.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Starter Story",
+          "url": "https://www.starterstory.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://starterstory.videonest.co/videos/2537245/bro-makes-600k-mrr-hunting-down-copycats-on-the-in-VoyMpbTEIu"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/video/bro-makes-600k-mrr-hunting-193336142.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "87e0d1a2-1677-32cd-81b0-a42ebf068488",
+      "content": {
+        "id": "87e0d1a2-1677-32cd-81b0-a42ebf068488",
+        "contentType": "STORY",
+        "title": "Meta Platforms (META) Nears Multibillion Dollar AI Chip Leasing Deals",
+        "description": null,
+        "summary": "Meta Platforms (NasdaqGS:META) is close to signing multi billion dollar agreements to lease AI chip capacity from Crux AI and Google Cloud. The proposed deals would secure hundreds of megawatts of compute power dedicated to Meta's next generation AI workloads. Crux AI, a venture backed by Alphabet and Blackstone, would become a key infrastructure supplier alongside Google Cloud in these arrangements. The planned multi billion dollar AI chip leasing deals through Crux AI and Google Cloud only...",
+        "pubDate": "2026-12-03T19:07:56Z",
+        "displayTime": "2026-12-03T19:07:56Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/simply_wall_st__316/e70faf69adb58a11417039c474d60f34.jpg",
+          "originalWidth": 1600,
+          "originalHeight": 900,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/simply_wall_st__316/e70faf69adb58a11417039c474d60f34.jpg",
+              "width": 1600,
+              "height": 900,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/231dfbf51d1cca0096bec1fec1610e257bbb84b1ec2ebe37a48385f638efd902/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Fe70faf69adb58a11417039c474d60f34.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Simply Wall St.",
+          "url": "https://simplywall.st/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-nears-multibillion-190756776.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-nears-multibillion-190756776.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "GOOGN"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "c51651b9-7b33-3bed-9652-74a71f7001d2",
+      "content": {
+        "id": "c51651b9-7b33-3bed-9652-74a71f7001d2",
+        "contentType": "STORY",
+        "title": "Destination XL joins Meta’s Muse as shoppers shift to AI",
+        "description": null,
+        "summary": "Dave Potter, senior vice president of technology at DXL, said its plus-size shoppers are already asking AI “where to find clothes that fit.”",
+        "pubDate": "2026-12-03T18:23:00Z",
+        "displayTime": "2026-12-03T18:23:00Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/retail_dive_367/e2ca1892e4ea9df17aec236c8ecdbba6",
+          "originalWidth": 1600,
+          "originalHeight": 900,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/retail_dive_367/e2ca1892e4ea9df17aec236c8ecdbba6",
+              "width": 1600,
+              "height": 900,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/cf475d1bd4bb259d54a083aeca37f6d3a2cc881a78951dbd399d9bb41b1df9a2/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fretail_dive_367%2Fe2ca1892e4ea9df17aec236c8ecdbba6",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Retail Dive",
+          "url": "https://retaildive.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782/"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/destination-xl-joins-meta-muse-182300794.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "f95f8248-f16c-3fef-8904-4715f934bc38",
+      "content": {
+        "id": "f95f8248-f16c-3fef-8904-4715f934bc38",
+        "contentType": "STORY",
+        "title": "CoreWeave Soars 7% as $4.3 Billion Meta-Backed Chip Loan Draws Over $8 Billion in Orders",
+        "description": null,
+        "summary": "Key TakeawaysCoreWeave shares rose 7% after its $4. 3 billion loan, tied to a Meta contract, drew more than $8 billion in orders.",
+        "pubDate": "2026-12-03T18:05:11Z",
+        "displayTime": "2026-12-03T18:05:11Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/e9a2b19e61b32f8e337521561dc347b0",
+          "originalWidth": 1280,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/tikr_258/e9a2b19e61b32f8e337521561dc347b0",
+              "width": 1280,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/7b2a9a9184023a52da3e0741aae640ffd10f027e939ac0c4bdf9b44bf4770159/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fe9a2b19e61b32f8e337521561dc347b0",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -2035,10 +2076,10 @@
           "url": "https://www.tikr.com/"
         },
         "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/arista-networks-just-gained-16-in-a-week-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261202-m7g2rq49"
+          "url": "https://www.tikr.com/blog/coreweave-soars-7-as-4-3-billion-meta-backed-chip-loan-draws-over-8-billion-in-orders?ref=yahoofinance&tlnk=yf-261203-xwqvm724"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-just-gained-16-160543363.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-soars-7-4-3-180511400.html"
         },
         "finance": {
           "premiumFinance": {
@@ -2046,143 +2087,49 @@
           },
           "stockTickers": [
             {
-              "symbol": "ANET"
-            },
-            {
-              "symbol": "AVGO"
-            },
-            {
-              "symbol": "CRDO"
-            },
-            {
-              "symbol": "MSFT"
+              "symbol": "CRWV"
             },
             {
               "symbol": "META"
+            },
+            {
+              "symbol": "CORZ"
+            },
+            {
+              "symbol": "APLD"
+            },
+            {
+              "symbol": "NVDA"
             }
           ]
         }
       }
     },
     {
-      "id": "91279595-48cd-3743-a06d-2ac222336d6c",
+      "id": "ab468e8b-cd92-39ec-803b-5c1418b61db0",
       "content": {
-        "id": "91279595-48cd-3743-a06d-2ac222336d6c",
+        "id": "ab468e8b-cd92-39ec-803b-5c1418b61db0",
         "contentType": "STORY",
-        "title": "OpenAI widens Dots AI agent rollout to challenge Meta in digital assistants",
+        "title": "Strong Ad Revenue Acceleration Reaffirms AI Monetization Strategy for Meta Platforms (META)",
         "description": null,
-        "summary": "Investing.com -- OpenAI (NASDAQ:OAI) is expanding access to its proactive artificial intelligence agent, Dots, to subscribers on its $20-per-month ChatGPT Plus plan globally, while extending availability across paid tiers in the European Economic Area, the U.K., and Switzerland. The Wednesday rollout marks a strategic effort to capture market share in the rapidly evolving sector for autonomous digital assistants, leveraging an existing user base of more than 1.2 billion weekly active users and o",
-        "pubDate": "2026-12-02T15:57:56Z",
-        "displayTime": "2026-12-02T15:57:56Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": null,
-        "provider": {
-          "displayName": "Investing.com",
-          "url": "https://www.investing.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/openai-widens-dots-ai-agent-155756348.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/openai-widens-dots-ai-agent-155756348.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "OPAI.PVT"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "OAI"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "1805a09c-9457-3462-b29e-25cc08c3f39d",
-      "content": {
-        "id": "1805a09c-9457-3462-b29e-25cc08c3f39d",
-        "contentType": "STORY",
-        "title": "Do You Really Understand Meta Stock's Risk?",
-        "description": null,
-        "summary": "For questions about this article or underlying research, email help@trefis.com.",
-        "pubDate": "2026-12-02T15:42:49Z",
-        "displayTime": "2026-12-02T15:42:49Z",
+        "summary": "Invesco Distributors, Inc., an investment management firm, released its third-quarter 2026 investor letter for “Invesco Main Street Fund”. The letter can be downloaded here. The Fund’s Class A shares returned 2.50% at net asset value (NAV) in the third quarter of 2026 compared to 2.30% for the S&P 500 Index. Favorable stock selection in industrials, […]",
+        "pubDate": "2026-12-03T17:48:54Z",
+        "displayTime": "2026-12-03T17:48:54Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/trefis_142/8d6c8a51b8ea7237028c2294730d2dd9.jpg",
-          "originalWidth": 1920,
-          "originalHeight": 1280,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/trefis_142/8d6c8a51b8ea7237028c2294730d2dd9.jpg",
-              "width": 1920,
-              "height": 1280,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/77432b53f5713a1d2b57ffa38d3568d7868f786bb02d396eccd7aef7bc39736d/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2F8d6c8a51b8ea7237028c2294730d2dd9.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Trefis",
-          "url": "https://www.trefis.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.trefis.com/stock/meta/articles/630511/do-you-really-understand-meta-stocks-risk/2026-12-02"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/really-understand-meta-stocks-risk-154249405.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "META"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "1bde300e-c7ec-3e79-9024-c6b0ce6fc134",
-      "content": {
-        "id": "1bde300e-c7ec-3e79-9024-c6b0ce6fc134",
-        "contentType": "STORY",
-        "title": "Launch of Agentic AI Tool ‘Muse’ Validates Meta Platforms’ (META) Heavy AI Infrastructure Investments",
-        "description": null,
-        "summary": "Weitz Investment Management, an investment management firm, released its third-quarter 2026 investor letter for the “Multi Cap Equity Fund”. The letter can be downloaded here. In the third quarter, the Fund’s Institutional Class returned -1.60% compared to +1.37% for the Bloomberg 3000 Index. The portfolio and the broader benchmark moved modestly in opposite directions, despite […]",
-        "pubDate": "2026-12-02T15:37:20Z",
-        "displayTime": "2026-12-02T15:37:20Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/insidermonkey.com/693bdd322b8429eac6d9354b432480ca.jpg",
+          "originalUrl": "https://media.zenfs.com/en/insidermonkey.com/041922c0ba4fdf95099b81c56134872f.jpg",
           "originalWidth": 3024,
           "originalHeight": 4032,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/insidermonkey.com/693bdd322b8429eac6d9354b432480ca.jpg",
+              "url": "https://media.zenfs.com/en/insidermonkey.com/041922c0ba4fdf95099b81c56134872f.jpg",
               "width": 3024,
               "height": 4032,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/d82336bb81aa072bef54eebcc1bdf8779a41a2bac36e22fd905000d17b4fb016/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F693bdd322b8429eac6d9354b432480ca.jpg",
+              "url": "https://s.yimg.com/lo/mysterio/api/918c86d6f4abbe07cfa255eafb07408e6e5755ec73d5a67041250514fe2d74bf/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F041922c0ba4fdf95099b81c56134872f.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -2194,10 +2141,10 @@
           "url": "http://www.insidermonkey.com"
         },
         "canonicalUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/launch-agentic-ai-tool-muse-153720300.html"
+          "url": "https://finance.yahoo.com/technology/articles/strong-ad-revenue-acceleration-reaffirms-174854576.html"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/launch-agentic-ai-tool-muse-153720300.html"
+          "url": "https://finance.yahoo.com/technology/articles/strong-ad-revenue-acceleration-reaffirms-174854576.html"
         },
         "finance": {
           "premiumFinance": {
@@ -2206,6 +2153,9 @@
           "stockTickers": [
             {
               "symbol": "META"
+            },
+            {
+              "symbol": "^GSPC"
             }
           ]
         }
