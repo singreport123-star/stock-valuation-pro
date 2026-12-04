@@ -2,7 +2,7 @@
   "metadata": {
     "ticker": "2330",
     "market": "TW",
-    "ts": "2026-12-03T21:16:28.328584"
+    "ts": "2026-12-04T10:53:15.399121"
   },
   "financials": {
     "annual": {
@@ -27335,12 +27335,354 @@
         "buy": 358000,
         "name": "Investment_Trust",
         "sell": 802234
+      },
+      {
+        "date": "2026-12-04",
+        "stock_id": "2330",
+        "buy": 13384643,
+        "name": "Foreign_Investor",
+        "sell": 20232660
+      },
+      {
+        "date": "2026-12-04",
+        "stock_id": "2330",
+        "buy": 0,
+        "name": "Foreign_Dealer_Self",
+        "sell": 0
+      },
+      {
+        "date": "2026-12-04",
+        "stock_id": "2330",
+        "buy": 61411,
+        "name": "Investment_Trust",
+        "sell": 390508
+      },
+      {
+        "date": "2026-12-04",
+        "stock_id": "2330",
+        "buy": 180000,
+        "name": "Dealer_self",
+        "sell": 477000
+      },
+      {
+        "date": "2026-12-04",
+        "stock_id": "2330",
+        "buy": 131123,
+        "name": "Dealer_Hedging",
+        "sell": 468400
       }
     ],
     "margin_trading": [],
     "cb_transaction": []
   },
   "news": [
+    {
+      "id": "e8eb3f98-2684-32ef-a8cc-2d40eff250bd",
+      "content": {
+        "id": "e8eb3f98-2684-32ef-a8cc-2d40eff250bd",
+        "contentType": "STORY",
+        "title": "Market Chatter: Taiwan Semiconductor Manufacturing to Reassess Taiwan Expansion Sites Following Longtan Park Approval",
+        "description": null,
+        "summary": "Taiwan Semiconductor Manufacturing (TSM) will continue working with authorities to evaluate potentia",
+        "pubDate": "2026-12-04T09:35:07Z",
+        "displayTime": "2026-12-04T09:35:07Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": null,
+        "provider": {
+          "displayName": "MT Newswires",
+          "url": "https://www.mtnewswires.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-taiwan-semiconductor-manufacturing-093507597.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-taiwan-semiconductor-manufacturing-093507597.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": true
+          },
+          "stockTickers": [
+            {
+              "symbol": "TSM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "67b35116-fdae-3bd6-be85-35c51cf0ac67",
+      "content": {
+        "id": "67b35116-fdae-3bd6-be85-35c51cf0ac67",
+        "contentType": "STORY",
+        "title": "The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler",
+        "description": null,
+        "summary": "CRM, CSCO, CRWD, TSM and MDB offer big data exposure, backed by AI demand, strong guidance, expanding platforms and improving earnings prospects.",
+        "pubDate": "2026-12-04T07:46:00Z",
+        "displayTime": "2026-12-04T07:46:00Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/zacks.com/a93223749b9366fe082c80e40b692962.jpg_up.jpg",
+          "originalWidth": 1280,
+          "originalHeight": 807,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/zacks.com/a93223749b9366fe082c80e40b692962.jpg_up.jpg",
+              "width": 1280,
+              "height": 807,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/cc6a4fca936994febfd2de024702d3175df5d186b637f581da4f19f37b976927/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2Fa93223749b9366fe082c80e40b692962.jpg_up.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Zacks",
+          "url": "http://www.zacks.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-salesforce-074600231.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-salesforce-074600231.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "CSCO"
+            },
+            {
+              "symbol": "CRWD"
+            },
+            {
+              "symbol": "CRM"
+            },
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "MDB"
+            },
+            {
+              "symbol": "ZS"
+            },
+            {
+              "symbol": "TSM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "705f2ab2-dd76-3aa8-b200-f8ca1b00bea6",
+      "content": {
+        "id": "705f2ab2-dd76-3aa8-b200-f8ca1b00bea6",
+        "contentType": "STORY",
+        "title": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn",
+        "description": null,
+        "summary": "Amazon said it is one of the top five chip customers for TSMC.",
+        "pubDate": "2026-12-04T07:31:42Z",
+        "displayTime": "2026-12-04T07:31:42Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/stocktwits_383/d943f32cd632efd91294e83ea81789f2.jpg",
+          "originalWidth": 594,
+          "originalHeight": 396,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/stocktwits_383/d943f32cd632efd91294e83ea81789f2.jpg",
+              "width": 594,
+              "height": 396,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/f46cd7e91e2acf546761097ecdd168f0f9f80275d55b6e3318205fe57b26dd80/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fd943f32cd632efd91294e83ea81789f2.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Stocktwits",
+          "url": "https://stocktwits.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://stocktwits.com/news-articles/markets/equity/amazon-reportedly-eyes-samsung-and-skhy-for-trainium4-analyst-sees-tsmc-moment-in-memory-s-next-downturn/cN548nFR9rS"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/amazon-reportedly-eyes-samsung-skhy-073142598.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "AMZN"
+            },
+            {
+              "symbol": "005930.KS"
+            },
+            {
+              "symbol": "SKHY"
+            },
+            {
+              "symbol": "TSM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "155045c4-d3c4-3b79-a0de-cbc62396371c",
+      "content": {
+        "id": "155045c4-d3c4-3b79-a0de-cbc62396371c",
+        "contentType": "STORY",
+        "title": "“The Entire AI Bubble Rests on Nvidia” Selling $670 Billion of GPUs Next Year, Warns Ed Zitron",
+        "description": null,
+        "summary": "Key TakeawaysEd Zitron says the AI bubble rests on Nvidia (NVDA:NASDAQ) selling $670 billion of GPUs next year, and analysts expect $725 billion of total revenue in fiscal 2028. Zitron estimates about $200 billion of GPUs already sit uninstalled, which would mean buyers are ordering faster than they can use them.",
+        "pubDate": "2026-12-04T04:27:32Z",
+        "displayTime": "2026-12-04T04:27:32Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/4651ae278df3715fd4c7a8b3ef012872",
+          "originalWidth": 1280,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/tikr_258/4651ae278df3715fd4c7a8b3ef012872",
+              "width": 1280,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/0c3719312a1c9554f38443de1f3498604dacdf665a38beb8a93c0232211bb551/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F4651ae278df3715fd4c7a8b3ef012872",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "TIKR",
+          "url": "https://www.tikr.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.tikr.com/blog/the-entire-ai-bubble-rests-on-nvidia-selling-670-billion-of-gpus-next-year-warns-ed-zitron?ref=yahoofinance&tlnk=yf-261204-h2xv2mhh"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/entire-ai-bubble-rests-nvidia-042732244.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "NVDA"
+            },
+            {
+              "symbol": "SMCI"
+            },
+            {
+              "symbol": "TSM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "94eddfd2-9cca-44bf-b6da-584fede9f0dc",
+      "content": {
+        "id": "94eddfd2-9cca-44bf-b6da-584fede9f0dc",
+        "contentType": "VIDEO",
+        "title": "Nvidia admits its chips reach China: What that costs shareholders",
+        "description": "<p>Jensen Huang said something on Capitol Hill today that hits Nvidia's business directly: for the first time, he publicly admitted computers loaded with Nvidia chips are being smuggled into China. Deirdre Bosa explains why that admission means Washington is about to make tracking those chips Nvidia's job, and why the $10 billion in sales billed to Singapore in a single quarter, a line Nvidia quietly stopped reporting, is now the number to watch.</p>",
+        "summary": "Jensen Huang said something on Capitol Hill today that hits Nvidia's business directly: for the first time, he publicly admitted computers loaded with Nvidia chips are being smuggled into China. Deirdre Bosa explains why that admission means Washington is about to make tracking those chips Nvidia's job, and why the $10 billion in sales billed to Singapore in a single quarter, a line Nvidia quietly stopped reporting, is now the number to watch.",
+        "pubDate": "2026-12-03T22:13:02Z",
+        "displayTime": "2026-12-03T22:13:02Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/dblive123site_4744.jpg",
+          "originalWidth": 1920,
+          "originalHeight": 1080,
+          "resolutions": [
+            {
+              "url": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/dblive123site_4744.jpg",
+              "width": 1920,
+              "height": 1080,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/bf0991b985b7eb4c92d0cd265d7635e0bb90f56c14881c377110d84fdb4cafd3/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fdblive123site_4744.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Yahoo Finance Video",
+          "url": "https://finance.yahoo.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "NVDA"
+            },
+            {
+              "symbol": "ANT"
+            },
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "AMD"
+            },
+            {
+              "symbol": "TXN"
+            },
+            {
+              "symbol": "INTC"
+            },
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "CRM"
+            },
+            {
+              "symbol": "TSLA"
+            },
+            {
+              "symbol": "SPCX"
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "baed34e0-0a60-39cd-a795-9e8ab2836ffb",
       "content": {
@@ -27654,292 +27996,6 @@
           ]
         }
       }
-    },
-    {
-      "id": "adb1bc70-6eb7-3b6e-a433-2e74a441cc72",
-      "content": {
-        "id": "adb1bc70-6eb7-3b6e-a433-2e74a441cc72",
-        "contentType": "STORY",
-        "title": "Taiwan Semiconductor Just Dropped 24% to $371—Why I Can’t Stop Buying Before Wall Street Wakes Up",
-        "description": null,
-        "summary": "Every dip this fall, one investor has answered the same way: buy more. The business keeps accelerating, analysts keep raising estimates, and a Taiwan-sized risk looms over it all. Here is how he sizes the bet against NVIDIA and Intel.",
-        "pubDate": "2026-12-03T12:15:45Z",
-        "displayTime": "2026-12-03T12:15:45Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/05d687489546e09e093ea71d1a56e4ef",
-          "originalWidth": 2560,
-          "originalHeight": 1440,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/24_7_wall_st__718/05d687489546e09e093ea71d1a56e4ef",
-              "width": 2560,
-              "height": 1440,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/8567e82820456bdf5bbd368343d6239aa3b638295a489cd8645c6effa7858984/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F05d687489546e09e093ea71d1a56e4ef",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "24/7 Wall St.",
-          "url": "https://247wallst.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://247wallst.com/investing/2026/12/03/taiwan-semiconductor-just-dropped-24-to-371-why-i-cant-stop-buying-before-wall-street-wakes-up/"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-just-dropped-24-121545066.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "TSM"
-            },
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "INTC"
-            },
-            {
-              "symbol": "TSM"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "02a59075-71b3-3ccc-a0e9-9f978dd77e24",
-      "content": {
-        "id": "02a59075-71b3-3ccc-a0e9-9f978dd77e24",
-        "contentType": "STORY",
-        "title": "Taiwan Matches China As US Supplier. Is Nvidia Exposed?",
-        "description": null,
-        "summary": "Today's big story: Buy, Sell Or Hold Nvidia Stock At $152.",
-        "pubDate": "2026-12-03T11:41:00Z",
-        "displayTime": "2026-12-03T11:41:00Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/trefis_142/0c671814b5d1d306f8ab3faf420434a9.jpg",
-          "originalWidth": 1280,
-          "originalHeight": 720,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/trefis_142/0c671814b5d1d306f8ab3faf420434a9.jpg",
-              "width": 1280,
-              "height": 720,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/cf0b0284354c27050fe8534ff48f6b9c86eb51e5bb2f6c568bd8e9b8def7d366/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2F0c671814b5d1d306f8ab3faf420434a9.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Trefis",
-          "url": "https://www.trefis.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.trefis.com/stock/tsm/articles/630747/taiwan-matches-china-as-us-supplier-is-nvidia-exposed/2026-12-03"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-matches-china-us-supplier-114100540.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "TSM"
-            },
-            {
-              "symbol": "AMD"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "287ae356-3143-3d96-9e2b-b138885fb154",
-      "content": {
-        "id": "287ae356-3143-3d96-9e2b-b138885fb154",
-        "contentType": "STORY",
-        "title": "Prediction: This Will Be Taiwan Semiconductor's Stock Price by the End of 2027",
-        "description": null,
-        "summary": "Taiwan Semiconductor has plunged in recent months.",
-        "pubDate": "2026-12-03T11:35:02Z",
-        "displayTime": "2026-12-03T11:35:02Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/motleyfool.com/e36d7b0a3a87641a90056c6676d8594b.jpg",
-          "originalWidth": 1400,
-          "originalHeight": 840,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/motleyfool.com/e36d7b0a3a87641a90056c6676d8594b.jpg",
-              "width": 1400,
-              "height": 840,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/ca9b37b71ae3547875e64f765d0b252079558425fc44c48a1c5802f7ae1ca45d/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fe36d7b0a3a87641a90056c6676d8594b.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Motley Fool",
-          "url": "http://www.fool.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.fool.com/investing/2026/12/03/prediction-this-will-be-taiwan-semiconductor-s-stock-price-by-the-end-of-2027/"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-taiwan-semiconductors-stock-price-113502388.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "TSM"
-            },
-            {
-              "symbol": "AMD"
-            },
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "AVGO"
-            },
-            {
-              "symbol": "AAPL"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "278c6e13-8c78-385c-a02b-8445ebd0913f",
-      "content": {
-        "id": "278c6e13-8c78-385c-a02b-8445ebd0913f",
-        "contentType": "STORY",
-        "title": "Tesla Stocks Slip 1.15% as Terafab Chip Plant Faces Delays",
-        "description": null,
-        "summary": "A key ASML tool slipped to early 2027, pushing Tesla to explore Intel as a backup manufacturer for its AI chips.",
-        "pubDate": "2026-12-03T11:30:09Z",
-        "displayTime": "2026-12-03T11:30:09Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": null,
-        "provider": {
-          "displayName": "GuruFocus.com",
-          "url": "http://www.gurufocus.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-slip-1-15-113009911.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-slip-1-15-113009911.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "TSLA"
-            },
-            {
-              "symbol": "INTC"
-            },
-            {
-              "symbol": "ASML"
-            },
-            {
-              "symbol": "TSM"
-            },
-            {
-              "symbol": "SPCX"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "1b72dcdf-ce04-3ba9-9b87-e2d0a0376067",
-      "content": {
-        "id": "1b72dcdf-ce04-3ba9-9b87-e2d0a0376067",
-        "contentType": "STORY",
-        "title": "TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips",
-        "description": null,
-        "summary": "New U.S. rules limit Chinese designers' access to TSMC, while Chinese cloud giants steer AI budgets toward domestic chips.",
-        "pubDate": "2026-12-03T11:21:50Z",
-        "displayTime": "2026-12-03T11:21:50Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": null,
-        "provider": {
-          "displayName": "GuruFocus.com",
-          "url": "http://www.gurufocus.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-slide-2-62-112150655.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-slide-2-62-112150655.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "TSM"
-            },
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "BABA"
-            },
-            {
-              "symbol": "0700.HK"
-            },
-            {
-              "symbol": "005930.KS"
-            },
-            {
-              "symbol": "2454.TW"
-            },
-            {
-              "symbol": "TSM"
-            }
-          ]
-        }
-      }
     }
   ],
   "info": {
@@ -28048,44 +28104,44 @@
     "executiveTeam": [],
     "maxAge": 86400,
     "priceHint": 2,
-    "previousClose": 2310.0,
-    "open": 2300.0,
-    "dayLow": 2280.0,
-    "dayHigh": 2330.0,
-    "regularMarketPreviousClose": 2310.0,
-    "regularMarketOpen": 2300.0,
-    "regularMarketDayLow": 2280.0,
-    "regularMarketDayHigh": 2330.0,
+    "previousClose": 2315.0,
+    "open": 2330.0,
+    "dayLow": 2255.0,
+    "dayHigh": 2335.0,
+    "regularMarketPreviousClose": 2315.0,
+    "regularMarketOpen": 2330.0,
+    "regularMarketDayLow": 2255.0,
+    "regularMarketDayHigh": 2335.0,
     "dividendRate": 24.0,
     "dividendYield": 1.04,
     "exDividendDate": 1796860800,
     "payoutRatio": 0.24620001,
     "fiveYearAvgDividendYield": 1.5,
-    "beta": 1.233,
-    "trailingPE": 23.750898,
-    "forwardPE": 15.438168,
-    "volume": 24796753,
-    "regularMarketVolume": 24796753,
-    "averageVolume": 30541683,
-    "averageVolume10days": 48334105,
-    "averageDailyVolume10Day": 48334105,
-    "bid": 0.0,
-    "ask": 0.0,
+    "beta": 1.236,
+    "trailingPE": 23.136772,
+    "forwardPE": 15.071385,
+    "volume": 28030849,
+    "regularMarketVolume": 28030849,
+    "averageVolume": 30429779,
+    "averageVolume10days": 45854258,
+    "averageDailyVolume10Day": 45854258,
+    "bid": 2265.0,
+    "ask": 2270.0,
     "bidSize": 0,
     "askSize": 0,
-    "marketCap": 60033425473536,
+    "marketCap": 58607148204032,
     "fiftyTwoWeekLow": 1415.0,
     "fiftyTwoWeekHigh": 2590.0,
     "allTimeHigh": 2590.0,
     "allTimeLow": 26.918774,
-    "fulldayPrice": 2315.0,
-    "fulldayChange": 5.0,
-    "fulldayChangePercent": 0.21645021,
-    "priceToSalesTrailing12Months": 12.140676,
-    "fiftyDayAverage": 2354.1,
-    "twoHundredDayAverage": 2261.325,
+    "fulldayPrice": 2260.0,
+    "fulldayChange": -55.0,
+    "fulldayChangePercent": -2.37581,
+    "priceToSalesTrailing12Months": 11.852237,
+    "fiftyDayAverage": 2350.4,
+    "twoHundredDayAverage": 2263.325,
     "trailingAnnualDividendRate": 28.0,
-    "trailingAnnualDividendYield": 0.012121212,
+    "trailingAnnualDividendYield": 0.012095032,
     "currency": "TWD",
     "tradeable": false,
     "enterpriseValue": 57131524947968,
@@ -28093,28 +28149,28 @@
     "floatShares": 23651872822,
     "sharesOutstanding": 25932364970,
     "heldPercentInsiders": 0.0005,
-    "heldPercentInstitutions": 0.43285,
+    "heldPercentInstitutions": 0.43278,
     "impliedSharesOutstanding": 25932364970,
     "bookValue": 269.852,
-    "priceToBook": 8.578777,
+    "priceToBook": 8.374962,
     "lastFiscalYearEnd": 1767139200,
     "nextFiscalYearEnd": 1798675200,
     "mostRecentQuarter": 1790726400,
     "earningsQuarterlyGrowth": 0.687,
     "netIncomeToCommon": 2527571476480,
-    "trailingEps": 97.47,
+    "trailingEps": 97.68,
     "forwardEps": 149.95303,
     "pegRatio": 0.68,
     "lastSplitFactor": "1.005:1",
     "lastSplitDate": 1247616000,
     "enterpriseToRevenue": 11.554,
     "enterpriseToEbitda": 15.869,
-    "52WeekChange": 0.5986159,
+    "52WeekChange": 0.6020762,
     "SandP52WeekChange": 0.07935405,
     "lastDividendValue": 9.0,
     "lastDividendDate": 1804723200,
     "quoteType": "EQUITY",
-    "currentPrice": 2315.0,
+    "currentPrice": 2260.0,
     "targetHighPrice": 5000.0,
     "targetLowPrice": 2700.0,
     "targetMeanPrice": 3417.0,
@@ -28150,17 +28206,44 @@
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
     "exchange": "TAI",
+    "sourceInterval": 20,
+    "exchangeDataDelayedBy": 20,
+    "averageAnalystRating": "1.3 - Strong Buy",
+    "cryptoTradeable": false,
+    "hasPrePostMarketData": false,
+    "firstTradeDateMilliseconds": 946947600000,
+    "regularMarketChange": -55.0,
+    "regularMarketChangePercent": -2.37581,
+    "regularMarketPrice": 2260.0,
+    "regularMarketDayRange": "2255.0 - 2335.0",
+    "fullExchangeName": "Taiwan",
+    "averageDailyVolume3Month": 30429779,
+    "fiftyTwoWeekLowChange": 845.0,
+    "fiftyTwoWeekLowChangePercent": 0.59717315,
+    "fiftyTwoWeekRange": "1415.0 - 2590.0",
+    "fiftyTwoWeekHighChange": -330.0,
+    "fiftyTwoWeekHighChangePercent": -0.12741312,
+    "fiftyTwoWeekChangePercent": 60.20762,
+    "earningsTimestamp": 1792042200,
+    "earningsTimestampStart": 1799920800,
+    "earningsTimestampEnd": 1799920800,
+    "earningsCallTimestampStart": 1792044000,
+    "earningsCallTimestampEnd": 1792044000,
+    "isEarningsDateEstimate": true,
+    "epsTrailingTwelveMonths": 97.68,
+    "epsForward": 149.95303,
+    "epsCurrentYear": 110.62572,
+    "priceEpsCurrentYear": 20.429247,
+    "fiftyDayAverageChange": -90.3999,
+    "fiftyDayAverageChangePercent": -0.0384615,
+    "twoHundredDayAverageChange": -3.3249512,
+    "twoHundredDayAverageChangePercent": -0.001469056,
     "messageBoardId": "finmb_380075",
     "exchangeTimezoneName": "Asia/Taipei",
     "exchangeTimezoneShortName": "CST",
     "gmtOffSetMilliseconds": 28800000,
     "market": "tw_market",
     "esgPopulated": false,
-    "sourceInterval": 20,
-    "exchangeDataDelayedBy": 20,
-    "averageAnalystRating": "1.3 - Strong Buy",
-    "marketState": "PREPRE",
-    "cryptoTradeable": false,
     "corporateActions": [
       {
         "header": "Dividend",
@@ -28172,37 +28255,10 @@
         }
       }
     ],
-    "regularMarketTime": 1796275802,
+    "regularMarketTime": 1796362203,
+    "marketState": "POSTPOST",
     "shortName": "TAIWAN SEMICONDUCTOR MANUFACTUR",
     "longName": "Taiwan Semiconductor Manufacturing Company Limited",
-    "regularMarketChange": 5.0,
-    "regularMarketChangePercent": 0.21645021,
-    "regularMarketPrice": 2315.0,
-    "regularMarketDayRange": "2280.0 - 2330.0",
-    "fullExchangeName": "Taiwan",
-    "averageDailyVolume3Month": 30541683,
-    "fiftyTwoWeekLowChange": 900.0,
-    "fiftyTwoWeekLowChangePercent": 0.6360424,
-    "fiftyTwoWeekRange": "1415.0 - 2590.0",
-    "fiftyTwoWeekHighChange": -275.0,
-    "fiftyTwoWeekHighChangePercent": -0.106177606,
-    "fiftyTwoWeekChangePercent": 59.861588,
-    "hasPrePostMarketData": false,
-    "earningsTimestamp": 1792042200,
-    "earningsTimestampStart": 1799920800,
-    "earningsTimestampEnd": 1799920800,
-    "earningsCallTimestampStart": 1792044000,
-    "earningsCallTimestampEnd": 1792044000,
-    "isEarningsDateEstimate": true,
-    "epsTrailingTwelveMonths": 97.47,
-    "epsForward": 149.95303,
-    "epsCurrentYear": 110.62572,
-    "priceEpsCurrentYear": 20.926418,
-    "fiftyDayAverageChange": -39.100098,
-    "fiftyDayAverageChangePercent": -0.016609361,
-    "twoHundredDayAverageChange": 53.67505,
-    "twoHundredDayAverageChangePercent": 0.023736106,
-    "firstTradeDateMilliseconds": 946947600000,
     "isCMEFuture": false,
     "trailingPegRatio": null
   }
