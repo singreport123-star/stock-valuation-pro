@@ -1,7 +1,7 @@
 {
   "metadata": {
     "ticker": "META",
-    "ts": "2026-12-04T10:53:20.041066",
+    "ts": "2026-12-05T03:14:56.098275",
     "ver": "V10-Final-Union"
   },
   "fundamental_summary": {
@@ -136,46 +136,47 @@
     "executiveTeam": [],
     "maxAge": 86400,
     "priceHint": 2,
-    "previousClose": 646.3,
-    "open": 636.515,
-    "dayLow": 625.0,
-    "dayHigh": 636.97,
-    "regularMarketPreviousClose": 646.3,
-    "regularMarketOpen": 636.515,
-    "regularMarketDayLow": 625.0,
-    "regularMarketDayHigh": 636.97,
+    "previousClose": 627.51,
+    "open": 631.17,
+    "dayLow": 622.45,
+    "dayHigh": 651.285,
+    "regularMarketPreviousClose": 627.51,
+    "regularMarketOpen": 631.17,
+    "regularMarketDayLow": 622.45,
+    "regularMarketDayHigh": 651.285,
     "dividendRate": 2.1,
     "dividendYield": 0.33,
     "exDividendDate": 1789948800,
     "payoutRatio": 0.0716,
     "beta": 1.258,
-    "trailingPE": 21.409418,
-    "forwardPE": 17.58955,
-    "volume": 10399298,
-    "regularMarketVolume": 10399298,
-    "averageVolume": 21017217,
-    "averageVolume10days": 15894650,
-    "averageDailyVolume10Day": 15894650,
-    "bid": 629.56,
-    "ask": 628.9,
-    "bidSize": 4,
-    "askSize": 4,
-    "marketCap": 1604066869248,
+    "trailingPE": 20.643353,
+    "forwardPE": 17.596613,
+    "volume": 13553437,
+    "regularMarketVolume": 13553437,
+    "averageVolume": 20929201,
+    "averageVolume10days": 15902700,
+    "averageDailyVolume10Day": 15902700,
+    "bid": 601.0,
+    "ask": 650.0,
+    "bidSize": 1,
+    "askSize": 1,
+    "marketCap": 1599440158720,
+    "nonDilutedMarketCap": 1433642344332,
     "fiftyTwoWeekLow": 520.26,
     "fiftyTwoWeekHigh": 779.82,
     "allTimeHigh": 796.25,
     "allTimeLow": 17.55,
-    "fulldayPrice": 623.04,
-    "fulldayChange": -4.4700317,
-    "fulldayChangePercent": -0.7123443,
-    "priceToSalesTrailing12Months": 6.639212,
-    "fiftyDayAverage": 667.0326,
-    "twoHundredDayAverage": 627.3272,
+    "fulldayPrice": 625.7,
+    "fulldayChange": -9.609985,
+    "fulldayChangePercent": -1.5314473,
+    "priceToSalesTrailing12Months": 6.6200624,
+    "fiftyDayAverage": 664.7008,
+    "twoHundredDayAverage": 627.24866,
     "trailingAnnualDividendRate": 2.1,
-    "trailingAnnualDividendYield": 0.003249265,
+    "trailingAnnualDividendYield": 0.00334656,
     "currency": "USD",
     "tradeable": false,
-    "enterpriseValue": 1636460003328,
+    "enterpriseValue": 1631833161728,
     "profitMargins": 0.31145,
     "floatShares": 2211225371,
     "sharesOutstanding": 2214472367,
@@ -190,23 +191,23 @@
     "shortPercentOfFloat": 0.0271,
     "impliedSharesOutstanding": 2556241253,
     "bookValue": 106.567,
-    "priceToBook": 5.888408,
+    "priceToBook": 5.8714237,
     "lastFiscalYearEnd": 1767139200,
     "nextFiscalYearEnd": 1798675200,
     "mostRecentQuarter": 1790726400,
     "earningsQuarterlyGrowth": 2.64,
     "netIncomeToCommon": 75249000448,
-    "trailingEps": 29.31,
-    "forwardEps": 35.67516,
+    "trailingEps": 30.31,
+    "forwardEps": 35.55798,
     "pegRatio": 1.38,
-    "enterpriseToRevenue": 6.773,
-    "enterpriseToEbitda": 14.084,
-    "52WeekChange": -0.023022413,
-    "SandP52WeekChange": 0.07935405,
+    "enterpriseToRevenue": 6.754,
+    "enterpriseToEbitda": 14.045,
+    "52WeekChange": -0.06817442,
+    "SandP52WeekChange": 0.07795465,
     "lastDividendValue": 0.525,
     "lastDividendDate": 1789948800,
     "quoteType": "EQUITY",
-    "currentPrice": 627.51,
+    "currentPrice": 625.7,
     "targetHighPrice": 1050.0,
     "targetLowPrice": 685.0,
     "targetMeanPrice": 844.2607,
@@ -241,16 +242,34 @@
     "quoteSourceName": "Nasdaq Real Time Price",
     "triggerable": true,
     "customPriceAlertConfidence": "HIGH",
+    "exchange": "NMS",
     "hasPrePostMarketData": true,
     "firstTradeDateMilliseconds": 1337347800000,
-    "exchange": "NMS",
-    "averageDailyVolume3Month": 21017217,
-    "fiftyTwoWeekLowChange": 107.25,
-    "fiftyTwoWeekLowChangePercent": 0.20614693,
+    "messageBoardId": "finmb_20765463",
+    "exchangeTimezoneName": "America/New_York",
+    "exchangeTimezoneShortName": "EST",
+    "gmtOffSetMilliseconds": -18000000,
+    "market": "us_market",
+    "esgPopulated": false,
+    "corporateActions": [],
+    "postMarketTime": 1796432381,
+    "regularMarketTime": 1796418001,
+    "marketState": "POSTPOST",
+    "postMarketChangePercent": -1.2466018,
+    "postMarketPrice": 617.9,
+    "postMarketChange": -7.799988,
+    "regularMarketChange": -1.81,
+    "regularMarketChangePercent": -0.288441,
+    "regularMarketPrice": 625.7,
+    "regularMarketDayRange": "622.45 - 651.285",
+    "fullExchangeName": "NasdaqGS",
+    "averageDailyVolume3Month": 20929201,
+    "fiftyTwoWeekLowChange": 105.44,
+    "fiftyTwoWeekLowChangePercent": 0.20266789,
     "fiftyTwoWeekRange": "520.26 - 779.82",
-    "fiftyTwoWeekHighChange": -152.31,
-    "fiftyTwoWeekHighChangePercent": -0.1953143,
-    "fiftyTwoWeekChangePercent": -2.3022413,
+    "fiftyTwoWeekHighChange": -154.12,
+    "fiftyTwoWeekHighChangePercent": -0.19763534,
+    "fiftyTwoWeekChangePercent": -6.817442,
     "dividendDate": 1790553600,
     "earningsTimestamp": 1792612800,
     "earningsTimestampStart": 1801083600,
@@ -258,14 +277,14 @@
     "earningsCallTimestampStart": 1792612800,
     "earningsCallTimestampEnd": 1792612800,
     "isEarningsDateEstimate": true,
-    "epsTrailingTwelveMonths": 29.31,
-    "epsForward": 35.67516,
+    "epsTrailingTwelveMonths": 30.31,
+    "epsForward": 35.55798,
     "epsCurrentYear": 29.35775,
-    "priceEpsCurrentYear": 21.374596,
-    "fiftyDayAverageChange": -39.522583,
-    "fiftyDayAverageChangePercent": -0.059251353,
-    "twoHundredDayAverageChange": 0.1828003,
-    "twoHundredDayAverageChangePercent": 0.00029139544,
+    "priceEpsCurrentYear": 21.312943,
+    "fiftyDayAverageChange": -39.000793,
+    "fiftyDayAverageChangePercent": -0.05867421,
+    "twoHundredDayAverageChange": -1.548645,
+    "twoHundredDayAverageChangePercent": -0.0024689492,
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 15,
     "ipoExpectedDate": "2022-06-09",
@@ -273,29 +292,11 @@
     "nameChangeDate": "2026-12-04",
     "averageAnalystRating": "1.4 - Strong Buy",
     "cryptoTradeable": false,
-    "preMarketChange": -4.4700317,
-    "preMarketChangePercent": -0.7123443,
-    "preMarketPrice": 623.04,
-    "regularMarketChange": -18.79,
-    "regularMarketChangePercent": -2.90732,
-    "regularMarketPrice": 627.51,
-    "regularMarketDayRange": "625.0 - 636.97",
-    "fullExchangeName": "NasdaqGS",
-    "marketState": "PRE",
-    "corporateActions": [],
     "shortName": "Meta Platforms, Inc.",
     "longName": "Meta Platforms, Inc.",
-    "preMarketTime": 1796381591,
-    "regularMarketTime": 1796331601,
-    "messageBoardId": "finmb_20765463",
-    "exchangeTimezoneName": "America/New_York",
-    "exchangeTimezoneShortName": "EST",
-    "gmtOffSetMilliseconds": -18000000,
-    "market": "us_market",
-    "esgPopulated": false,
     "displayName": "Meta Platforms",
     "isCMEFuture": false,
-    "trailingPegRatio": null
+    "trailingPegRatio": 0.729
   },
   "financial_statements": {
     "income": {
@@ -449,6 +450,42 @@
         "2026-03-31T00:00:00.000": 22872000000.0,
         "2025-12-31T00:00:00.000": 24745000000.0,
         "2025-09-30T00:00:00.000": 20535000000.0,
+        "2025-06-30T00:00:00.000": null,
+        "2025-03-31T00:00:00.000": null
+      },
+      "Diluted Average Shares": {
+        "2026-09-30T00:00:00.000": 2573000000.0,
+        "2026-06-30T00:00:00.000": 2566000000.0,
+        "2026-03-31T00:00:00.000": 2564000000.0,
+        "2025-12-31T00:00:00.000": 2565000000.0,
+        "2025-09-30T00:00:00.000": 2572000000.0,
+        "2025-06-30T00:00:00.000": null,
+        "2025-03-31T00:00:00.000": null
+      },
+      "Basic Average Shares": {
+        "2026-09-30T00:00:00.000": 2552000000.0,
+        "2026-06-30T00:00:00.000": 2543000000.0,
+        "2026-03-31T00:00:00.000": 2534000000.0,
+        "2025-12-31T00:00:00.000": 2525000000.0,
+        "2025-09-30T00:00:00.000": 2517000000.0,
+        "2025-06-30T00:00:00.000": null,
+        "2025-03-31T00:00:00.000": null
+      },
+      "Diluted EPS": {
+        "2026-09-30T00:00:00.000": 3.83,
+        "2026-06-30T00:00:00.000": 6.18,
+        "2026-03-31T00:00:00.000": 10.44,
+        "2025-12-31T00:00:00.000": 8.88,
+        "2025-09-30T00:00:00.000": 1.05,
+        "2025-06-30T00:00:00.000": null,
+        "2025-03-31T00:00:00.000": null
+      },
+      "Basic EPS": {
+        "2026-09-30T00:00:00.000": 3.86,
+        "2026-06-30T00:00:00.000": 6.23,
+        "2026-03-31T00:00:00.000": 10.57,
+        "2025-12-31T00:00:00.000": 9.02,
+        "2025-09-30T00:00:00.000": 1.08,
         "2025-06-30T00:00:00.000": null,
         "2025-03-31T00:00:00.000": null
       },
@@ -1560,110 +1597,30 @@
   },
   "news": [
     {
-      "id": "94eddfd2-9cca-44bf-b6da-584fede9f0dc",
+      "id": "ddd38fb0-a49a-4f37-b33a-22b60082d116",
       "content": {
-        "id": "94eddfd2-9cca-44bf-b6da-584fede9f0dc",
+        "id": "ddd38fb0-a49a-4f37-b33a-22b60082d116",
         "contentType": "VIDEO",
-        "title": "Nvidia admits its chips reach China: What that costs shareholders",
-        "description": "<p>Jensen Huang said something on Capitol Hill today that hits Nvidia's business directly: for the first time, he publicly admitted computers loaded with Nvidia chips are being smuggled into China. Deirdre Bosa explains why that admission means Washington is about to make tracking those chips Nvidia's job, and why the $10 billion in sales billed to Singapore in a single quarter, a line Nvidia quietly stopped reporting, is now the number to watch.</p>",
-        "summary": "Jensen Huang said something on Capitol Hill today that hits Nvidia's business directly: for the first time, he publicly admitted computers loaded with Nvidia chips are being smuggled into China. Deirdre Bosa explains why that admission means Washington is about to make tracking those chips Nvidia's job, and why the $10 billion in sales billed to Singapore in a single quarter, a line Nvidia quietly stopped reporting, is now the number to watch.",
-        "pubDate": "2026-12-03T22:13:02Z",
-        "displayTime": "2026-12-03T22:13:02Z",
+        "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
+        "description": "<p>Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't stop next week's rate hike, whether the Fed is behind the curve, and why workers' share of the economy just fell below 50% for the first time since 1929.</p>",
+        "summary": "Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't stop next week's rate hike, whether the Fed is behind the curve, and why workers' share of the economy just fell below 50% for the first time since 1929.",
+        "pubDate": "2026-12-04T15:17:28Z",
+        "displayTime": "2026-12-04T15:17:28Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/dblive123site_4744.jpg",
-          "originalWidth": 1920,
-          "originalHeight": 1080,
-          "resolutions": [
-            {
-              "url": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/dblive123site_4744.jpg",
-              "width": 1920,
-              "height": 1080,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/bf0991b985b7eb4c92d0cd265d7635e0bb90f56c14881c377110d84fdb4cafd3/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fdblive123site_4744.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Yahoo Finance Video",
-          "url": "https://finance.yahoo.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "ANT"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "AMD"
-            },
-            {
-              "symbol": "TXN"
-            },
-            {
-              "symbol": "INTC"
-            },
-            {
-              "symbol": "TSM"
-            },
-            {
-              "symbol": "CRM"
-            },
-            {
-              "symbol": "TSLA"
-            },
-            {
-              "symbol": "SPCX"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "20197d5a-4ca0-427d-8380-2069f42e523a",
-      "content": {
-        "id": "20197d5a-4ca0-427d-8380-2069f42e523a",
-        "contentType": "VIDEO",
-        "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
-        "description": "<p>Jensen Huang just spent three hours getting grilled by a bipartisan Senate panel, and Nvidia stock slid to $150, down from $200 a month ago. In special coverage, Yahoo Finance's Julie Hyman, Brooke DiPalma, Pras Subramanian, Jake Conley, and Brian Sozzi break down what investors actually learned.</p>\n<p>0:00 – What we learned from Jensen's three-hour Senate hearing<br>1:39 – Sozzi: \"This is not Nvidia six months ago\"<br>3:32 – Two disconnects: \"we moved too fast\" and know-your-customer rules<br>4:31 – The security clearance Jensen didn't disclose<br>6:01 – Not reading the room: the GTC \"sorry I was gone\" joke<br>8:07 – Worse than Boeing and Zuckerberg? Why Congress isn't letting go<br>10:00 – Government stake, breakup talk and the board getting called in<br>11:22 – AMD up 6% and the \"Jensen discount\" on tech<br>12:16 – Soundbite: Jensen on why Nvidia has no heir apparent<br>14:34 – Soundbite: the Alice Wong and MegaSpeed timeline<br>16:26 – Is Jensen still the right CEO?<br>18:02 – What's next: Lutnick, Bessent, Rubio and the board<br>20:38 – Tech decouples: Nasdaq up, Nvidia down, Amazon's chip edge<br>21:53 – Can the AI trade survive without Nvidia's financing?<br>24:29 – Soundbite: Sen. Kennedy's \"Do you think Elvis is still alive?\"<br>26:02 – The genocide question and vague answers on Chinese officials<br>27:18 – \"How can we trust you?\" and the Kimberly Powell problem<br>31:04 – Trump weighs in on Truth Social; sign-off</p>",
-        "summary": "Jensen Huang just spent three hours getting grilled by a bipartisan Senate panel, and Nvidia stock slid to $150, down from $200 a month ago. In special coverage, Yahoo Finance's Julie Hyman, Brooke DiPalma, Pras Subramanian, Jake Conley, and Brian Sozzi break down what investors actually learned.\n\n0:00 – What we learned from Jensen's three-hour Senate hearing1:39 – Sozzi: \"This is not Nvidia six months ago\"3:32 – Two disconnects: \"we moved too fast\" and know-your-customer rules4:31 – The security clearance Jensen didn't disclose6:01 – Not reading the room: the GTC \"sorry I was gone\" joke8:07 – Worse than Boeing and Zuckerberg? Why Congress isn't letting go10:00 – Government stake, breakup talk and the board getting called in11:22 – AMD up 6% and the \"Jensen discount\" on tech12:16 – Soundbite: Jensen on why Nvidia has no heir apparent14:34 – Soundbite: the Alice Wong and MegaSpeed timeline16:26 – Is Jensen still the right CEO?18:02 – What's next: Lutnick, Bessent, Rubio and the board20:38 – Tech decouples: Nasdaq up, Nvidia down, Amazon's chip edge21:53 – Can the AI trade survive without Nvidia's financing?24:29 – Soundbite: Sen. Kennedy's \"Do you think Elvis is still alive?\"26:02 – The genocide question and vague answers on Chinese officials27:18 – \"How can we trust you?\" and the Kimberly Powell problem31:04 – Trump weighs in on Truth Social; sign-off",
-        "pubDate": "2026-12-03T20:11:23Z",
-        "displayTime": "2026-12-03T20:11:23Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/screenshot-2026-12-03-at-30713-pm_7902.png",
+          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/screenshot-2026-12-04-at-101633-am_7527.png",
           "originalWidth": 3454,
           "originalHeight": 1848,
           "resolutions": [
             {
-              "url": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/screenshot-2026-12-03-at-30713-pm_7902.png",
+              "url": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/screenshot-2026-12-04-at-101633-am_7527.png",
               "width": 3454,
               "height": 1848,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/02c8ac7b1f2a819d4da128d5ff2f13901aed9fab338ebf7eafc518d9abc91459/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fscreenshot-2026-12-03-at-30713-pm_7902.png",
+              "url": "https://s.yimg.com/lo/mysterio/api/0ca33cdf65870c409ad54ada6c933c1253a7c6a2bf72ee1534665d63671bdf7a/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fscreenshot-2026-12-04-at-101633-am_7527.png",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -1675,10 +1632,10 @@
           "url": "https://finance.yahoo.com/"
         },
         "canonicalUrl": {
-          "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html"
+          "url": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html"
+          "url": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html"
         },
         "finance": {
           "premiumFinance": {
@@ -1689,13 +1646,31 @@
               "symbol": "NVDA"
             },
             {
-              "symbol": "AMD"
+              "symbol": "JPM"
             },
             {
-              "symbol": "AVGO"
+              "symbol": "TSLA"
             },
             {
-              "symbol": "AMZN"
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "STT"
+            },
+            {
+              "symbol": "ICE"
+            },
+            {
+              "symbol": "CAR"
+            },
+            {
+              "symbol": "NDAQ"
+            },
+            {
+              "symbol": "APO"
+            },
+            {
+              "symbol": "GS"
             },
             {
               "symbol": "RTX"
@@ -1703,387 +1678,6 @@
             {
               "symbol": "LMT"
             },
-            {
-              "symbol": "BLK"
-            },
-            {
-              "symbol": "APO"
-            },
-            {
-              "symbol": "WFC"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "BA"
-            },
-            {
-              "symbol": "LSCC"
-            },
-            {
-              "symbol": "CRWV"
-            },
-            {
-              "symbol": "GOOG"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "de02ea11-9584-4e7c-af12-8431fb58491e",
-      "content": {
-        "id": "de02ea11-9584-4e7c-af12-8431fb58491e",
-        "contentType": "STORY",
-        "title": "Meta considers smartphone and 'constellation' of other AI devices",
-        "description": null,
-        "summary": "Meta is open to developing a smartphone-like device.",
-        "pubDate": "2026-12-03T18:57:35Z",
-        "displayTime": "2026-12-03T18:57:35Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/meta-muse-charm_0066.jpg",
-          "originalWidth": 3840,
-          "originalHeight": 2160,
-          "resolutions": [
-            {
-              "url": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/meta-muse-charm_0066.jpg",
-              "width": 3840,
-              "height": 2160,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/6c9dbcd9ac0b2239b5f250951b2108aa3f8c4ce0a65c7033f08cd7dae2418fd2/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fmeta-muse-charm_0066.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/technology/article/meta-considers-smartphone-and-constellation-of-other-ai-devices-185735414.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/article/meta-considers-smartphone-and-constellation-of-other-ai-devices-185735414.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "AAPL"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "698d3d79-dcf0-3770-919e-f5287028c5b2",
-      "content": {
-        "id": "698d3d79-dcf0-3770-919e-f5287028c5b2",
-        "contentType": "STORY",
-        "title": "Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning",
-        "description": null,
-        "summary": "Analysts upgraded Micron, Meta and Nio on valuation, growth and risk-reward.",
-        "pubDate": "2026-12-04T10:11:54Z",
-        "displayTime": "2026-12-04T10:11:54Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/stocktwits_383/e061088a815fec539d6c5923e5314700.jpg",
-          "originalWidth": 1280,
-          "originalHeight": 853,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/stocktwits_383/e061088a815fec539d6c5923e5314700.jpg",
-              "width": 1280,
-              "height": 853,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/4453620bc2b1f72977ee3a11db644ee5c83f6be2ab23bc33b273306ac79dfe87/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fe061088a815fec539d6c5923e5314700.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Stocktwits",
-          "url": "https://stocktwits.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-goldman-scotiabank-see-bargains-in-mu-and-meta-stocks-while-tmus-faces-a-starlink-reckoning/cN54sU0R9rF"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-wrap-goldman-scotiabank-101154050.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "MU"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "TMUS"
-            },
-            {
-              "symbol": "NIO"
-            },
-            {
-              "symbol": "CART"
-            },
-            {
-              "symbol": "USAR"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "45c34a11-3344-3890-a32a-007211d2a254",
-      "content": {
-        "id": "45c34a11-3344-3890-a32a-007211d2a254",
-        "contentType": "STORY",
-        "title": "Zelestra secures $754m financing for three Texas solar projects",
-        "description": null,
-        "summary": "The financing covers the Solex Ridge (126MW), Skull Creek (176MW), and Hancock Springs (187MW) sites.",
-        "pubDate": "2026-12-04T08:15:22Z",
-        "displayTime": "2026-12-04T08:15:22Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/power_technology_866/514ee62fa7d93a74f3a31053cad378c5.jpg",
-          "originalWidth": 1440,
-          "originalHeight": 810,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/power_technology_866/514ee62fa7d93a74f3a31053cad378c5.jpg",
-              "width": 1440,
-              "height": 810,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/0536dfb3eb44eab8be329acb8e01abadcf5bcd93cefcd0d9c7e27da5b3782305/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpower_technology_866%2F514ee62fa7d93a74f3a31053cad378c5.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Power Technology",
-          "url": "https://www.globaldata.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.power-technology.com/news/zelestra-754m-financing-texas-solar-projects/"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/news/zelestra-secures-754m-financing-three-081522516.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "META"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "3b9d9775-dff2-38f4-9238-ef4f16a00afd",
-      "content": {
-        "id": "3b9d9775-dff2-38f4-9238-ef4f16a00afd",
-        "contentType": "STORY",
-        "title": "The “Bank of Nvidia” Is Closing Its Windows. CoreWeave Leans on a $6.3 Billion Backstop",
-        "description": null,
-        "summary": "Key TakeawaysA $3. 1 billion chip loan backed by Nvidia has stalled, more than a month after banks wanted it sold down.",
-        "pubDate": "2026-12-04T04:19:46Z",
-        "displayTime": "2026-12-04T04:19:46Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/b59ef9a532f137d105c5811600ad2413",
-          "originalWidth": 1280,
-          "originalHeight": 720,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/tikr_258/b59ef9a532f137d105c5811600ad2413",
-              "width": 1280,
-              "height": 720,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/8770fa2c31e8945f3cff91a4cefd93c4009256891b29d97dece0d5b7f43a2cbe/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fb59ef9a532f137d105c5811600ad2413",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "TIKR",
-          "url": "https://www.tikr.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/the-bank-of-nvidia-is-closing-its-windows-coreweave-leans-on-a-6-3-billion-backstop?ref=yahoofinance&tlnk=yf-261204-3jx8wgx3"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bank-nvidia-closing-windows-coreweave-041946709.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "CRWV"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "APLD"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "01b07443-6b8b-3c8e-8ca6-02909b3fc306",
-      "content": {
-        "id": "01b07443-6b8b-3c8e-8ca6-02909b3fc306",
-        "contentType": "STORY",
-        "title": "US administration officials met with signers of AI accord on Thursday",
-        "description": null,
-        "summary": "Dec 3 (Reuters) - Members of the Trump administration's AI task force on Thursday met with representatives of companies that had signed on to the administration's AI accord to discuss its",
-        "pubDate": "2026-12-04T03:04:47Z",
-        "displayTime": "2026-12-04T03:04:47Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/reuters.com/9b9f02cfd4f81fba60e77b75cfab83a9.jpg_up.jpg",
-          "originalWidth": 1280,
-          "originalHeight": 853,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/reuters.com/9b9f02cfd4f81fba60e77b75cfab83a9.jpg_up.jpg",
-              "width": 1280,
-              "height": 853,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/5b7d1a4a7c9740fb55d456ab9e03adab585d1eb7b9fd0d2244daea55e098846c/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F9b9f02cfd4f81fba60e77b75cfab83a9.jpg_up.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Reuters",
-          "url": "https://www.reuters.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/news/us-administration-officials-met-signers-030447814.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/news/us-administration-officials-met-signers-030447814.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "ANT"
-            },
-            {
-              "symbol": "SPCX"
-            },
-            {
-              "symbol": "GOOGL"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "OPAI.PVT"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "c163116c-7a07-33a5-bff3-2379aac8e27b",
-      "content": {
-        "id": "c163116c-7a07-33a5-bff3-2379aac8e27b",
-        "contentType": "STORY",
-        "title": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
-        "description": null,
-        "summary": "Michael Burry's warning on Oracle comes after his model found no positive entry price that met his 15% annual return hurdle.",
-        "pubDate": "2026-12-04T02:39:11Z",
-        "displayTime": "2026-12-04T02:39:11Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/stocktwits_383/7f40c29d84fde6640491de713ab1e414.jpg",
-          "originalWidth": 1280,
-          "originalHeight": 960,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/stocktwits_383/7f40c29d84fde6640491de713ab1e414.jpg",
-              "width": 1280,
-              "height": 960,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/3122e9cbe553baf2b335e4e7e7fe2673edf22caba16dc60407a2434d89c844d3/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F7f40c29d84fde6640491de713ab1e414.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Stocktwits",
-          "url": "https://stocktwits.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-cant-find-price-buy-oracle-potential-worldcom-msft-tops-cloud-picks-amzn-meta-goog/cN540uNR9Az"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-t-price-buy-023911491.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
             {
               "symbol": "ORCL"
             },
@@ -2097,43 +1691,37 @@
               "symbol": "META"
             },
             {
-              "symbol": "GOOGN"
-            },
-            {
-              "symbol": "DECK"
-            },
-            {
-              "symbol": "MELI"
+              "symbol": "GOOGL"
             }
           ]
         }
       }
     },
     {
-      "id": "9e128ac5-5227-3dec-bd95-3f9813e4eb31",
+      "id": "404dee68-7d0d-3532-9d1e-0a05469d79ab",
       "content": {
-        "id": "9e128ac5-5227-3dec-bd95-3f9813e4eb31",
+        "id": "404dee68-7d0d-3532-9d1e-0a05469d79ab",
         "contentType": "STORY",
-        "title": "Google Is Planning Its Next Big Move for Search in 2027: A Personal AI Agent That Knows You and Acts on Your Behalf: Report",
+        "title": "CoreWeave borrows like a blue chip as its bonds trade like junk",
         "description": null,
-        "summary": "Quick Read Google is reportedly planning to turn Search into a personal AI agent starting in 2027, using users’ interests, subscriptions and projects to deliver personalized help. The vision goes beyond answering questions: Google wants its agent to complete tasks,...",
-        "pubDate": "2026-12-04T02:30:06Z",
-        "displayTime": "2026-12-04T02:30:06Z",
+        "summary": "Lenders rushed into CoreWeave’s newest deal and still cut its price. The reason has less to do with CoreWeave than with one of its customers.",
+        "pubDate": "2026-12-05T02:37:00Z",
+        "displayTime": "2026-12-05T02:37:00Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/benzinga_79/1584c97a850ccd4481b49f5a303a9025.jpg",
-          "originalWidth": 1920,
-          "originalHeight": 1080,
+          "originalUrl": "https://media.zenfs.com/en/thestreet_881/d4af5c64f7241d01849b8e4514c7eda8.jpg",
+          "originalWidth": 3840,
+          "originalHeight": 2560,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/benzinga_79/1584c97a850ccd4481b49f5a303a9025.jpg",
-              "width": 1920,
-              "height": 1080,
+              "url": "https://media.zenfs.com/en/thestreet_881/d4af5c64f7241d01849b8e4514c7eda8.jpg",
+              "width": 3840,
+              "height": 2560,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/105c5a575960bef60949ead0dc4ea2a0a83cbbfb6ff28f9ac43efcc8879484fe/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2F1584c97a850ccd4481b49f5a303a9025.jpg",
+              "url": "https://s.yimg.com/lo/mysterio/api/84aaf1e96ed10915ca491e86c32b057b792a041898622110d383080cc9b06c8c/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2Fd4af5c64f7241d01849b8e4514c7eda8.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -2141,14 +1729,14 @@
           ]
         },
         "provider": {
-          "displayName": "Benzinga",
-          "url": "https://www.benzinga.com/"
+          "displayName": "TheStreet",
+          "url": "https://www.thestreet.com/"
         },
         "canonicalUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/google-planning-next-big-move-023006473.html"
+          "url": "https://www.thestreet.com/investing/coreweave-borrows-like-blue-chip-bonds-trade-like-junk"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/google-planning-next-big-move-023006473.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-borrows-blue-chip-bonds-023700275.html"
         },
         "finance": {
           "premiumFinance": {
@@ -2156,7 +1744,72 @@
           },
           "stockTickers": [
             {
-              "symbol": "GOOGN"
+              "symbol": "CRWV"
+            },
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "OPAI.PVT"
+            },
+            {
+              "symbol": "MSFT"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "8c892222-46a4-3baa-b70b-e7d495a735d6",
+      "content": {
+        "id": "8c892222-46a4-3baa-b70b-e7d495a735d6",
+        "contentType": "STORY",
+        "title": "Nebius Group Maps Out Financing for $45 Billion AI Buildout and 1-Gigawatt Expansion",
+        "description": null,
+        "summary": "Nebius Group (NASDAQ:NBIS) plans to add 1 gigawatt of capacity in 2027 and expects customer prepayments and asset-backed financing to cover much of its projected capital spending, Head of Investor Relations Gili Naftalovich said at a conference. Naftalovich outlined the company’s expansion plans as",
+        "pubDate": "2026-12-05T00:12:09Z",
+        "displayTime": "2026-12-05T00:12:09Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/marketbeat_955/9654567a181a24ef654fc3aa457c7c89.png_up.jpg",
+          "originalWidth": 1280,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/marketbeat_955/9654567a181a24ef654fc3aa457c7c89.png_up.jpg",
+              "width": 1280,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/b0733a67678086c2e0311e5ad07892facc65f32f0e2652b028c59b0ff2840b18/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmarketbeat_955%2F9654567a181a24ef654fc3aa457c7c89.png_up.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "MarketBeat",
+          "url": "https://www.marketbeat.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.marketbeat.com/instant-alerts/event-nebius-group-maps-out-financing-for-45-billion-ai-buildout-and-1-gigawatt-expansion-2026-12-04/?utm_source=yahoofinance&utm_medium=yahoofinance"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/nebius-group-maps-financing-45-001209318.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "NBIS"
+            },
+            {
+              "symbol": "MSFT"
             },
             {
               "symbol": "META"
@@ -2166,30 +1819,30 @@
       }
     },
     {
-      "id": "b0e2bdc5-4ddc-3421-a0cb-4777179054b0",
+      "id": "765dedca-3249-3335-81c4-66dc2101f9b6",
       "content": {
-        "id": "b0e2bdc5-4ddc-3421-a0cb-4777179054b0",
+        "id": "765dedca-3249-3335-81c4-66dc2101f9b6",
         "contentType": "STORY",
-        "title": "Meta Stock Could Post Only Its 3rd Full-Year Loss as a Public Company. History Says What Came Next.",
+        "title": "We Found a Use for AI: SEC Filings",
         "description": null,
-        "summary": "Both rebounds came in years when the social media giant's capital spending stopped surging.",
-        "pubDate": "2026-12-04T02:13:02Z",
-        "displayTime": "2026-12-04T02:13:02Z",
-        "isHosted": true,
-        "previewUrl": null,
+        "summary": "Companies appear to be using artificial intelligence to write reports filed with the SEC.",
+        "pubDate": "2026-12-04T22:50:00Z",
+        "displayTime": "2026-12-04T22:50:00Z",
+        "isHosted": false,
+        "previewUrl": "https://finance.yahoo.com/m/765dedca-3249-3335-81c4-66dc2101f9b6/we-found-a-use-for-ai-sec.html",
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/motleyfool.com/6d40d126e90d634547fd78080ede6ba4.png",
-          "originalWidth": 1290,
-          "originalHeight": 860,
+          "originalUrl": "https://media.zenfs.com/en/Barrons.com/8254fd7500776827ecd94be82bd6d517.jpg_up.jpg",
+          "originalWidth": 1440,
+          "originalHeight": 720,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/motleyfool.com/6d40d126e90d634547fd78080ede6ba4.png",
-              "width": 1290,
-              "height": 860,
+              "url": "https://media.zenfs.com/en/Barrons.com/8254fd7500776827ecd94be82bd6d517.jpg_up.jpg",
+              "width": 1440,
+              "height": 720,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/b257de974e7f0dabd8e09540207776ed1a5e2cd23cc50eacdfcdd84437a33e2c/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F6d40d126e90d634547fd78080ede6ba4.png",
+              "url": "https://s.yimg.com/lo/mysterio/api/df482311fa2a3b69c976b324e3904c3aedc85f80499f526fbb36daacc59545d8/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2FBarrons.com%2F8254fd7500776827ecd94be82bd6d517.jpg_up.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -2197,14 +1850,356 @@
           ]
         },
         "provider": {
-          "displayName": "Motley Fool",
-          "url": "http://www.fool.com/"
+          "displayName": "Barrons.com",
+          "url": "http://www.barrons.com/"
         },
         "canonicalUrl": {
-          "url": "https://www.fool.com/investing/2026/12/03/meta-stock-could-post-only-its-3rd-full-year-loss-as-a-public-company-history-says-what-came-next/"
+          "url": "https://www.barrons.com/articles/ai-sec-filings-investing-eb7cd191?siteid=yhoof2&yptr=yahoo"
+        },
+        "clickThroughUrl": null,
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "AMZN"
+            },
+            {
+              "symbol": "ANT"
+            },
+            {
+              "symbol": "GOOG"
+            },
+            {
+              "symbol": "NVDA"
+            },
+            {
+              "symbol": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "b31cd187-503b-3094-ba86-f22fdd487475",
+      "content": {
+        "id": "b31cd187-503b-3094-ba86-f22fdd487475",
+        "contentType": "STORY",
+        "title": "If AI Slows, Trump’s Top Economist Says US Growth “Would Be Slightly Negative.” Nvidia Carries That Weight",
+        "description": null,
+        "summary": "Key TakeawaysNational Economic Council director Kevin Hassett said Friday that US GDP growth “would be slightly negative” if AI slows, the same day the November jobs report showed a loss of 6,000 jobs. Much of that AI spending comes from Microsoft, Amazon and Meta and goes to Nvidia, so Nvidia’s sales now concern the White House as well as investors.",
+        "pubDate": "2026-12-04T21:53:50Z",
+        "displayTime": "2026-12-04T21:53:50Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/d63a3366238de83e95d70500aac4f7c0",
+          "originalWidth": 1280,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/tikr_258/d63a3366238de83e95d70500aac4f7c0",
+              "width": 1280,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/7232976429d9242b33f8059d03368233ad42e7f9d5071be03677dd3300281364/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fd63a3366238de83e95d70500aac4f7c0",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "TIKR",
+          "url": "https://www.tikr.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.tikr.com/blog/if-ai-slows-trumps-top-economist-says-us-growth-would-be-slightly-negative-nvidia-carries-that-weight?ref=yahoofinance&tlnk=yf-261204-j92mhr5h"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-could-post-only-021302920.html"
+          "url": "https://finance.yahoo.com/economy/articles/ai-slows-trump-top-economist-215350781.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "NVDA"
+            },
+            {
+              "symbol": "AMZN"
+            },
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "MSFT"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "f4beae88-0186-31f1-9056-4e724fcd27e3",
+      "content": {
+        "id": "f4beae88-0186-31f1-9056-4e724fcd27e3",
+        "contentType": "STORY",
+        "title": "Buffett Created a Succession Blueprint. Huang Created a Mess.",
+        "description": null,
+        "summary": "The Berkshire succession plan was logical, linear and defensible. It’s a different story at Nvidia.",
+        "pubDate": "2026-12-04T21:02:00Z",
+        "displayTime": "2026-12-04T21:02:00Z",
+        "isHosted": false,
+        "previewUrl": "https://finance.yahoo.com/m/f4beae88-0186-31f1-9056-4e724fcd27e3/buffett-created-a-succession.html",
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/Barrons.com/d57d6731262168fec377fa0b8890b56d.jpg_up.jpg",
+          "originalWidth": 1440,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/Barrons.com/d57d6731262168fec377fa0b8890b56d.jpg_up.jpg",
+              "width": 1440,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/867f07b94c85f02245b7caa0efd56f61dbea6198e533abe8c4ea3c7c20eefd90/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2FBarrons.com%2Fd57d6731262168fec377fa0b8890b56d.jpg_up.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Barrons.com",
+          "url": "http://www.barrons.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.barrons.com/articles/warren-buffett-jensen-huang-nvidia-berkshire-af2514eb?siteid=yhoof2&yptr=yahoo"
+        },
+        "clickThroughUrl": null,
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "NVDA"
+            },
+            {
+              "symbol": "BRK-B"
+            },
+            {
+              "symbol": "JPM"
+            },
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "WMT"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ba16b9a0-fc84-3473-b214-73b94c013aa1",
+      "content": {
+        "id": "ba16b9a0-fc84-3473-b214-73b94c013aa1",
+        "contentType": "STORY",
+        "title": "Google Is Getting Closer to Bringing Ads to Gemini",
+        "description": null,
+        "summary": "Google is hiring for a senior artificial-intelligence executive who will lead the development of advertising on its Gemini AI app, a listing shows.",
+        "pubDate": "2026-12-04T20:38:00Z",
+        "displayTime": "2026-12-04T20:38:00Z",
+        "isHosted": false,
+        "previewUrl": "https://finance.yahoo.com/m/ba16b9a0-fc84-3473-b214-73b94c013aa1/google-is-getting-closer-to.html",
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/Barrons.com/c119d424223ec7107eb2cfadaf594f84.jpg_up.jpg",
+          "originalWidth": 1440,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/Barrons.com/c119d424223ec7107eb2cfadaf594f84.jpg_up.jpg",
+              "width": 1440,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/1e7e5dbe9f9c6569b4478c44f759516c095bc29aaf3fe956e74313d678d5f001/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2FBarrons.com%2Fc119d424223ec7107eb2cfadaf594f84.jpg_up.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Barrons.com",
+          "url": "http://www.barrons.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.barrons.com/articles/google-gemini-ai-ads-alphabet-stock-b451b242?siteid=yhoof2&yptr=yahoo"
+        },
+        "clickThroughUrl": null,
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "ANT"
+            },
+            {
+              "symbol": "GOOG"
+            },
+            {
+              "symbol": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "23af2eec-2677-3434-93f9-ad5fed985093",
+      "content": {
+        "id": "23af2eec-2677-3434-93f9-ad5fed985093",
+        "contentType": "STORY",
+        "title": "Apple's Biggest Cash Cow Faces Bold New Threat From Meta",
+        "description": null,
+        "summary": "A former Apple executive is helping reshape Meta's ambitions.",
+        "pubDate": "2026-12-04T20:16:19Z",
+        "displayTime": "2026-12-04T20:16:19Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": null,
+        "provider": {
+          "displayName": "GuruFocus.com",
+          "url": "http://www.gurufocus.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/technology/articles/apples-biggest-cash-cow-faces-201619883.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/articles/apples-biggest-cash-cow-faces-201619883.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "AAPL"
+            },
+            {
+              "symbol": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "77ebb5af-a69f-3b08-8e95-81a4b31a72b9",
+      "content": {
+        "id": "77ebb5af-a69f-3b08-8e95-81a4b31a72b9",
+        "contentType": "STORY",
+        "title": "Could Meta Take On the iPhone? Its CTO Says He’d Consider a Phone-Like Device",
+        "description": null,
+        "summary": "Meta's CTO just admitted he'd consider building a phone, and the company already has a failed Facebook handset in its past. What would it take to challenge Apple, and what could it cost shareholders?",
+        "pubDate": "2026-12-04T19:22:06Z",
+        "displayTime": "2026-12-04T19:22:06Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/db0ce57db3726c93661b40ce8d1aa033",
+          "originalWidth": 1920,
+          "originalHeight": 1080,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/24_7_wall_st__718/db0ce57db3726c93661b40ce8d1aa033",
+              "width": 1920,
+              "height": 1080,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/639df8bda0a6b22e45195e4399ca662aaf991a155914888ed5fccb9365fb204d/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Fdb0ce57db3726c93661b40ce8d1aa033",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "24/7 Wall St.",
+          "url": "https://247wallst.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://247wallst.com/investing/2026/12/04/could-meta-take-on-the-iphone-its-cto-says-hed-consider-a-phone-like-device/"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/articles/could-meta-iphone-cto-says-192206345.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "AAPL"
+            },
+            {
+              "symbol": "T"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "a8f9931e-a652-3435-b476-cfa6e9cec740",
+      "content": {
+        "id": "a8f9931e-a652-3435-b476-cfa6e9cec740",
+        "contentType": "STORY",
+        "title": "Is Meta Platforms (META) Reasonable After Its Multibillion AI Push?",
+        "description": null,
+        "summary": "Meta Platforms has delivered a powerful multi year share price run. With the stock recently around US$627.51 and fresh AI and regulatory headlines in the mix, the key question is how well that price lines up with the cash the business can produce. Over the past 3 years the share price has gained 94.0%. That places significant emphasis on whether Meta's underlying cash generation can continue to support that kind of move. New multi billion dollar commitments and negotiations around AI chip...",
+        "pubDate": "2026-12-04T19:15:36Z",
+        "displayTime": "2026-12-04T19:15:36Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/simply_wall_st__316/e70faf69adb58a11417039c474d60f34.jpg",
+          "originalWidth": 1600,
+          "originalHeight": 900,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/simply_wall_st__316/e70faf69adb58a11417039c474d60f34.jpg",
+              "width": 1600,
+              "height": 900,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/231dfbf51d1cca0096bec1fec1610e257bbb84b1ec2ebe37a48385f638efd902/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Fe70faf69adb58a11417039c474d60f34.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Simply Wall St.",
+          "url": "https://simplywall.st/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-reasonable-multibillion-191536080.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-reasonable-multibillion-191536080.html"
         },
         "finance": {
           "premiumFinance": {
