@@ -1,7 +1,7 @@
 {
   "metadata": {
     "ticker": "META",
-    "ts": "2026-12-05T03:14:56.098275",
+    "ts": "2026-12-06T02:54:57.399935",
     "ver": "V10-Final-Union"
   },
   "fundamental_summary": {
@@ -145,23 +145,22 @@
     "regularMarketDayLow": 622.45,
     "regularMarketDayHigh": 651.285,
     "dividendRate": 2.1,
-    "dividendYield": 0.33,
+    "dividendYield": 0.34,
     "exDividendDate": 1789948800,
     "payoutRatio": 0.0716,
     "beta": 1.258,
-    "trailingPE": 20.643353,
-    "forwardPE": 17.596613,
+    "trailingPE": 21.347664,
+    "forwardPE": 17.538815,
     "volume": 13553437,
     "regularMarketVolume": 13553437,
-    "averageVolume": 20929201,
-    "averageVolume10days": 15902700,
-    "averageDailyVolume10Day": 15902700,
+    "averageVolume": 20812728,
+    "averageVolume10days": 15725990,
+    "averageDailyVolume10Day": 15725990,
     "bid": 601.0,
     "ask": 650.0,
     "bidSize": 1,
     "askSize": 1,
     "marketCap": 1599440158720,
-    "nonDilutedMarketCap": 1433642344332,
     "fiftyTwoWeekLow": 520.26,
     "fiftyTwoWeekHigh": 779.82,
     "allTimeHigh": 796.25,
@@ -170,8 +169,8 @@
     "fulldayChange": -9.609985,
     "fulldayChangePercent": -1.5314473,
     "priceToSalesTrailing12Months": 6.6200624,
-    "fiftyDayAverage": 664.7008,
-    "twoHundredDayAverage": 627.24866,
+    "fiftyDayAverage": 661.663,
+    "twoHundredDayAverage": 627.15326,
     "trailingAnnualDividendRate": 2.1,
     "trailingAnnualDividendYield": 0.00334656,
     "currency": "USD",
@@ -197,13 +196,13 @@
     "mostRecentQuarter": 1790726400,
     "earningsQuarterlyGrowth": 2.64,
     "netIncomeToCommon": 75249000448,
-    "trailingEps": 30.31,
-    "forwardEps": 35.55798,
-    "pegRatio": 1.38,
+    "trailingEps": 29.31,
+    "forwardEps": 35.67516,
+    "pegRatio": 1.34,
     "enterpriseToRevenue": 6.754,
     "enterpriseToEbitda": 14.045,
-    "52WeekChange": -0.06817442,
-    "SandP52WeekChange": 0.07795465,
+    "52WeekChange": -0.0616377,
+    "SandP52WeekChange": 0.065808654,
     "lastDividendValue": 0.525,
     "lastDividendDate": 1789948800,
     "quoteType": "EQUITY",
@@ -243,8 +242,45 @@
     "triggerable": true,
     "customPriceAlertConfidence": "HIGH",
     "exchange": "NMS",
+    "sourceInterval": 15,
+    "exchangeDataDelayedBy": 15,
+    "ipoExpectedDate": "2022-06-09",
+    "prevName": "Facebook, Inc.",
+    "nameChangeDate": "2026-12-05",
+    "averageAnalystRating": "1.4 - Strong Buy",
+    "cryptoTradeable": false,
     "hasPrePostMarketData": true,
     "firstTradeDateMilliseconds": 1337347800000,
+    "postMarketChangePercent": -1.2466018,
+    "postMarketPrice": 617.9,
+    "postMarketChange": -7.799988,
+    "regularMarketChange": -1.81,
+    "regularMarketChangePercent": -0.288441,
+    "regularMarketPrice": 625.7,
+    "regularMarketDayRange": "622.45 - 651.285",
+    "fullExchangeName": "NasdaqGS",
+    "averageDailyVolume3Month": 20812728,
+    "fiftyTwoWeekLowChange": 105.44,
+    "fiftyTwoWeekLowChangePercent": 0.20266789,
+    "fiftyTwoWeekRange": "520.26 - 779.82",
+    "fiftyTwoWeekHighChange": -154.12,
+    "fiftyTwoWeekHighChangePercent": -0.19763534,
+    "fiftyTwoWeekChangePercent": -6.1637697,
+    "dividendDate": 1790553600,
+    "earningsTimestamp": 1792612800,
+    "earningsTimestampStart": 1801083600,
+    "earningsTimestampEnd": 1801083600,
+    "earningsCallTimestampStart": 1792612800,
+    "earningsCallTimestampEnd": 1792612800,
+    "isEarningsDateEstimate": true,
+    "epsTrailingTwelveMonths": 29.31,
+    "epsForward": 35.67516,
+    "epsCurrentYear": 29.35775,
+    "priceEpsCurrentYear": 21.312943,
+    "fiftyDayAverageChange": -35.963013,
+    "fiftyDayAverageChangePercent": -0.05435246,
+    "twoHundredDayAverageChange": -1.4532471,
+    "twoHundredDayAverageChangePercent": -0.002317212,
     "messageBoardId": "finmb_20765463",
     "exchangeTimezoneName": "America/New_York",
     "exchangeTimezoneShortName": "EST",
@@ -254,49 +290,12 @@
     "corporateActions": [],
     "postMarketTime": 1796432381,
     "regularMarketTime": 1796418001,
-    "marketState": "POSTPOST",
-    "postMarketChangePercent": -1.2466018,
-    "postMarketPrice": 617.9,
-    "postMarketChange": -7.799988,
-    "regularMarketChange": -1.81,
-    "regularMarketChangePercent": -0.288441,
-    "regularMarketPrice": 625.7,
-    "regularMarketDayRange": "622.45 - 651.285",
-    "fullExchangeName": "NasdaqGS",
-    "averageDailyVolume3Month": 20929201,
-    "fiftyTwoWeekLowChange": 105.44,
-    "fiftyTwoWeekLowChangePercent": 0.20266789,
-    "fiftyTwoWeekRange": "520.26 - 779.82",
-    "fiftyTwoWeekHighChange": -154.12,
-    "fiftyTwoWeekHighChangePercent": -0.19763534,
-    "fiftyTwoWeekChangePercent": -6.817442,
-    "dividendDate": 1790553600,
-    "earningsTimestamp": 1792612800,
-    "earningsTimestampStart": 1801083600,
-    "earningsTimestampEnd": 1801083600,
-    "earningsCallTimestampStart": 1792612800,
-    "earningsCallTimestampEnd": 1792612800,
-    "isEarningsDateEstimate": true,
-    "epsTrailingTwelveMonths": 30.31,
-    "epsForward": 35.55798,
-    "epsCurrentYear": 29.35775,
-    "priceEpsCurrentYear": 21.312943,
-    "fiftyDayAverageChange": -39.000793,
-    "fiftyDayAverageChangePercent": -0.05867421,
-    "twoHundredDayAverageChange": -1.548645,
-    "twoHundredDayAverageChangePercent": -0.0024689492,
-    "sourceInterval": 15,
-    "exchangeDataDelayedBy": 15,
-    "ipoExpectedDate": "2022-06-09",
-    "prevName": "Facebook, Inc.",
-    "nameChangeDate": "2026-12-04",
-    "averageAnalystRating": "1.4 - Strong Buy",
-    "cryptoTradeable": false,
+    "marketState": "CLOSED",
     "shortName": "Meta Platforms, Inc.",
     "longName": "Meta Platforms, Inc.",
     "displayName": "Meta Platforms",
     "isCMEFuture": false,
-    "trailingPegRatio": 0.729
+    "trailingPegRatio": null
   },
   "financial_statements": {
     "income": {
@@ -450,42 +449,6 @@
         "2026-03-31T00:00:00.000": 22872000000.0,
         "2025-12-31T00:00:00.000": 24745000000.0,
         "2025-09-30T00:00:00.000": 20535000000.0,
-        "2025-06-30T00:00:00.000": null,
-        "2025-03-31T00:00:00.000": null
-      },
-      "Diluted Average Shares": {
-        "2026-09-30T00:00:00.000": 2573000000.0,
-        "2026-06-30T00:00:00.000": 2566000000.0,
-        "2026-03-31T00:00:00.000": 2564000000.0,
-        "2025-12-31T00:00:00.000": 2565000000.0,
-        "2025-09-30T00:00:00.000": 2572000000.0,
-        "2025-06-30T00:00:00.000": null,
-        "2025-03-31T00:00:00.000": null
-      },
-      "Basic Average Shares": {
-        "2026-09-30T00:00:00.000": 2552000000.0,
-        "2026-06-30T00:00:00.000": 2543000000.0,
-        "2026-03-31T00:00:00.000": 2534000000.0,
-        "2025-12-31T00:00:00.000": 2525000000.0,
-        "2025-09-30T00:00:00.000": 2517000000.0,
-        "2025-06-30T00:00:00.000": null,
-        "2025-03-31T00:00:00.000": null
-      },
-      "Diluted EPS": {
-        "2026-09-30T00:00:00.000": 3.83,
-        "2026-06-30T00:00:00.000": 6.18,
-        "2026-03-31T00:00:00.000": 10.44,
-        "2025-12-31T00:00:00.000": 8.88,
-        "2025-09-30T00:00:00.000": 1.05,
-        "2025-06-30T00:00:00.000": null,
-        "2025-03-31T00:00:00.000": null
-      },
-      "Basic EPS": {
-        "2026-09-30T00:00:00.000": 3.86,
-        "2026-06-30T00:00:00.000": 6.23,
-        "2026-03-31T00:00:00.000": 10.57,
-        "2025-12-31T00:00:00.000": 9.02,
-        "2025-09-30T00:00:00.000": 1.08,
         "2025-06-30T00:00:00.000": null,
         "2025-03-31T00:00:00.000": null
       },
@@ -1597,30 +1560,30 @@
   },
   "news": [
     {
-      "id": "ddd38fb0-a49a-4f37-b33a-22b60082d116",
+      "id": "26a8be92-336e-38ba-a920-c8952b3d9cab",
       "content": {
-        "id": "ddd38fb0-a49a-4f37-b33a-22b60082d116",
-        "contentType": "VIDEO",
-        "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
-        "description": "<p>Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't stop next week's rate hike, whether the Fed is behind the curve, and why workers' share of the economy just fell below 50% for the first time since 1929.</p>",
-        "summary": "Jobs Day delivered a shock: the economy shed 6,000 jobs in November against a 90,000 forecast, with 78,000 more revised away from prior months. The 8:30 panel gets live reaction from JPMorgan Asset Management's Kelsey Berro and RSM chief economist Joe Brusuelas on why a negative print still won't stop next week's rate hike, whether the Fed is behind the curve, and why workers' share of the economy just fell below 50% for the first time since 1929.",
-        "pubDate": "2026-12-04T15:17:28Z",
-        "displayTime": "2026-12-04T15:17:28Z",
+        "id": "26a8be92-336e-38ba-a920-c8952b3d9cab",
+        "contentType": "STORY",
+        "title": "Mark Zuckerberg, Meta give Wall Street something to consider",
+        "description": null,
+        "summary": "Zuckerberg has a new move that few investors may have anticipated.",
+        "pubDate": "2026-12-05T23:17:00Z",
+        "displayTime": "2026-12-05T23:17:00Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/screenshot-2026-12-04-at-101633-am_7527.png",
-          "originalWidth": 3454,
-          "originalHeight": 1848,
+          "originalUrl": "https://media.zenfs.com/en/thestreet_881/0c7ab7a1876f5f5178393d73ddf92ca1.jpg",
+          "originalWidth": 3840,
+          "originalHeight": 2561,
           "resolutions": [
             {
-              "url": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/screenshot-2026-12-04-at-101633-am_7527.png",
-              "width": 3454,
-              "height": 1848,
+              "url": "https://media.zenfs.com/en/thestreet_881/0c7ab7a1876f5f5178393d73ddf92ca1.jpg",
+              "width": 3840,
+              "height": 2561,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/0ca33cdf65870c409ad54ada6c933c1253a7c6a2bf72ee1534665d63671bdf7a/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fscreenshot-2026-12-04-at-101633-am_7527.png",
+              "url": "https://s.yimg.com/lo/mysterio/api/410a10b4f004888b86fe7301b56d75d69c9879b02751c883b842235296cbc9d4/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F0c7ab7a1876f5f5178393d73ddf92ca1.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -1628,14 +1591,14 @@
           ]
         },
         "provider": {
-          "displayName": "Yahoo Finance Video",
-          "url": "https://finance.yahoo.com/"
+          "displayName": "TheStreet",
+          "url": "https://www.thestreet.com/"
         },
         "canonicalUrl": {
-          "url": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html"
+          "url": "https://www.thestreet.com/technology/mark-zuckerberg-meta-give-wall-street-something-to-consider"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html"
+          "url": "https://finance.yahoo.com/technology/ai/articles/mark-zuckerberg-meta-wall-street-231700451.html"
         },
         "finance": {
           "premiumFinance": {
@@ -1643,55 +1606,435 @@
           },
           "stockTickers": [
             {
+              "symbol": "META"
+            },
+            {
               "symbol": "NVDA"
             },
             {
-              "symbol": "JPM"
+              "symbol": "GOOGN"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "26e4f414-e15c-3698-8590-ccac2b34e136",
+      "content": {
+        "id": "26e4f414-e15c-3698-8590-ccac2b34e136",
+        "contentType": "STORY",
+        "title": "Jim Cramer: $4,000 in FANG Grew to $82,655 vs. $19,400 in the S&P 500",
+        "description": null,
+        "summary": "Jim Cramer coined FANG in 2013 and told viewers to buy all four stocks immediately. Today's prices tell a more complicated story, and a rough 2026 has put one member of the group in real trouble.",
+        "pubDate": "2026-12-05T22:07:21Z",
+        "displayTime": "2026-12-05T22:07:21Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/2c38ba9cf95e8a29d4ce8025b517bc6b.jpg",
+          "originalWidth": 1366,
+          "originalHeight": 767,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/24_7_wall_st__718/2c38ba9cf95e8a29d4ce8025b517bc6b.jpg",
+              "width": 1366,
+              "height": 767,
+              "tag": "original"
             },
             {
-              "symbol": "TSLA"
+              "url": "https://s.yimg.com/lo/mysterio/api/27569540495e92f15c51b63cdd454e077f287136f9ee566f73b5430c6b978fc5/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F2c38ba9cf95e8a29d4ce8025b517bc6b.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "24/7 Wall St.",
+          "url": "https://247wallst.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://247wallst.com/investing/2026/12/05/jim-cramer-4000-in-fang-grew-to-82655-vs-19400-in-the-sp-500/"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-4-000-fang-220721390.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "NFLX"
             },
             {
-              "symbol": "TSM"
+              "symbol": "GOOGN"
             },
             {
-              "symbol": "STT"
-            },
-            {
-              "symbol": "ICE"
-            },
-            {
-              "symbol": "CAR"
-            },
-            {
-              "symbol": "NDAQ"
-            },
-            {
-              "symbol": "APO"
-            },
-            {
-              "symbol": "GS"
-            },
-            {
-              "symbol": "RTX"
-            },
-            {
-              "symbol": "LMT"
-            },
-            {
-              "symbol": "ORCL"
-            },
-            {
-              "symbol": "MSFT"
-            },
-            {
-              "symbol": "AMZN"
+              "symbol": "^GSPC"
             },
             {
               "symbol": "META"
             },
             {
-              "symbol": "GOOGL"
+              "symbol": "AMZN"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "20019740-829f-3336-bca8-3df709f111a5",
+      "content": {
+        "id": "20019740-829f-3336-bca8-3df709f111a5",
+        "contentType": "STORY",
+        "title": "Meta Platforms Has Been Dead Money This Year. Here's Why You Should Buy the Dip.",
+        "description": null,
+        "summary": "Meta Platforms' fundamental growth does not align with its lackluster year-to-date performance.",
+        "pubDate": "2026-12-05T18:50:02Z",
+        "displayTime": "2026-12-05T18:50:02Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/motleyfool.com/839b894d6933e4fcfa3221d8b9fc868b.jpg",
+          "originalWidth": 1290,
+          "originalHeight": 860,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/motleyfool.com/839b894d6933e4fcfa3221d8b9fc868b.jpg",
+              "width": 1290,
+              "height": 860,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/fb70030d5243aa93ccf2eeb00b062b326d61509f3e9be8c57a8751b29ba4fe61/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F839b894d6933e4fcfa3221d8b9fc868b.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Motley Fool",
+          "url": "http://www.fool.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.fool.com/investing/2026/12/05/meta-platforms-has-been-dead-money-this-year-here-s-why-you-should-buy-the-dip/"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-dead-money-heres-185002733.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "^GSPC"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "f81d9a9e-fae8-3a24-ba03-5675bdfc8868",
+      "content": {
+        "id": "f81d9a9e-fae8-3a24-ba03-5675bdfc8868",
+        "contentType": "STORY",
+        "title": "Top 3 Founder Led Stocks To Watch In December 2026",
+        "description": null,
+        "summary": "AI is already reshaping hiring, pay and entire career paths, and the companies shaping that future are often still led by their original founders. That combination of long-term vision and personal skin in the game can be powerful when technology is rewriting the job market playbook. This article spots an opportunity to back builder CEOs and highlights 3 founder-led stocks from our screener worth a closer look. The three stocks highlighted here offer a compelling starting point if you want...",
+        "pubDate": "2026-12-05T15:10:50Z",
+        "displayTime": "2026-12-05T15:10:50Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/simply_wall_st__316/f6102488e05d2f00cb73d481509579ff.jpg",
+          "originalWidth": 1600,
+          "originalHeight": 900,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/simply_wall_st__316/f6102488e05d2f00cb73d481509579ff.jpg",
+              "width": 1600,
+              "height": 900,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/05935050ae0e8cbcf60e49213d42039b905f35c81643db2d7898b41c1e668a45/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Ff6102488e05d2f00cb73d481509579ff.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Simply Wall St.",
+          "url": "https://simplywall.st/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/top-3-founder-led-stocks-151050808.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/top-3-founder-led-stocks-151050808.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "FTNT"
+            },
+            {
+              "symbol": "TEAM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1b0fb066-93cb-3864-b166-75ac4bcaa249",
+      "content": {
+        "id": "1b0fb066-93cb-3864-b166-75ac4bcaa249",
+        "contentType": "STORY",
+        "title": "Meta’s Muse Puts Britain’s Banks on the Offensive Over AI Agents",
+        "description": null,
+        "summary": "The rollout of Meta Platforms Inc.’s personal artificial intelligence agent in the UK is rankling the country’s financial sector — and it can’t even access bank information yet.",
+        "pubDate": "2026-12-05T12:15:00Z",
+        "displayTime": "2026-12-05T12:15:00Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/bloomberg_holding_pen_162/643ac73357a1fbca868c02c9e3c6c14e.jpg",
+          "originalWidth": 2000,
+          "originalHeight": 1334,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/bloomberg_holding_pen_162/643ac73357a1fbca868c02c9e3c6c14e.jpg",
+              "width": 2000,
+              "height": 1334,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/2b36ab7439e7e0d8f8a89996608841c072bac0e8e50d670b1ea7ef60726d5b44/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbloomberg_holding_pen_162%2F643ac73357a1fbca868c02c9e3c6c14e.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Bloomberg",
+          "url": "https://www.bloomberg.com/company"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/meta-muse-puts-britain-banks-121500921.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/meta-muse-puts-britain-banks-121500921.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "b2fc4c8e-7b09-3d2f-b05f-647868c20318",
+      "content": {
+        "id": "b2fc4c8e-7b09-3d2f-b05f-647868c20318",
+        "contentType": "STORY",
+        "title": "Why the ultrawealthy borrow money they don’t need: inside ‘buy, borrow, die,’ the tax strategy that outlasted California’s billionaire tax fight",
+        "description": null,
+        "summary": "From Paris Hilton's mortgage to Larry Ellison's stock-backed loans, the ultrarich borrow to keep their money invested.",
+        "pubDate": "2026-12-05T11:38:00Z",
+        "displayTime": "2026-12-05T11:38:00Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/fortune_175/e3be493012fd75bb72b045133fe43e78.jpg",
+          "originalWidth": 2048,
+          "originalHeight": 1365,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/fortune_175/e3be493012fd75bb72b045133fe43e78.jpg",
+              "width": 2048,
+              "height": 1365,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/496eb184c4b2670cc392d8b8a5c80019d8a52a78d802b79019575c2bdde7bfd7/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffortune_175%2Fe3be493012fd75bb72b045133fe43e78.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Fortune",
+          "url": "http://fortune.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/economy/policy/articles/why-ultrawealthy-borrow-money-don-113800944.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/economy/policy/articles/why-ultrawealthy-borrow-money-don-113800944.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "ORCL"
+            },
+            {
+              "symbol": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "e9a58ede-50f6-336e-8f97-a994a0f5734d",
+      "content": {
+        "id": "e9a58ede-50f6-336e-8f97-a994a0f5734d",
+        "contentType": "STORY",
+        "title": "CoreWeave (CRWV) Lands Meta Backed Loan As Investors Ask If The Stock Is Already Priced In",
+        "description": null,
+        "summary": "CoreWeave (CRWV) is back in focus after securing an investment grade, chip backed loan of about US$4.35b tied to its Meta Platforms contract, reshaping how investors think about the stock’s funding risk. CoreWeave’s share price has swung sharply this year, with a 1 day share price return of down 12.23% and a 90 day share price return of down 46.35%. The 1 year total shareholder return is down 45.71%, signaling pressure on the story despite bursts of momentum around loan demand, index...",
+        "pubDate": "2026-12-05T10:20:55Z",
+        "displayTime": "2026-12-05T10:20:55Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/simply_wall_st__316/44525c174d97ebe37fab75bc64158db1.jpg",
+          "originalWidth": 1600,
+          "originalHeight": 900,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/simply_wall_st__316/44525c174d97ebe37fab75bc64158db1.jpg",
+              "width": 1600,
+              "height": 900,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/89c1e72c569b1187987dc9e87e8d7e6eb261587734b8ec59e83f46fa518fd8f4/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F44525c174d97ebe37fab75bc64158db1.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Simply Wall St.",
+          "url": "https://simplywall.st/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-crwv-lands-meta-backed-102055197.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-crwv-lands-meta-backed-102055197.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "CRWV"
+            },
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "OPAI.PVT"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fb6aadcd-3a72-3606-b3fd-9e9ec48afe94",
+      "content": {
+        "id": "fb6aadcd-3a72-3606-b3fd-9e9ec48afe94",
+        "contentType": "STORY",
+        "title": "If You Can Only Buy 1 “Magnificent Seven” Stock Before 2027, Make It This 1",
+        "description": null,
+        "summary": "This stock is the best bargain of all.",
+        "pubDate": "2026-12-05T09:15:02Z",
+        "displayTime": "2026-12-05T09:15:02Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/motleyfool.com/29372c482a9fa0af6d0709ae79ba4929.jpg",
+          "originalWidth": 1400,
+          "originalHeight": 787,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/motleyfool.com/29372c482a9fa0af6d0709ae79ba4929.jpg",
+              "width": 1400,
+              "height": 787,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/434d51bf9a40134d645552207a47ea7509b76931d505cd151d3f3d7a88c39e65/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F29372c482a9fa0af6d0709ae79ba4929.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Motley Fool",
+          "url": "http://www.fool.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.fool.com/investing/2026/12/05/if-you-can-only-buy-1-magnificent-seven-stock-before-2027-make-it-this-1/"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/only-buy-1-magnificent-seven-091502356.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "TSLA"
+            },
+            {
+              "symbol": "GOOGN"
+            },
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "NVDA"
+            },
+            {
+              "symbol": "^GSPC"
+            },
+            {
+              "symbol": "AAPL"
+            },
+            {
+              "symbol": "AMZN"
+            },
+            {
+              "symbol": "MSFT"
             }
           ]
         }
@@ -1811,401 +2154,6 @@
             {
               "symbol": "MSFT"
             },
-            {
-              "symbol": "META"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "765dedca-3249-3335-81c4-66dc2101f9b6",
-      "content": {
-        "id": "765dedca-3249-3335-81c4-66dc2101f9b6",
-        "contentType": "STORY",
-        "title": "We Found a Use for AI: SEC Filings",
-        "description": null,
-        "summary": "Companies appear to be using artificial intelligence to write reports filed with the SEC.",
-        "pubDate": "2026-12-04T22:50:00Z",
-        "displayTime": "2026-12-04T22:50:00Z",
-        "isHosted": false,
-        "previewUrl": "https://finance.yahoo.com/m/765dedca-3249-3335-81c4-66dc2101f9b6/we-found-a-use-for-ai-sec.html",
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/Barrons.com/8254fd7500776827ecd94be82bd6d517.jpg_up.jpg",
-          "originalWidth": 1440,
-          "originalHeight": 720,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/Barrons.com/8254fd7500776827ecd94be82bd6d517.jpg_up.jpg",
-              "width": 1440,
-              "height": 720,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/df482311fa2a3b69c976b324e3904c3aedc85f80499f526fbb36daacc59545d8/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2FBarrons.com%2F8254fd7500776827ecd94be82bd6d517.jpg_up.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Barrons.com",
-          "url": "http://www.barrons.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.barrons.com/articles/ai-sec-filings-investing-eb7cd191?siteid=yhoof2&yptr=yahoo"
-        },
-        "clickThroughUrl": null,
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "AMZN"
-            },
-            {
-              "symbol": "ANT"
-            },
-            {
-              "symbol": "GOOG"
-            },
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "META"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "b31cd187-503b-3094-ba86-f22fdd487475",
-      "content": {
-        "id": "b31cd187-503b-3094-ba86-f22fdd487475",
-        "contentType": "STORY",
-        "title": "If AI Slows, Trump’s Top Economist Says US Growth “Would Be Slightly Negative.” Nvidia Carries That Weight",
-        "description": null,
-        "summary": "Key TakeawaysNational Economic Council director Kevin Hassett said Friday that US GDP growth “would be slightly negative” if AI slows, the same day the November jobs report showed a loss of 6,000 jobs. Much of that AI spending comes from Microsoft, Amazon and Meta and goes to Nvidia, so Nvidia’s sales now concern the White House as well as investors.",
-        "pubDate": "2026-12-04T21:53:50Z",
-        "displayTime": "2026-12-04T21:53:50Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/d63a3366238de83e95d70500aac4f7c0",
-          "originalWidth": 1280,
-          "originalHeight": 720,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/tikr_258/d63a3366238de83e95d70500aac4f7c0",
-              "width": 1280,
-              "height": 720,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/7232976429d9242b33f8059d03368233ad42e7f9d5071be03677dd3300281364/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fd63a3366238de83e95d70500aac4f7c0",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "TIKR",
-          "url": "https://www.tikr.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/if-ai-slows-trumps-top-economist-says-us-growth-would-be-slightly-negative-nvidia-carries-that-weight?ref=yahoofinance&tlnk=yf-261204-j92mhr5h"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/economy/articles/ai-slows-trump-top-economist-215350781.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "AMZN"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "MSFT"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "f4beae88-0186-31f1-9056-4e724fcd27e3",
-      "content": {
-        "id": "f4beae88-0186-31f1-9056-4e724fcd27e3",
-        "contentType": "STORY",
-        "title": "Buffett Created a Succession Blueprint. Huang Created a Mess.",
-        "description": null,
-        "summary": "The Berkshire succession plan was logical, linear and defensible. It’s a different story at Nvidia.",
-        "pubDate": "2026-12-04T21:02:00Z",
-        "displayTime": "2026-12-04T21:02:00Z",
-        "isHosted": false,
-        "previewUrl": "https://finance.yahoo.com/m/f4beae88-0186-31f1-9056-4e724fcd27e3/buffett-created-a-succession.html",
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/Barrons.com/d57d6731262168fec377fa0b8890b56d.jpg_up.jpg",
-          "originalWidth": 1440,
-          "originalHeight": 720,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/Barrons.com/d57d6731262168fec377fa0b8890b56d.jpg_up.jpg",
-              "width": 1440,
-              "height": 720,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/867f07b94c85f02245b7caa0efd56f61dbea6198e533abe8c4ea3c7c20eefd90/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2FBarrons.com%2Fd57d6731262168fec377fa0b8890b56d.jpg_up.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Barrons.com",
-          "url": "http://www.barrons.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.barrons.com/articles/warren-buffett-jensen-huang-nvidia-berkshire-af2514eb?siteid=yhoof2&yptr=yahoo"
-        },
-        "clickThroughUrl": null,
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "BRK-B"
-            },
-            {
-              "symbol": "JPM"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "WMT"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "ba16b9a0-fc84-3473-b214-73b94c013aa1",
-      "content": {
-        "id": "ba16b9a0-fc84-3473-b214-73b94c013aa1",
-        "contentType": "STORY",
-        "title": "Google Is Getting Closer to Bringing Ads to Gemini",
-        "description": null,
-        "summary": "Google is hiring for a senior artificial-intelligence executive who will lead the development of advertising on its Gemini AI app, a listing shows.",
-        "pubDate": "2026-12-04T20:38:00Z",
-        "displayTime": "2026-12-04T20:38:00Z",
-        "isHosted": false,
-        "previewUrl": "https://finance.yahoo.com/m/ba16b9a0-fc84-3473-b214-73b94c013aa1/google-is-getting-closer-to.html",
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/Barrons.com/c119d424223ec7107eb2cfadaf594f84.jpg_up.jpg",
-          "originalWidth": 1440,
-          "originalHeight": 720,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/Barrons.com/c119d424223ec7107eb2cfadaf594f84.jpg_up.jpg",
-              "width": 1440,
-              "height": 720,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/1e7e5dbe9f9c6569b4478c44f759516c095bc29aaf3fe956e74313d678d5f001/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2FBarrons.com%2Fc119d424223ec7107eb2cfadaf594f84.jpg_up.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Barrons.com",
-          "url": "http://www.barrons.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.barrons.com/articles/google-gemini-ai-ads-alphabet-stock-b451b242?siteid=yhoof2&yptr=yahoo"
-        },
-        "clickThroughUrl": null,
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "ANT"
-            },
-            {
-              "symbol": "GOOG"
-            },
-            {
-              "symbol": "META"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "23af2eec-2677-3434-93f9-ad5fed985093",
-      "content": {
-        "id": "23af2eec-2677-3434-93f9-ad5fed985093",
-        "contentType": "STORY",
-        "title": "Apple's Biggest Cash Cow Faces Bold New Threat From Meta",
-        "description": null,
-        "summary": "A former Apple executive is helping reshape Meta's ambitions.",
-        "pubDate": "2026-12-04T20:16:19Z",
-        "displayTime": "2026-12-04T20:16:19Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": null,
-        "provider": {
-          "displayName": "GuruFocus.com",
-          "url": "http://www.gurufocus.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/technology/articles/apples-biggest-cash-cow-faces-201619883.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/articles/apples-biggest-cash-cow-faces-201619883.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "AAPL"
-            },
-            {
-              "symbol": "META"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "77ebb5af-a69f-3b08-8e95-81a4b31a72b9",
-      "content": {
-        "id": "77ebb5af-a69f-3b08-8e95-81a4b31a72b9",
-        "contentType": "STORY",
-        "title": "Could Meta Take On the iPhone? Its CTO Says He’d Consider a Phone-Like Device",
-        "description": null,
-        "summary": "Meta's CTO just admitted he'd consider building a phone, and the company already has a failed Facebook handset in its past. What would it take to challenge Apple, and what could it cost shareholders?",
-        "pubDate": "2026-12-04T19:22:06Z",
-        "displayTime": "2026-12-04T19:22:06Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/db0ce57db3726c93661b40ce8d1aa033",
-          "originalWidth": 1920,
-          "originalHeight": 1080,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/24_7_wall_st__718/db0ce57db3726c93661b40ce8d1aa033",
-              "width": 1920,
-              "height": 1080,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/639df8bda0a6b22e45195e4399ca662aaf991a155914888ed5fccb9365fb204d/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Fdb0ce57db3726c93661b40ce8d1aa033",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "24/7 Wall St.",
-          "url": "https://247wallst.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://247wallst.com/investing/2026/12/04/could-meta-take-on-the-iphone-its-cto-says-hed-consider-a-phone-like-device/"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/articles/could-meta-iphone-cto-says-192206345.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "AAPL"
-            },
-            {
-              "symbol": "T"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "a8f9931e-a652-3435-b476-cfa6e9cec740",
-      "content": {
-        "id": "a8f9931e-a652-3435-b476-cfa6e9cec740",
-        "contentType": "STORY",
-        "title": "Is Meta Platforms (META) Reasonable After Its Multibillion AI Push?",
-        "description": null,
-        "summary": "Meta Platforms has delivered a powerful multi year share price run. With the stock recently around US$627.51 and fresh AI and regulatory headlines in the mix, the key question is how well that price lines up with the cash the business can produce. Over the past 3 years the share price has gained 94.0%. That places significant emphasis on whether Meta's underlying cash generation can continue to support that kind of move. New multi billion dollar commitments and negotiations around AI chip...",
-        "pubDate": "2026-12-04T19:15:36Z",
-        "displayTime": "2026-12-04T19:15:36Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/simply_wall_st__316/e70faf69adb58a11417039c474d60f34.jpg",
-          "originalWidth": 1600,
-          "originalHeight": 900,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/simply_wall_st__316/e70faf69adb58a11417039c474d60f34.jpg",
-              "width": 1600,
-              "height": 900,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/231dfbf51d1cca0096bec1fec1610e257bbb84b1ec2ebe37a48385f638efd902/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Fe70faf69adb58a11417039c474d60f34.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Simply Wall St.",
-          "url": "https://simplywall.st/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-reasonable-multibillion-191536080.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-reasonable-multibillion-191536080.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
             {
               "symbol": "META"
             }
