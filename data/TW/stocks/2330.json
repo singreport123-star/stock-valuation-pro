@@ -2,7 +2,7 @@
   "metadata": {
     "ticker": "2330",
     "market": "TW",
-    "ts": "2026-12-11T11:17:08.100697"
+    "ts": "2026-12-12T11:39:18.111541"
   },
   "financials": {
     "annual": {
@@ -27493,13 +27493,6 @@
       {
         "date": "2026-12-11",
         "stock_id": "2330",
-        "buy": 14036764,
-        "name": "Foreign_Investor",
-        "sell": 21147917
-      },
-      {
-        "date": "2026-12-11",
-        "stock_id": "2330",
         "buy": 0,
         "name": "Foreign_Dealer_Self",
         "sell": 0
@@ -27524,6 +27517,13 @@
         "buy": 1190844,
         "name": "Dealer_Hedging",
         "sell": 907539
+      },
+      {
+        "date": "2026-12-11",
+        "stock_id": "2330",
+        "buy": 16138764,
+        "name": "Foreign_Investor",
+        "sell": 23249917
       }
     ],
     "margin_trading": [],
@@ -27531,30 +27531,30 @@
   },
   "news": [
     {
-      "id": "03e7ffdc-d8ec-4549-98e7-182429ba0005",
+      "id": "e06fcaef-1211-3854-b1ff-3f1828b1b87d",
       "content": {
-        "id": "03e7ffdc-d8ec-4549-98e7-182429ba0005",
+        "id": "e06fcaef-1211-3854-b1ff-3f1828b1b87d",
         "contentType": "STORY",
-        "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+        "title": "Citi Cut Its Lam Research Target to $335 From $435. It Still Sees 88% Upside",
         "description": null,
-        "summary": "Nearly every S&P 500 stock is falling as inflation and turmoil at Nvidia weigh on Wall Street.",
-        "pubDate": "2026-12-10T17:52:29Z",
-        "displayTime": "2026-12-11T10:06:20Z",
+        "summary": "Key TakeawaysCiti cut its Lam Research price target to $335 from $435 on Dec. 10 and kept its Buy rating.",
+        "pubDate": "2026-12-12T11:14:04Z",
+        "displayTime": "2026-12-12T11:14:04Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/2026-12/d04e3736-dadd-4b04-a079-a531b0797394",
-          "originalWidth": 4791,
-          "originalHeight": 3194,
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/79eb8e4329b00673bfef868a9d56ed25",
+          "originalWidth": 1280,
+          "originalHeight": 720,
           "resolutions": [
             {
-              "url": "https://d29szjachogqwa.cloudfront.net/images/2026-12/d04e3736-dadd-4b04-a079-a531b0797394",
-              "width": 4791,
-              "height": 3194,
+              "url": "https://media.zenfs.com/en/tikr_258/79eb8e4329b00673bfef868a9d56ed25",
+              "width": 1280,
+              "height": 720,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/d7d4d716cab52939f057ddf694d674c9f512cc8d21f1c12fa74f2535531e98d3/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fd04e3736-dadd-4b04-a079-a531b0797394",
+              "url": "https://s.yimg.com/lo/mysterio/api/bf0aa1537adf653ce5f6cb90cb5a9f1274dc00769491e8d4d0e205bd38b30568/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F79eb8e4329b00673bfef868a9d56ed25",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -27562,14 +27562,14 @@
           ]
         },
         "provider": {
-          "displayName": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/"
+          "displayName": "TIKR",
+          "url": "https://www.tikr.com/"
         },
         "canonicalUrl": {
-          "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
+          "url": "https://www.tikr.com/blog/citi-cut-its-lam-research-target-to-335-from-435-it-still-sees-88-upside?ref=yahoofinance&tlnk=yf-261212-j384mh9f"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/citi-cut-lam-research-target-111404621.html"
         },
         "finance": {
           "premiumFinance": {
@@ -27577,46 +27577,399 @@
           },
           "stockTickers": [
             {
-              "symbol": "^GSPC"
+              "symbol": "C"
             },
             {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "^DJI"
-            },
-            {
-              "symbol": "GOOGN"
-            },
-            {
-              "symbol": "ANT"
-            },
-            {
-              "symbol": "TSLA"
-            },
-            {
-              "symbol": "^IXIC"
-            },
-            {
-              "symbol": "SPCX"
-            },
-            {
-              "symbol": "MSFT"
-            },
-            {
-              "symbol": "AMZN"
-            },
-            {
-              "symbol": "PLTR"
+              "symbol": "LRCX"
             },
             {
               "symbol": "MU"
             },
             {
-              "symbol": "INTC"
+              "symbol": "TSM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "424adc81-271a-3528-9f7d-340d07df41e1",
+      "content": {
+        "id": "424adc81-271a-3528-9f7d-340d07df41e1",
+        "contentType": "STORY",
+        "title": "TSMC (TSM) Exceeds Market Returns: Some Facts to Consider",
+        "description": null,
+        "summary": "In the latest trading session, TSMC (TSM) closed at $330.32, marking a +1.87% move from the previous day.",
+        "pubDate": "2026-12-11T21:45:03Z",
+        "displayTime": "2026-12-11T21:45:03Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/zacks.com/39dfb058875b6e691de9136bc97a47b4.jpg_up.jpg",
+          "originalWidth": 1280,
+          "originalHeight": 1280,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/zacks.com/39dfb058875b6e691de9136bc97a47b4.jpg_up.jpg",
+              "width": 1280,
+              "height": 1280,
+              "tag": "original"
             },
             {
-              "symbol": "^VIX"
+              "url": "https://s.yimg.com/lo/mysterio/api/972be224cf7164bd059b2c113eec0be62bcd54332b3e80bd21bce2247b26c8f9/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2F39dfb058875b6e691de9136bc97a47b4.jpg_up.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Zacks",
+          "url": "http://www.zacks.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-tsm-exceeds-market-returns-214503201.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-tsm-exceeds-market-returns-214503201.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "^GSPC"
+            },
+            {
+              "symbol": "^DJI"
+            },
+            {
+              "symbol": "TSM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "83b148c0-31f9-3cca-82e3-d63c2ee8ac3b",
+      "content": {
+        "id": "83b148c0-31f9-3cca-82e3-d63c2ee8ac3b",
+        "contentType": "STORY",
+        "title": "AMD Is Down 19% in a Month as NVIDIA’s Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500?",
+        "description": null,
+        "summary": "NVIDIA's political and legal troubles are dragging AI chip stocks down, and AMD is caught in the downdraft. Bulls see a supply-constrained winner in waiting, but bears have their own list of warnings, and one insider sale raises questions.",
+        "pubDate": "2026-12-11T20:09:04Z",
+        "displayTime": "2026-12-11T20:09:04Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/4606206ec68e130b309a25d56899fafa.jpg",
+          "originalWidth": 1366,
+          "originalHeight": 768,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/24_7_wall_st__718/4606206ec68e130b309a25d56899fafa.jpg",
+              "width": 1366,
+              "height": 768,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/d7d67d659c6b60f31b8cfdecf2dd0efa4fd10dbc54fa5177cbbbb4204d2d6d79/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F4606206ec68e130b309a25d56899fafa.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "24/7 Wall St.",
+          "url": "https://247wallst.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://247wallst.com/investing/2026/12/11/amd-is-down-19-in-a-month-as-nvidias-turmoil-hits-ai-chip-stocks-what-will-it-take-to-get-amd-stock-back-to-500/"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/amd-down-19-month-nvidia-200904667.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "AMD"
+            },
+            {
+              "symbol": "NVDA"
+            },
+            {
+              "symbol": "AVGO"
+            },
+            {
+              "symbol": "TSM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "58669625-b2da-3a8b-be7b-79fa53a8bcab",
+      "content": {
+        "id": "58669625-b2da-3a8b-be7b-79fa53a8bcab",
+        "contentType": "STORY",
+        "title": "Custom HBM Brings “Higher Value, Higher Margins”, Says Micron’s CEO. Bernstein’s Downgrade Judges Today’s Mix",
+        "description": null,
+        "summary": "Key TakeawaysBernstein downgraded Micron and cut its price target to $760 from $1,300, saying Micron leans more on conventional DRAM than Samsung and SK hynix do. Micron CEO Sanjay Mehrotra says custom HBM, with customers’ logic in a base die TSMC will make, brings higher value and higher margins.",
+        "pubDate": "2026-12-11T19:20:27Z",
+        "displayTime": "2026-12-11T19:20:27Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/9630ce04c2248998aa8bd53be902c1f5",
+          "originalWidth": 1280,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/tikr_258/9630ce04c2248998aa8bd53be902c1f5",
+              "width": 1280,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/78110f0c93c010a7afbc90d33d0a94a8442ee62dd9823e9a27493b0819953019/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F9630ce04c2248998aa8bd53be902c1f5",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "TIKR",
+          "url": "https://www.tikr.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.tikr.com/blog/custom-hbm-brings-higher-value-higher-margins-says-microns-ceo-bernsteins-downgrade-judges-todays-mix?ref=yahoofinance&tlnk=yf-261211-gmwvx72p"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/custom-hbm-brings-higher-value-192027339.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "MU"
+            },
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "005930.KS"
+            },
+            {
+              "symbol": "SKHY"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "8af4d584-aff1-36e7-8ff6-9e7950c4bfe8",
+      "content": {
+        "id": "8af4d584-aff1-36e7-8ff6-9e7950c4bfe8",
+        "contentType": "STORY",
+        "title": "Nvidia Missed Its Quarterly Report Deadline. Prof G Markets Calls Its Late Filing a Red Flag",
+        "description": null,
+        "summary": "Key TakeawaysNvidia filed its late quarterly report on Wednesday, Dec. 9, with no restatement, but its internal controls still have material weaknesses.",
+        "pubDate": "2026-12-11T18:21:17Z",
+        "displayTime": "2026-12-11T18:21:17Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/1e29c79e69525193261b775c7eeaf901",
+          "originalWidth": 1280,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/tikr_258/1e29c79e69525193261b775c7eeaf901",
+              "width": 1280,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/95853eda79824547cb7380463394bf6e50b8995e7b897746d94337d2a683cab3/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F1e29c79e69525193261b775c7eeaf901",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "TIKR",
+          "url": "https://www.tikr.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.tikr.com/blog/nvidia-missed-its-quarterly-report-deadline-prof-g-markets-calls-its-late-filing-a-red-flag?ref=yahoofinance&tlnk=yf-261211-6whhmwv8"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-missed-quarterly-report-deadline-182117880.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "NVDA"
+            },
+            {
+              "symbol": "AMD"
+            },
+            {
+              "symbol": "TSM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "33185c4b-cee9-3d8b-83c4-d4d00d6f537e",
+      "content": {
+        "id": "33185c4b-cee9-3d8b-83c4-d4d00d6f537e",
+        "contentType": "STORY",
+        "title": "TSMC Stocks Fall 5.03% Even as November Revenue Jumps 63.5% From Last Year",
+        "description": null,
+        "summary": "The ADR premium over the Taipei listing collapsed from about 6.4% to roughly 1.5% in a single session.",
+        "pubDate": "2026-12-11T17:32:23Z",
+        "displayTime": "2026-12-11T17:32:23Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": null,
+        "provider": {
+          "displayName": "GuruFocus.com",
+          "url": "http://www.gurufocus.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-5-03-173223926.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-5-03-173223926.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "TSM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "36c2776f-e4ee-38f8-9440-00e832530a32",
+      "content": {
+        "id": "36c2776f-e4ee-38f8-9440-00e832530a32",
+        "contentType": "STORY",
+        "title": "The AI Race Is Creating Three Very Different Opportunities for Nvidia, TSMC, and Micron",
+        "description": null,
+        "summary": "One chip stock has doubled this year while another has been cut by a third, yet all three AI giants say demand outruns supply. Which stalled leader could be the cheapest bet of 2027, and what could derail it?",
+        "pubDate": "2026-12-11T16:47:56Z",
+        "displayTime": "2026-12-11T16:47:56Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/84b81cb974ba137b28d444e3112246d8",
+          "originalWidth": 2560,
+          "originalHeight": 1440,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/24_7_wall_st__718/84b81cb974ba137b28d444e3112246d8",
+              "width": 2560,
+              "height": 1440,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/00405c703543be92580e3307bc97e04be75dc88f87df5e5b4d57409c62d4b8db/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F84b81cb974ba137b28d444e3112246d8",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "24/7 Wall St.",
+          "url": "https://247wallst.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://247wallst.com/investing/2026/12/11/the-ai-race-is-creating-three-very-different-opportunities-for-nvidia-tsmc-and-micron/"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ai-race-creating-three-very-164756410.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "NVDA"
+            },
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "MU"
+            },
+            {
+              "symbol": "TSM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "be8d06ea-d1a4-302d-b892-b500136f0331",
+      "content": {
+        "id": "be8d06ea-d1a4-302d-b892-b500136f0331",
+        "contentType": "STORY",
+        "title": "TSMC Just Delivered Welcome News for Nvidia Stock Investors",
+        "description": null,
+        "summary": "Wall Street's biggest technology bet continues to defy skeptics.",
+        "pubDate": "2026-12-11T16:43:46Z",
+        "displayTime": "2026-12-11T16:43:46Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": null,
+        "provider": {
+          "displayName": "GuruFocus.com",
+          "url": "http://www.gurufocus.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/tsmc-just-delivered-welcome-news-164346265.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/tsmc-just-delivered-welcome-news-164346265.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "NVDA"
             },
             {
               "symbol": "AAPL"
@@ -27625,6 +27978,9 @@
               "symbol": "TSM"
             },
             {
+              "symbol": "AMD"
+            },
+            {
               "symbol": "AVGO"
             }
           ]
@@ -27632,45 +27988,27 @@
       }
     },
     {
-      "id": "a9e78768-75c6-3f9b-853c-aca5dcb23000",
+      "id": "5116c59b-c5bb-3062-98e0-c13f4ef5134c",
       "content": {
-        "id": "a9e78768-75c6-3f9b-853c-aca5dcb23000",
+        "id": "5116c59b-c5bb-3062-98e0-c13f4ef5134c",
         "contentType": "STORY",
-        "title": "Lam Research Lost 16% in a Week. Citi Still Sees 88% Upside From Here",
+        "title": "Nvidia Stock Plunges 5% as $175 Billion in Market Value Vanishes",
         "description": null,
-        "summary": "Key TakeawaysLam Research fell 16% in a week, along with Applied Materials and TSMC, after an OpenAI report, a Micron downgrade and a Fed hike. TSMC’s CEO wants more tools, but Micron, Lam’s largest customer, is shifting spending to buildings.",
-        "pubDate": "2026-12-11T10:05:20Z",
-        "displayTime": "2026-12-11T10:05:20Z",
+        "summary": "Wall Street Suffers Brutal Selloff as Nvidia Wipes Out $175 Billion in One Day",
+        "pubDate": "2026-12-11T16:40:57Z",
+        "displayTime": "2026-12-11T16:40:57Z",
         "isHosted": true,
         "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/0add27b33e556fe6205a3bf49e8ffee7",
-          "originalWidth": 1280,
-          "originalHeight": 720,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/tikr_258/0add27b33e556fe6205a3bf49e8ffee7",
-              "width": 1280,
-              "height": 720,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/10833433be59d68e5b888f418e3448a75c423dae240fe8b7593f2768ec840a16/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F0add27b33e556fe6205a3bf49e8ffee7",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
+        "thumbnail": null,
         "provider": {
-          "displayName": "TIKR",
-          "url": "https://www.tikr.com/"
+          "displayName": "GuruFocus.com",
+          "url": "http://www.gurufocus.com/"
         },
         "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/lam-research-lost-16-in-a-week-citi-still-sees-88-upside-from-here?ref=yahoofinance&tlnk=yf-261211-9m92r2fm"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-plunges-5-175-164057460.html"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-lost-16-week-100520728.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-plunges-5-175-164057460.html"
         },
         "finance": {
           "premiumFinance": {
@@ -27678,491 +28016,78 @@
           },
           "stockTickers": [
             {
-              "symbol": "LRCX"
+              "symbol": "NVDA"
             },
             {
-              "symbol": "MU"
+              "symbol": "^GSPC"
             },
             {
               "symbol": "TSM"
             },
             {
-              "symbol": "AMAT"
+              "symbol": "^DJI"
             },
             {
-              "symbol": "OPAI.PVT"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "7f5d0434-e3f4-36d9-9939-642359dc0750",
-      "content": {
-        "id": "7f5d0434-e3f4-36d9-9939-642359dc0750",
-        "contentType": "STORY",
-        "title": "2 Unstoppable AI Stocks to Buy After the Nasdaq Correction",
-        "description": null,
-        "summary": "The Nasdaq's slide has made these two AI leaders cheaper.",
-        "pubDate": "2026-12-11T09:15:02Z",
-        "displayTime": "2026-12-11T09:15:02Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/motleyfool.com/03966f08b87a502736541ca3fb774111.jpg",
-          "originalWidth": 1400,
-          "originalHeight": 989,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/motleyfool.com/03966f08b87a502736541ca3fb774111.jpg",
-              "width": 1400,
-              "height": 989,
-              "tag": "original"
+              "symbol": "AAPL"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/a51162cf799b758231db9334d2378cafafb7b85b096764347a7ac550836a0514/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F03966f08b87a502736541ca3fb774111.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Motley Fool",
-          "url": "http://www.fool.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.fool.com/investing/2026/12/11/2-unstoppable-ai-stocks-buy-after-nasdaq-correction/"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/2-unstoppable-ai-stocks-buy-091502104.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "GOOGN"
+              "symbol": "AMZN"
             },
             {
               "symbol": "^IXIC"
             },
             {
-              "symbol": "TSM"
+              "symbol": "GOOGN"
+            },
+            {
+              "symbol": "MSFT"
+            },
+            {
+              "symbol": "^VIX"
             }
           ]
         }
       }
     },
     {
-      "id": "b1c4786e-04c7-3f9b-9118-b4af567bbe45",
+      "id": "05e6dfd3-2a9b-3dee-86b9-3cbd97589631",
       "content": {
-        "id": "b1c4786e-04c7-3f9b-9118-b4af567bbe45",
+        "id": "05e6dfd3-2a9b-3dee-86b9-3cbd97589631",
         "contentType": "STORY",
-        "title": "Asia stocks tumble as AI funding fears hammer chipmakers",
+        "title": "Wedbush Has a Strong Message for TSMC Stock Fans",
         "description": null,
-        "summary": "Investing.com-- Asian stocks fell sharply on Friday, with chipmakers leading losses after concerns over the financing of artificial intelligence infrastructure projects triggered a technology selloff on Wall Street, while expectations of further U.S. interest rate increases added to pressure on risk sentiment.",
-        "pubDate": "2026-12-11T03:46:38Z",
-        "displayTime": "2026-12-11T03:46:38Z",
+        "summary": "Wedbush stays bullish on TSMC after November sales jump nearly 64%",
+        "pubDate": "2026-12-11T16:33:31Z",
+        "displayTime": "2026-12-11T16:33:31Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": null,
         "provider": {
-          "displayName": "Investing.com",
-          "url": "https://www.investing.com/"
+          "displayName": "GuruFocus.com",
+          "url": "http://www.gurufocus.com/"
         },
         "canonicalUrl": {
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-tumble-ai-funding-034638381.html"
+          "url": "https://finance.yahoo.com/technology/articles/wedbush-strong-message-tsmc-stock-163331641.html"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-tumble-ai-funding-034638381.html"
+          "url": "https://finance.yahoo.com/technology/articles/wedbush-strong-message-tsmc-stock-163331641.html"
         },
         "finance": {
           "premiumFinance": {
             "isPremiumNews": false
           },
           "stockTickers": [
-            {
-              "symbol": "SKHY"
-            },
-            {
-              "symbol": "005930.KS"
-            },
-            {
-              "symbol": "6857.T"
-            },
-            {
-              "symbol": "TSM"
-            },
-            {
-              "symbol": "8035.T"
-            },
-            {
-              "symbol": "^NDX"
-            },
-            {
-              "symbol": "JP225"
-            },
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "KS11"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "69ee17a3-14a7-31ca-8ce1-f448ec8fce2a",
-      "content": {
-        "id": "69ee17a3-14a7-31ca-8ce1-f448ec8fce2a",
-        "contentType": "STORY",
-        "title": "Taiwan Semiconductor Manufacturing (TSM) is One of the Most Interesting Trillion Dollar Picks",
-        "description": null,
-        "summary": "We just published the list of the 15 Biggest Companies in the World by Market Cap Heading into 2027 and Taiwan Semiconductor Manufacturing Co. (NYSE:TSM) ranked 6th on this list. 2026 marked the global market-cap leaderboard undergoing a seismic transformation. Public markets welcomed two of the most closely watched private businesses through blockbuster listings from a […]",
-        "pubDate": "2026-12-11T02:48:10Z",
-        "displayTime": "2026-12-11T02:48:10Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/insidermonkey.com/ecebfb0ba7c7a8aee3884e1b234ef4b9.jpg",
-          "originalWidth": 2309,
-          "originalHeight": 1299,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/insidermonkey.com/ecebfb0ba7c7a8aee3884e1b234ef4b9.jpg",
-              "width": 2309,
-              "height": 1299,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/ef7739480247865167b454fa48c1c30bcd5becb20c410532db8582686aa6420a/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2Fecebfb0ba7c7a8aee3884e1b234ef4b9.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Insider Monkey",
-          "url": "http://www.insidermonkey.com"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-one-024810210.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-one-024810210.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "TSM"
-            },
-            {
-              "symbol": "TSM"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "0cf652f0-645f-38a4-8963-564653cb3207",
-      "content": {
-        "id": "0cf652f0-645f-38a4-8963-564653cb3207",
-        "contentType": "STORY",
-        "title": "TSLA, SPCX Slip Overnight As Terafab, Samsung And TSMC Reportedly Vie For Chip Talent — Gary Black Sees Merger Talks Returning In Weeks",
-        "description": null,
-        "summary": "Gary Black sees merger talks resuming in late December or early January. By his math, SpaceX could offer Tesla holders a 25% premium at the previous week’s exchange ratio.",
-        "pubDate": "2026-12-11T02:47:04Z",
-        "displayTime": "2026-12-11T02:47:04Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/stocktwits_383/81fc4a57ac6392b038472a812d7e87cc.jpg",
-          "originalWidth": 1280,
-          "originalHeight": 853,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/stocktwits_383/81fc4a57ac6392b038472a812d7e87cc.jpg",
-              "width": 1280,
-              "height": 853,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/f76c3123188145768b88d7cc21181891dcf8893b2b1c3cf1d8bc9d1ee1b1126b/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F81fc4a57ac6392b038472a812d7e87cc.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Stocktwits",
-          "url": "https://stocktwits.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://stocktwits.com/news-articles/markets/equity/tsla-spcx-terafab-samsung-tsmc-chip-talent-gary-black-merger-talks-returning-weeks/cN5FHTVR9US"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/tsla-spcx-slip-overnight-terafab-024704975.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "TSLA"
-            },
-            {
-              "symbol": "TSM"
-            },
-            {
-              "symbol": "SPCX"
-            },
-            {
-              "symbol": "005930.KS"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "a2863fc0-7b88-3909-97b2-d47bfa3bd403",
-      "content": {
-        "id": "a2863fc0-7b88-3909-97b2-d47bfa3bd403",
-        "contentType": "STORY",
-        "title": "Pinnacle West: 3 Key Takeaways for Long-Term Investors",
-        "description": null,
-        "summary": "Meeting demand that more than doubles over 15 years requires 15 gigawatts of new generation, a build-out that will shape the company's capital needs.",
-        "pubDate": "2026-12-11T01:05:01Z",
-        "displayTime": "2026-12-11T01:05:01Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/motleyfool.com/d508b4a8e6870947697b7de5a1cd5b85.jpg",
-          "originalWidth": 1280,
-          "originalHeight": 720,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/motleyfool.com/d508b4a8e6870947697b7de5a1cd5b85.jpg",
-              "width": 1280,
-              "height": 720,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/ea0171ad4e6b6c1c3648e2df80978d46473d4fd6dab316ac93d9224031dd9db3/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fd508b4a8e6870947697b7de5a1cd5b85.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Motley Fool",
-          "url": "http://www.fool.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.fool.com/earnings/takeaways/2026/12/10/pinnacle-west-3-key-takeaways-for-long-term-investors/"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/pinnacle-west-3-key-takeaways-010501659.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "TSM"
-            },
-            {
-              "symbol": "PNW"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "ce67ade5-5de3-3599-8366-f8dd85e94b86",
-      "content": {
-        "id": "ce67ade5-5de3-3599-8366-f8dd85e94b86",
-        "contentType": "STORY",
-        "title": "77% Upside for Applied Materials? Citi Thinks So, and Here’s How",
-        "description": null,
-        "summary": "Key TakeawaysCiti cut its Applied Materials price target to $525 from $580 on Dec. 10 and kept its Buy rating, as Applied and Lam Research slid again with chip stocks.",
-        "pubDate": "2026-12-11T00:23:12Z",
-        "displayTime": "2026-12-11T00:23:12Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/13adcb8d16e35cc61d48676bbb95347e",
-          "originalWidth": 1280,
-          "originalHeight": 720,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/tikr_258/13adcb8d16e35cc61d48676bbb95347e",
-              "width": 1280,
-              "height": 720,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/cb23536a52e74b34c28bb9e8c398df144578afb5b67836fff2a8d5e0ec3dc7c7/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F13adcb8d16e35cc61d48676bbb95347e",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "TIKR",
-          "url": "https://www.tikr.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/77-upside-for-applied-materials-citi-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261210-5j9vf83q"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/77-upside-applied-materials-citi-002312894.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "AMAT"
-            },
-            {
-              "symbol": "C"
-            },
-            {
-              "symbol": "LRCX"
-            },
-            {
-              "symbol": "TSM"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "be57d932-a2f0-30ff-a461-398c0f3fc1dd",
-      "content": {
-        "id": "be57d932-a2f0-30ff-a461-398c0f3fc1dd",
-        "contentType": "STORY",
-        "title": "Recession Chances for 2027 Are “Now 30%,” Double Normal, per Diane Swonk. An AI Unwind Would Hit Nvidia First",
-        "description": null,
-        "summary": "Key TakeawaysKPMG chief economist Diane Swonk puts the chance of a recession in 2027 at 30%, double the usual risk, because the AI trade could unwind. Nvidia would take the first hit, since its growth depends on AI spending by customers like Microsoft, with TSMC making its chips.",
-        "pubDate": "2026-12-10T22:46:00Z",
-        "displayTime": "2026-12-10T22:46:00Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/807098fb4fe3bec9ded7c329a6af195d",
-          "originalWidth": 1280,
-          "originalHeight": 720,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/tikr_258/807098fb4fe3bec9ded7c329a6af195d",
-              "width": 1280,
-              "height": 720,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/7d46f155cd5da5962cb716edf63f146289f866c89be50074e2cfdb0890f8b651/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F807098fb4fe3bec9ded7c329a6af195d",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "TIKR",
-          "url": "https://www.tikr.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/recession-chances-for-2027-are-now-30-double-normal-per-diane-swonk-an-ai-unwind-would-hit-nvidia-first?ref=yahoofinance&tlnk=yf-261210-cm9w3q84"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/economy/policy/articles/recession-chances-2027-now-30-224600309.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "TSM"
-            },
-            {
-              "symbol": "MSFT"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "98be86a9-02f7-3f27-ac34-e3475fb226c4",
-      "content": {
-        "id": "98be86a9-02f7-3f27-ac34-e3475fb226c4",
-        "contentType": "STORY",
-        "title": "Opinion: Chip Profits Reaching “23% of S&P Profits” Isn’t Likely, per David Bianco. Nvidia Holds the Gap",
-        "description": null,
-        "summary": "Key TakeawaysDWS’s David Bianco doubts chip profits reach the $800 billion analysts expect next year, and forecasts $700 billion. Nvidia’s expected earnings next year come to about $400 billion, half the Street’s figure.",
-        "pubDate": "2026-12-10T21:36:18Z",
-        "displayTime": "2026-12-10T21:36:18Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/1dc1d9411f3411938d2d83fa86baf637",
-          "originalWidth": 1280,
-          "originalHeight": 720,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/tikr_258/1dc1d9411f3411938d2d83fa86baf637",
-              "width": 1280,
-              "height": 720,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/8a52293ccb089412ee8d9e9677c3dc0c9568452481feb32ba0f6006a09ddbc94/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F1dc1d9411f3411938d2d83fa86baf637",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "TIKR",
-          "url": "https://www.tikr.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/opinion-chip-profits-reaching-23-of-sp-profits-isnt-likely-per-david-bianco-nvidia-holds-the-gap?ref=yahoofinance&tlnk=yf-261210-cgq2w8mh"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-chip-profits-reaching-23-213618300.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "NVDA"
-            },
             {
               "symbol": "TSM"
             },
             {
               "symbol": "AVGO"
+            },
+            {
+              "symbol": "NVDA"
+            },
+            {
+              "symbol": "AMD"
             }
           ]
         }
@@ -28284,20 +28209,20 @@
     "regularMarketDayLow": 2000.0,
     "regularMarketDayHigh": 2035.0,
     "dividendRate": 26.0,
-    "dividendYield": 1.23,
+    "dividendYield": 1.29,
     "exDividendDate": 1804723200,
     "payoutRatio": 0.24620001,
     "fiveYearAvgDividendYield": 1.5,
     "beta": 1.236,
     "trailingPE": 20.621729,
     "forwardPE": 13.404197,
-    "volume": 37535888,
-    "regularMarketVolume": 37535888,
-    "averageVolume": 31225546,
-    "averageVolume10days": 32792523,
-    "averageDailyVolume10Day": 32792523,
-    "bid": 2005.0,
-    "ask": 2010.0,
+    "volume": 37730879,
+    "regularMarketVolume": 37730879,
+    "averageVolume": 31466586,
+    "averageVolume10days": 32304661,
+    "averageDailyVolume10Day": 32304661,
+    "bid": 2010.0,
+    "ask": 2015.0,
     "bidSize": 0,
     "askSize": 0,
     "marketCap": 52124054454272,
@@ -28309,18 +28234,18 @@
     "fulldayChange": -100.0,
     "fulldayChangePercent": -4.7393365,
     "priceToSalesTrailing12Months": 10.541148,
-    "fiftyDayAverage": 2318.0,
-    "twoHundredDayAverage": 2268.175,
+    "fiftyDayAverage": 2308.0,
+    "twoHundredDayAverage": 2268.25,
     "trailingAnnualDividendRate": 28.0,
     "trailingAnnualDividendYield": 0.0132701425,
     "currency": "TWD",
     "tradeable": false,
-    "enterpriseValue": 51815391428608,
+    "enterpriseValue": 49222153928704,
     "profitMargins": 0.51116,
     "floatShares": 23651872822,
     "sharesOutstanding": 25932364970,
     "heldPercentInsiders": 0.0005,
-    "heldPercentInstitutions": 0.43397,
+    "heldPercentInstitutions": 0.43405,
     "impliedSharesOutstanding": 25932364970,
     "bookValue": 269.852,
     "priceToBook": 7.448528,
@@ -28331,13 +28256,13 @@
     "netIncomeToCommon": 2527571476480,
     "trailingEps": 97.47,
     "forwardEps": 149.95303,
-    "pegRatio": 0.63,
+    "pegRatio": 0.62,
     "lastSplitFactor": "1.005:1",
     "lastSplitDate": 1247616000,
-    "enterpriseToRevenue": 10.479,
-    "enterpriseToEbitda": 14.392,
-    "52WeekChange": 0.43537414,
-    "SandP52WeekChange": 0.05174172,
+    "enterpriseToRevenue": 9.954,
+    "enterpriseToEbitda": 13.672,
+    "52WeekChange": 0.38620687,
+    "SandP52WeekChange": 0.032099962,
     "lastDividendValue": 9.0,
     "lastDividendDate": 1804723200,
     "quoteType": "EQUITY",
@@ -28376,60 +28301,50 @@
     "quoteSourceName": "Delayed Quote",
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
+    "sourceInterval": 20,
+    "exchangeDataDelayedBy": 20,
     "exchange": "TAI",
-    "messageBoardId": "finmb_380075",
-    "exchangeTimezoneName": "Asia/Taipei",
-    "exchangeTimezoneShortName": "CST",
-    "gmtOffSetMilliseconds": 28800000,
-    "market": "tw_market",
-    "esgPopulated": false,
-    "firstTradeDateMilliseconds": 946947600000,
-    "regularMarketChange": -100.0,
-    "regularMarketChangePercent": -4.7393365,
-    "regularMarketPrice": 2010.0,
-    "regularMarketDayRange": "2000.0 - 2035.0",
-    "shortName": "TAIWAN SEMICONDUCTOR MANUFACTUR",
-    "longName": "Taiwan Semiconductor Manufacturing Company Limited",
-    "hasPrePostMarketData": false,
-    "fullExchangeName": "Taiwan",
-    "averageDailyVolume3Month": 31225546,
+    "corporateActions": [],
+    "averageDailyVolume3Month": 31466586,
     "fiftyTwoWeekLowChange": 595.0,
     "fiftyTwoWeekLowChangePercent": 0.4204947,
     "fiftyTwoWeekRange": "1415.0 - 2590.0",
     "fiftyTwoWeekHighChange": -580.0,
     "fiftyTwoWeekHighChangePercent": -0.22393823,
-    "fiftyTwoWeekChangePercent": 43.537415,
+    "fiftyTwoWeekChangePercent": 38.620686,
     "earningsTimestamp": 1792042200,
     "earningsTimestampStart": 1799920800,
     "earningsTimestampEnd": 1799920800,
     "earningsCallTimestampStart": 1792044000,
     "earningsCallTimestampEnd": 1792044000,
     "isEarningsDateEstimate": true,
+    "marketState": "CLOSED",
+    "messageBoardId": "finmb_380075",
+    "exchangeTimezoneName": "Asia/Taipei",
+    "exchangeTimezoneShortName": "CST",
+    "gmtOffSetMilliseconds": 28800000,
+    "market": "tw_market",
+    "esgPopulated": false,
+    "cryptoTradeable": false,
     "epsTrailingTwelveMonths": 97.47,
     "epsForward": 149.95303,
     "epsCurrentYear": 110.70286,
     "priceEpsCurrentYear": 18.156713,
-    "fiftyDayAverageChange": -308.0,
-    "fiftyDayAverageChangePercent": -0.13287316,
-    "twoHundredDayAverageChange": -258.17505,
-    "twoHundredDayAverageChangePercent": -0.11382501,
-    "sourceInterval": 20,
-    "exchangeDataDelayedBy": 20,
-    "corporateActions": [
-      {
-        "header": "Dividend",
-        "message": "2330.TW announced a cash dividend of TWD 7.00 with an ex-date of Dec. 10, 2026",
-        "meta": {
-          "eventType": "DIVIDEND",
-          "dateEpochMs": 1796832000000,
-          "amount": "7.00"
-        }
-      }
-    ],
-    "regularMarketTime": 1796967003,
-    "marketState": "POSTPOST",
+    "fiftyDayAverageChange": -298.0,
+    "fiftyDayAverageChangePercent": -0.12911612,
+    "twoHundredDayAverageChange": -258.25,
+    "twoHundredDayAverageChangePercent": -0.1138543,
     "averageAnalystRating": "1.3 - Strong Buy",
-    "cryptoTradeable": false,
+    "regularMarketChange": -100.0,
+    "regularMarketChangePercent": -4.7393365,
+    "regularMarketPrice": 2010.0,
+    "regularMarketDayRange": "2000.0 - 2035.0",
+    "fullExchangeName": "Taiwan",
+    "regularMarketTime": 1796967003,
+    "shortName": "TAIWAN SEMICONDUCTOR MANUFACTUR",
+    "longName": "Taiwan Semiconductor Manufacturing Company Limited",
+    "hasPrePostMarketData": false,
+    "firstTradeDateMilliseconds": 946947600000,
     "isCMEFuture": false,
     "trailingPegRatio": null
   }

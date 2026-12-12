@@ -1,7 +1,7 @@
 {
   "metadata": {
     "ticker": "META",
-    "ts": "2026-12-11T11:17:12.808605",
+    "ts": "2026-12-12T11:39:22.974113",
     "ver": "V10-Final-Union"
   },
   "fundamental_summary": {
@@ -136,43 +136,43 @@
     "executiveTeam": [],
     "maxAge": 86400,
     "priceHint": 2,
-    "previousClose": 651.17,
-    "open": 656.77,
-    "dayLow": 642.8,
-    "dayHigh": 673.42,
-    "regularMarketPreviousClose": 651.17,
-    "regularMarketOpen": 656.77,
-    "regularMarketDayLow": 642.8,
-    "regularMarketDayHigh": 673.42,
+    "previousClose": 649.34,
+    "open": 667.14,
+    "dayLow": 660.5301,
+    "dayHigh": 688.0,
+    "regularMarketPreviousClose": 649.34,
+    "regularMarketOpen": 667.14,
+    "regularMarketDayLow": 660.5301,
+    "regularMarketDayHigh": 688.0,
     "dividendRate": 2.1,
-    "dividendYield": 0.32,
+    "dividendYield": 0.31,
     "exDividendDate": 1797206400,
     "payoutRatio": 0.0716,
     "beta": 1.258,
-    "trailingPE": 21.423294,
-    "forwardPE": 18.261444,
-    "volume": 14743721,
-    "regularMarketVolume": 14743721,
-    "averageVolume": 20317566,
-    "averageVolume10days": 14543130,
-    "averageDailyVolume10Day": 14543130,
-    "bid": 646.2,
-    "ask": 653.9,
-    "bidSize": 2,
-    "askSize": 2,
-    "marketCap": 1659869724672,
+    "trailingPE": 23.096104,
+    "forwardPE": 19.33012,
+    "volume": 22297686,
+    "regularMarketVolume": 22297686,
+    "averageVolume": 20285314,
+    "averageVolume10days": 14165620,
+    "averageDailyVolume10Day": 14165620,
+    "bid": 675.68,
+    "ask": 687.97,
+    "bidSize": 1,
+    "askSize": 1,
+    "marketCap": 1757006921728,
     "fiftyTwoWeekLow": 520.26,
     "fiftyTwoWeekHigh": 779.82,
     "allTimeHigh": 796.25,
     "allTimeLow": 17.55,
-    "fulldayPrice": 643.0,
-    "fulldayChange": -6.340027,
-    "fulldayChangePercent": -0.9763801,
-    "priceToSalesTrailing12Months": 6.8701797,
-    "fiftyDayAverage": 656.7894,
-    "twoHundredDayAverage": 627.30414,
+    "fulldayPrice": 687.34,
+    "fulldayChange": 40.159973,
+    "fulldayChangePercent": 6.184737,
+    "priceToSalesTrailing12Months": 7.272229,
+    "fiftyDayAverage": 655.2726,
+    "twoHundredDayAverage": 627.2824,
     "trailingAnnualDividendRate": 2.1,
-    "trailingAnnualDividendYield": 0.0032249643,
+    "trailingAnnualDividendYield": 0.0032340528,
     "currency": "USD",
     "tradeable": false,
     "enterpriseValue": 1692262727680,
@@ -185,28 +185,28 @@
     "dateShortInterest": 1795996800,
     "sharesPercentSharesOut": 0.0232,
     "heldPercentInsiders": 0.00166,
-    "heldPercentInstitutions": 0.78796995,
+    "heldPercentInstitutions": 0.78797996,
     "shortRatio": 3.41,
     "shortPercentOfFloat": 0.026800001,
     "impliedSharesOutstanding": 2556241253,
     "bookValue": 106.567,
-    "priceToBook": 6.093256,
+    "priceToBook": 6.449839,
     "lastFiscalYearEnd": 1767139200,
     "nextFiscalYearEnd": 1798675200,
     "mostRecentQuarter": 1790726400,
     "earningsQuarterlyGrowth": 2.64,
     "netIncomeToCommon": 75249000448,
-    "trailingEps": 30.31,
+    "trailingEps": 29.76,
     "forwardEps": 35.55798,
-    "pegRatio": 1.39,
+    "pegRatio": 1.41,
     "enterpriseToRevenue": 7.004,
     "enterpriseToEbitda": 14.565,
-    "52WeekChange": -0.0023593903,
-    "SandP52WeekChange": 0.05174172,
+    "52WeekChange": 0.007931948,
+    "SandP52WeekChange": 0.032099962,
     "lastDividendValue": 0.525,
     "lastDividendDate": 1789948800,
     "quoteType": "EQUITY",
-    "currentPrice": 649.34,
+    "currentPrice": 687.34,
     "targetHighPrice": 1050.0,
     "targetLowPrice": 685.0,
     "targetMeanPrice": 842.9173,
@@ -253,32 +253,25 @@
         }
       }
     ],
-    "preMarketTime": 1796987785,
-    "regularMarketTime": 1796936401,
+    "postMarketTime": 1797037183,
+    "regularMarketTime": 1797022801,
     "messageBoardId": "finmb_20765463",
     "exchangeTimezoneName": "America/New_York",
     "exchangeTimezoneShortName": "EST",
     "gmtOffSetMilliseconds": -18000000,
     "market": "us_market",
     "esgPopulated": false,
-    "marketState": "PRE",
     "shortName": "Meta Platforms, Inc.",
     "longName": "Meta Platforms, Inc.",
-    "preMarketChange": -6.340027,
-    "preMarketChangePercent": -0.9763801,
-    "preMarketPrice": 643.0,
-    "regularMarketChange": -1.82996,
-    "regularMarketChangePercent": -0.281026,
-    "regularMarketPrice": 649.34,
-    "regularMarketDayRange": "642.8 - 673.42",
+    "marketState": "CLOSED",
     "fullExchangeName": "NasdaqGS",
-    "averageDailyVolume3Month": 20317566,
-    "fiftyTwoWeekLowChange": 129.08002,
-    "fiftyTwoWeekLowChangePercent": 0.24810675,
+    "averageDailyVolume3Month": 20285314,
+    "fiftyTwoWeekLowChange": 167.08002,
+    "fiftyTwoWeekLowChangePercent": 0.32114714,
     "fiftyTwoWeekRange": "520.26 - 779.82",
-    "fiftyTwoWeekHighChange": -130.47998,
-    "fiftyTwoWeekHighChangePercent": -0.16732064,
-    "fiftyTwoWeekChangePercent": -0.23593903,
+    "fiftyTwoWeekHighChange": -92.47998,
+    "fiftyTwoWeekHighChangePercent": -0.11859144,
+    "fiftyTwoWeekChangePercent": 0.7931948,
     "dividendDate": 1797897600,
     "earningsTimestamp": 1792612800,
     "earningsTimestampStart": 1801083600,
@@ -286,23 +279,30 @@
     "earningsCallTimestampStart": 1792612800,
     "earningsCallTimestampEnd": 1792612800,
     "isEarningsDateEstimate": true,
-    "epsTrailingTwelveMonths": 30.31,
+    "epsTrailingTwelveMonths": 29.76,
     "epsForward": 35.55798,
     "epsCurrentYear": 29.35775,
-    "priceEpsCurrentYear": 22.118181,
-    "fiftyDayAverageChange": -7.449402,
-    "fiftyDayAverageChangePercent": -0.011342146,
-    "twoHundredDayAverageChange": 22.035889,
-    "twoHundredDayAverageChangePercent": 0.03512792,
+    "priceEpsCurrentYear": 23.412558,
+    "fiftyDayAverageChange": 32.067444,
+    "fiftyDayAverageChangePercent": 0.048937563,
+    "twoHundredDayAverageChange": 60.057617,
+    "twoHundredDayAverageChangePercent": 0.095742546,
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 15,
     "ipoExpectedDate": "2022-06-09",
     "prevName": "Facebook, Inc.",
-    "nameChangeDate": "2026-12-10",
+    "nameChangeDate": "2026-12-11",
     "averageAnalystRating": "1.4 - Strong Buy",
     "cryptoTradeable": false,
     "hasPrePostMarketData": true,
     "firstTradeDateMilliseconds": 1337347800000,
+    "postMarketChangePercent": 0.31425104,
+    "postMarketPrice": 689.5,
+    "postMarketChange": 2.1599731,
+    "regularMarketChange": 38.0,
+    "regularMarketChangePercent": 5.8520956,
+    "regularMarketPrice": 687.34,
+    "regularMarketDayRange": "660.5301 - 688.0",
     "displayName": "Meta Platforms",
     "isCMEFuture": false,
     "trailingPegRatio": null
@@ -1552,195 +1552,30 @@
   },
   "news": [
     {
-      "id": "8a9bbcdf-84a7-3f5c-a131-97b1499a8bf4",
+      "id": "bef884eb-0cac-38a9-bddd-467f2fb24a53",
       "content": {
-        "id": "8a9bbcdf-84a7-3f5c-a131-97b1499a8bf4",
+        "id": "bef884eb-0cac-38a9-bddd-467f2fb24a53",
         "contentType": "STORY",
-        "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington’s Potential Open-Weight AI Crackdown: ‘Too Much Money on the Line’",
+        "title": "Opinion: OpenAI, Anthropic and Google Have “a Data Network Effect,” per Nilay Patel. Alphabet’s Lead Gets Harder to Catch",
         "description": null,
-        "summary": "Nvidia Corp. (NASDAQ:NVDA) and Microsoft Corp. (NASDAQ:MSFT) are reportedly coordinating a private lobbying campaign against potential restrictions on open-weight AI models. Nvidia chief lobbyist Bruce Andrews and Microsoft government affairs lead Fred Humphries convened dozens of technology lobbyists during a...",
-        "pubDate": "2026-12-11T09:59:38Z",
-        "displayTime": "2026-12-11T09:59:38Z",
+        "summary": "Key TakeawaysThe Verge’s Nilay Patel said OpenAI, Anthropic and Google have a data network effect, where their products improve as usage grows. Alphabet has the usage, the cash and a stake in Anthropic, but open-weight models on Bedrock make switching easy.",
+        "pubDate": "2026-12-12T11:22:41Z",
+        "displayTime": "2026-12-12T11:22:41Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/benzinga_private_markets_129/07d6d2a3af1766f2dced47a4857fa364.jpg",
-          "originalWidth": 1920,
-          "originalHeight": 1080,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/benzinga_private_markets_129/07d6d2a3af1766f2dced47a4857fa364.jpg",
-              "width": 1920,
-              "height": 1080,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/a9c0825ced4592121d026e4dd8cb8c907e9bc60080a7dda27c30a152beaf3f26/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_private_markets_129%2F07d6d2a3af1766f2dced47a4857fa364.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Benzinga Private Markets",
-          "url": "https://www.benzinga.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.benzinga.com/markets/tech/26/12/64066007/nvidia-microsoft-reportedly-rally-big-tech-to-fight-washingtons-potential-open-weight-ai-crackdown-too-much-money-on-the-line?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-microsoft-reportedly-rally-big-095938156.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "MSFT"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "AMZN"
-            },
-            {
-              "symbol": "PLTR"
-            },
-            {
-              "symbol": "SPCX"
-            },
-            {
-              "symbol": "AMD"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "3c06a3f9-496d-379c-b2b9-b2af0cfa55c7",
-      "content": {
-        "id": "3c06a3f9-496d-379c-b2b9-b2af0cfa55c7",
-        "contentType": "STORY",
-        "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-        "description": null,
-        "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-        "pubDate": "2026-12-11T07:41:20Z",
-        "displayTime": "2026-12-11T07:41:20Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/techcrunch_finance_785/12fdc7a1b7c834250119b62e2685e4e5_up.jpg",
-          "originalWidth": 1280,
-          "originalHeight": 854,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/techcrunch_finance_785/12fdc7a1b7c834250119b62e2685e4e5_up.jpg",
-              "width": 1280,
-              "height": 854,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/9405fa9dc9425e07d4f06b512dc98127da0e53e51a24fae3d1864de120dd62bf/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftechcrunch_finance_785%2F12fdc7a1b7c834250119b62e2685e4e5_up.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "TechCrunch",
-          "url": "https://techcrunch.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/ai-agent-instinct-rolls-own-074120503.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/ai-agent-instinct-rolls-own-074120503.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "META"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "1dad3155-7ff5-3a90-9db9-6783e9e42a38",
-      "content": {
-        "id": "1dad3155-7ff5-3a90-9db9-6783e9e42a38",
-        "contentType": "STORY",
-        "title": "Anthropic CEO flags mounting AI risks, bashes tech CEOs for misunderstanding AI",
-        "description": null,
-        "summary": "Investing.com-- Anthropic CEO Dario Amodei on Thursday took aim at major tech leaders, including Meta’s Mark Zuckerberg and Nvidia’s Jensen Huang, for allegedly failing to understand artificial intelligence systems.",
-        "pubDate": "2026-12-11T06:56:26Z",
-        "displayTime": "2026-12-11T06:56:26Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": null,
-        "provider": {
-          "displayName": "Investing.com",
-          "url": "https://www.investing.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-flags-mounting-ai-065626320.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-flags-mounting-ai-065626320.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "ANT"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "f19afc51-186b-3bd6-9adb-4bd66dad9594",
-      "content": {
-        "id": "f19afc51-186b-3bd6-9adb-4bd66dad9594",
-        "contentType": "STORY",
-        "title": "Hyperscaler Capex Was Set to Grow Nearly 40% in 2027. Joe Terranova Says “Cut It in Half.” Nvidia Feels It",
-        "description": null,
-        "summary": "Key TakeawaysJoe Terranova said the roughly 40% capex growth expected at the hyperscalers in 2027 should probably be cut in half. The big forecasters haven’t gone that far: JPMorgan’s analysts still see 44% at the five biggest spenders in 2027, then 10% in 2028.",
-        "pubDate": "2026-12-11T06:11:42Z",
-        "displayTime": "2026-12-11T06:11:42Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/46c88f1909d2b147d56f02b4d081ac80",
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/b456aaa196487003a0ac553799b5ca0c",
           "originalWidth": 1280,
           "originalHeight": 720,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/tikr_258/46c88f1909d2b147d56f02b4d081ac80",
+              "url": "https://media.zenfs.com/en/tikr_258/b456aaa196487003a0ac553799b5ca0c",
               "width": 1280,
               "height": 720,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/3b644c863fc0ea2fc12041ab23a6d6fdaa1ffc56a2a8089d9780c5f4aafa841b/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F46c88f1909d2b147d56f02b4d081ac80",
+              "url": "https://s.yimg.com/lo/mysterio/api/129cb8ab4af682dbde83fe779f61c530bafba7da9098b105de312dde1f623800/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fb456aaa196487003a0ac553799b5ca0c",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -1752,10 +1587,10 @@
           "url": "https://www.tikr.com/"
         },
         "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/hyperscaler-capex-was-set-to-grow-nearly-40-in-2027-joe-terranova-says-cut-it-in-half-nvidia-feels-it?ref=yahoofinance&tlnk=yf-261211-5wf24987"
+          "url": "https://www.tikr.com/blog/opinion-openai-anthropic-and-google-have-a-data-network-effect-per-nilay-patel-alphabets-lead-gets-harder-to-catch?ref=yahoofinance&tlnk=yf-261212-rccvxwg6"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/hyperscaler-capex-set-grow-nearly-061142828.html"
+          "url": "https://finance.yahoo.com/technology/ai/articles/opinion-openai-anthropic-google-data-112241723.html"
         },
         "finance": {
           "premiumFinance": {
@@ -1766,10 +1601,19 @@
               "symbol": "GOOGN"
             },
             {
-              "symbol": "NVDA"
+              "symbol": "OPAI.PVT"
+            },
+            {
+              "symbol": "ANT"
             },
             {
               "symbol": "MSFT"
+            },
+            {
+              "symbol": "AMZN"
+            },
+            {
+              "symbol": "F"
             },
             {
               "symbol": "META"
@@ -1779,30 +1623,30 @@
       }
     },
     {
-      "id": "897652c8-cafe-3526-b72d-815adb4c9615",
+      "id": "ba46b3b7-ba36-3f21-b70e-e55808907868",
       "content": {
-        "id": "897652c8-cafe-3526-b72d-815adb4c9615",
+        "id": "ba46b3b7-ba36-3f21-b70e-e55808907868",
         "contentType": "STORY",
-        "title": "Debt-Funded AI Build-Out Is “Much More Sensitive to Interest Rate Hikes,” per Diane Swonk. Oracle and CoreWeave Feel It First",
+        "title": "Google’s AI Glasses Start at $395. Snap’s $2,195 Specs Have a Big Problem",
         "description": null,
-        "summary": "Key TakeawaysThe Fed raised rates a quarter point to 4% to 4. 25% on Dec.",
-        "pubDate": "2026-12-11T05:43:38Z",
-        "displayTime": "2026-12-11T05:43:38Z",
+        "summary": "Key TakeawaysGoogle’s Gemini glasses went on sale Dec. 10 starting at $395, in frames from Warby Parker and Gentle Monster, a week after Snap began shipping its $2,195 Specs.",
+        "pubDate": "2026-12-12T11:05:42Z",
+        "displayTime": "2026-12-12T11:05:42Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/63c6b5dd4a51c172a85f0991e29ee2d8",
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/3cf3e7f0db667f6866c6225c7481019b",
           "originalWidth": 1280,
           "originalHeight": 720,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/tikr_258/63c6b5dd4a51c172a85f0991e29ee2d8",
+              "url": "https://media.zenfs.com/en/tikr_258/3cf3e7f0db667f6866c6225c7481019b",
               "width": 1280,
               "height": 720,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/35ea121baed29abc9c23286b8f366e00f119595ad55ab7e0b2a84e49c807cb9d/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F63c6b5dd4a51c172a85f0991e29ee2d8",
+              "url": "https://s.yimg.com/lo/mysterio/api/d1e96bc5cc466c87e3fb17546e8673ab60b40877e8fd80f634c213470251c840/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F3cf3e7f0db667f6866c6225c7481019b",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -1814,10 +1658,10 @@
           "url": "https://www.tikr.com/"
         },
         "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/debt-funded-ai-build-out-is-much-more-sensitive-to-interest-rate-hikes-per-diane-swonk-oracle-and-coreweave-feel-it-first?ref=yahoofinance&tlnk=yf-261211-mq6qx35v"
+          "url": "https://www.tikr.com/blog/googles-ai-glasses-start-at-395-snaps-2195-specs-have-a-big-problem?ref=yahoofinance&tlnk=yf-261212-76m9jf25"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/debt-funded-ai-build-much-054338077.html"
+          "url": "https://finance.yahoo.com/technology/articles/google-ai-glasses-start-395-110542264.html"
         },
         "finance": {
           "premiumFinance": {
@@ -1825,13 +1669,72 @@
           },
           "stockTickers": [
             {
-              "symbol": "ORCL"
+              "symbol": "SNAP"
             },
             {
-              "symbol": "CRWV"
+              "symbol": "GOOGN"
             },
             {
-              "symbol": "IREN"
+              "symbol": "META"
+            },
+            {
+              "symbol": "WRBY"
+            },
+            {
+              "symbol": "005930.KS"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "bc74adaf-76ca-33aa-aa2c-767972311c86",
+      "content": {
+        "id": "bc74adaf-76ca-33aa-aa2c-767972311c86",
+        "contentType": "STORY",
+        "title": "2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027",
+        "description": null,
+        "summary": "Both are growing fast in AI, and both trade at bargain valuations.",
+        "pubDate": "2026-12-12T11:05:02Z",
+        "displayTime": "2026-12-12T11:05:02Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/motleyfool.com/d444293fc80c62448bca98486097597e.jpg",
+          "originalWidth": 1280,
+          "originalHeight": 853,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/motleyfool.com/d444293fc80c62448bca98486097597e.jpg",
+              "width": 1280,
+              "height": 853,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/fdef146e755f3825b6efae8acdb3fba87590099b8b7bf4ec8333f217ccb95117/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fd444293fc80c62448bca98486097597e.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Motley Fool",
+          "url": "http://www.fool.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.fool.com/investing/2026/12/12/2-no-brainer-ai-stocks-to-buy-hand-over-fist-for-2027/"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/2-no-brainer-ai-stocks-110502926.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "GOOGN"
             },
             {
               "symbol": "META"
@@ -1841,30 +1744,92 @@
       }
     },
     {
-      "id": "86eda943-e638-3fd0-9c68-c029229ed4e0",
+      "id": "f8823102-f6f7-34f4-b751-2b1ea54c939f",
       "content": {
-        "id": "86eda943-e638-3fd0-9c68-c029229ed4e0",
+        "id": "f8823102-f6f7-34f4-b751-2b1ea54c939f",
         "contentType": "STORY",
-        "title": "Meta Platforms (META) is Amongst the Most Promising Names Within the Trillion Dollar Club",
+        "title": "Opinion: “The Best Days of the AI Trade Are Now in the Rearview Mirror.” Nvidia Holders, Brace Yourselves",
         "description": null,
-        "summary": "We just published the list of the 15 Biggest Companies in the World by Market Cap Heading into 2027 and Meta Platforms Inc. (NASDAQ:META) ranked 8th on this list. 2026 marked the global market-cap leaderboard undergoing a seismic transformation. Public markets welcomed two of the most closely watched private businesses through blockbuster listings from a leading […]",
-        "pubDate": "2026-12-11T02:52:02Z",
-        "displayTime": "2026-12-11T02:52:02Z",
+        "summary": "Key TakeawaysNvidia is down about 47% from its high, and Piper Sandler’s Michael Kantrowitz was introduced on CNBC as saying the AI trade’s best days are behind it. Much of that pessimism is already in the price, since Nvidia trades at 8.",
+        "pubDate": "2026-12-12T08:36:09Z",
+        "displayTime": "2026-12-12T08:36:09Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/insidermonkey.com/2789a9f903e10b49fcb49a5f127bafb2.jpg",
-          "originalWidth": 5184,
-          "originalHeight": 2916,
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/dede59f1e1accd298d48cf5cbc8bc2be",
+          "originalWidth": 1280,
+          "originalHeight": 720,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/insidermonkey.com/2789a9f903e10b49fcb49a5f127bafb2.jpg",
-              "width": 5184,
-              "height": 2916,
+              "url": "https://media.zenfs.com/en/tikr_258/dede59f1e1accd298d48cf5cbc8bc2be",
+              "width": 1280,
+              "height": 720,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/81a7ba8e957f9bed239afb2565982b0b281a500d9ba062cdcf040403f2e57955/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F2789a9f903e10b49fcb49a5f127bafb2.jpg",
+              "url": "https://s.yimg.com/lo/mysterio/api/0d094cfa3496b82d80d4bf2a531130d01b0362720250a3a66d2640804d01ca75/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fdede59f1e1accd298d48cf5cbc8bc2be",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "TIKR",
+          "url": "https://www.tikr.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.tikr.com/blog/opinion-the-best-days-of-the-ai-trade-are-now-in-the-rearview-mirror-nvidia-holders-brace-yourselves?ref=yahoofinance&tlnk=yf-261212-xxm2gm7g"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-best-days-ai-trade-083609367.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "NVDA"
+            },
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "GOOGN"
+            },
+            {
+              "symbol": "AMZN"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "325148e1-42ce-3f70-a895-18d6162eee65",
+      "content": {
+        "id": "325148e1-42ce-3f70-a895-18d6162eee65",
+        "contentType": "STORY",
+        "title": "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts",
+        "description": null,
+        "summary": "Shopify Inc. (NASDAQ:SHOP) is one of the 10 Stocks Showing Resilience in a Weak Market. Shopify grew its share price by 10.31 percent on Friday to close at $161.28 apiece after being named as one of JPMorgan’s top picks for 2027, supported by Meta’s ongoing global rollout of its AI agent Muse. JPMorgan on Friday […]",
+        "pubDate": "2026-12-12T02:19:09Z",
+        "displayTime": "2026-12-12T02:19:09Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/insidermonkey.com/a9ab3c40db35e6b0238130db1d25458e.jpg",
+          "originalWidth": 8000,
+          "originalHeight": 6000,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/insidermonkey.com/a9ab3c40db35e6b0238130db1d25458e.jpg",
+              "width": 8000,
+              "height": 6000,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/01886affb2be69df3094062286b185f08c03f9cac74d1b45faeb26ace48c2da7/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2Fa9ab3c40db35e6b0238130db1d25458e.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -1876,10 +1841,10 @@
           "url": "http://www.insidermonkey.com"
         },
         "canonicalUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-amongst-most-025202760.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-just-scored-major-021909517.html"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-amongst-most-025202760.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-just-scored-major-021909517.html"
         },
         "finance": {
           "premiumFinance": {
@@ -1887,75 +1852,192 @@
           },
           "stockTickers": [
             {
-              "symbol": "META"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "b8a5adcf-f12b-3d40-91cd-b7eeca9ae05c",
-      "content": {
-        "id": "b8a5adcf-f12b-3d40-91cd-b7eeca9ae05c",
-        "contentType": "STORY",
-        "title": "Activists invoke new U.S. law to challenge Meta’s Louisiana data centre",
-        "description": null,
-        "summary": "Investing.com -- Environmental group Sierra Club has asked Louisiana regulators to restart their review of a utility’s plans to build gas-fired power plants for Meta Platforms’ data centre, arguing that a newly enacted U.S. permitting law requires the project to meet stricter protections against shifting electricity costs onto other customers.",
-        "pubDate": "2026-12-11T02:19:09Z",
-        "displayTime": "2026-12-11T02:19:09Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": null,
-        "provider": {
-          "displayName": "Investing.com",
-          "url": "https://www.investing.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/economy/policy/articles/activists-invoke-u-law-challenge-021909356.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/economy/policy/articles/activists-invoke-u-law-challenge-021909356.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
+              "symbol": "SHOP"
+            },
             {
               "symbol": "META"
             },
             {
-              "symbol": "ETR"
+              "symbol": "GOOGN"
+            },
+            {
+              "symbol": "AMZN"
             }
           ]
         }
       }
     },
     {
-      "id": "c348b1ad-9b13-37b4-97a5-83d696e15390",
+      "id": "c098a5d0-5f18-3ad3-9746-2afd63666f0d",
       "content": {
-        "id": "c348b1ad-9b13-37b4-97a5-83d696e15390",
+        "id": "c098a5d0-5f18-3ad3-9746-2afd63666f0d",
         "contentType": "STORY",
-        "title": "Constellation Energy vs. GE Vernova: Which Energy Stock Comes Out Ahead?",
+        "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
         "description": null,
-        "summary": "Constellation's nuclear deals with Microsoft and Meta stand against GE Vernova's turbines and grid gear, which help generate about 25% of the world's electricity.",
-        "pubDate": "2026-12-11T00:54:32Z",
-        "displayTime": "2026-12-11T00:54:32Z",
-        "isHosted": true,
-        "previewUrl": null,
+        "summary": "The stock market bounced but remains damaged. Anthropic, Meta lead stocks in buy areas. Oracle, Micron earnings loom.",
+        "pubDate": "2026-12-11T23:52:32Z",
+        "displayTime": "2026-12-11T23:52:32Z",
+        "isHosted": false,
+        "previewUrl": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-market.html",
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/motleyfool.com/894712bad21435d69e9a6f5c821a4830.png",
-          "originalWidth": 5556,
-          "originalHeight": 3125,
+          "originalUrl": "https://media.zenfs.com/en/ibd.com/64480546b83242a391780eb9e9cc2a21.jpg_up.jpg",
+          "originalWidth": 1280,
+          "originalHeight": 721,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/motleyfool.com/894712bad21435d69e9a6f5c821a4830.png",
-              "width": 5556,
-              "height": 3125,
+              "url": "https://media.zenfs.com/en/ibd.com/64480546b83242a391780eb9e9cc2a21.jpg_up.jpg",
+              "width": 1280,
+              "height": 721,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/1abe7d45bfa374c0aa70e0f9a7ca0503709ab42cd32158cc919fb8c4e00c017c/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F894712bad21435d69e9a6f5c821a4830.png",
+              "url": "https://s.yimg.com/lo/mysterio/api/801a9efc48bb7d09df9173fa75f806f4c7d49062649e0f4f97fc6af9cbd63b64/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fibd.com%2F64480546b83242a391780eb9e9cc2a21.jpg_up.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Investor's Business Daily",
+          "url": "http://www.investors.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/?src=A00220&yptr=yahoo"
+        },
+        "clickThroughUrl": null,
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "ANT"
+            },
+            {
+              "symbol": "^DJI"
+            },
+            {
+              "symbol": "HNGE"
+            },
+            {
+              "symbol": "ORCL"
+            },
+            {
+              "symbol": "MU"
+            },
+            {
+              "symbol": "LSCC"
+            },
+            {
+              "symbol": "GE"
+            },
+            {
+              "symbol": "SHOP"
+            },
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "ABBV"
+            },
+            {
+              "symbol": "^GSPC"
+            },
+            {
+              "symbol": "^IXIC"
+            },
+            {
+              "symbol": "NVDA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "88550049-d499-3d88-9d3f-0e1e8b97fb6a",
+      "content": {
+        "id": "88550049-d499-3d88-9d3f-0e1e8b97fb6a",
+        "contentType": "STORY",
+        "title": "Opinion: 21x Earnings Would Put Alphabet Stock Back at $399. Its 5-Year Average Is 22x",
+        "description": null,
+        "summary": "Key TakeawaysAlphabet stock is 34% below its May 13 closing high of $399. 04, and 21x the $18.",
+        "pubDate": "2026-12-11T23:50:33Z",
+        "displayTime": "2026-12-11T23:50:33Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/3fa9226152adc36d3eada57493ccb9d6",
+          "originalWidth": 1280,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/tikr_258/3fa9226152adc36d3eada57493ccb9d6",
+              "width": 1280,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/84c232626a69e3651cfb96f678c22c63fafb8e4c3d55e29d3ba6391293d02ac2/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F3fa9226152adc36d3eada57493ccb9d6",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "TIKR",
+          "url": "https://www.tikr.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.tikr.com/blog/opinion-21x-earnings-would-put-alphabet-stock-back-at-399-its-5-year-average-is-22x?ref=yahoofinance&tlnk=yf-261211-29p3jvq5"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-21x-earnings-put-alphabet-235033402.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "GOOGN"
+            },
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "AVGO"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "518b708a-75e4-32f8-a99c-690b25b01f99",
+      "content": {
+        "id": "518b708a-75e4-32f8-a99c-690b25b01f99",
+        "contentType": "STORY",
+        "title": "Is Google's Pain Meta's Gain?",
+        "description": null,
+        "summary": "Google's search ad business could be in serious trouble.",
+        "pubDate": "2026-12-11T23:50:02Z",
+        "displayTime": "2026-12-11T23:50:02Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/motleyfool.com/3b291edb38a20a19fe57e3b449b0c080.jpg",
+          "originalWidth": 1400,
+          "originalHeight": 933,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/motleyfool.com/3b291edb38a20a19fe57e3b449b0c080.jpg",
+              "width": 1400,
+              "height": 933,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/12fe189d7ec018305e105fdc52463831c36d91c84dc6a59dda7aeaaafe27e88c/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F3b291edb38a20a19fe57e3b449b0c080.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -1967,10 +2049,10 @@
           "url": "http://www.fool.com/"
         },
         "canonicalUrl": {
-          "url": "https://www.fool.com/coverage/better-buy/2026/12/10/constellation-energy-vs-ge-vernova-which-energy-stock-comes-out-ahead/"
+          "url": "https://www.fool.com/investing/2026/12/11/is-google-s-pain-meta-s-gain/"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/energy/articles/constellation-energy-vs-ge-vernova-005432344.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/googles-pain-metas-gain-235002081.html"
         },
         "finance": {
           "premiumFinance": {
@@ -1978,13 +2060,7 @@
           },
           "stockTickers": [
             {
-              "symbol": "CEG"
-            },
-            {
-              "symbol": "GEV"
-            },
-            {
-              "symbol": "MSFT"
+              "symbol": "GOOGN"
             },
             {
               "symbol": "META"
@@ -1994,30 +2070,30 @@
       }
     },
     {
-      "id": "fd566c0e-bf93-343c-85b4-fea4a865e496",
+      "id": "04addf6e-f732-4d08-b7c8-0cec2c063c44",
       "content": {
-        "id": "fd566c0e-bf93-343c-85b4-fea4a865e496",
-        "contentType": "STORY",
-        "title": "Nvidia as a Board Issue: Vinson & Elkins Partner Zach Swartz, Live at Nasdaq",
-        "description": null,
-        "summary": "CorpGov hosted a fireside chat at Nasdaq MarketSite on Dec. 8 with Zach Swartz, Partner, Real Estate Capital Markets and Mergers & Acquisitions at Vinson & Elkins. The in-person interview was joined by Editor-in-Chief John Jannarone and they discussed corporate governance issues surrounding Nvidia Corp, (Nasdaq: NVDA), particularly for the board. They also talked about how […] The post Nvidia as a Board Issue: Vinson & Elkins Partner Zach Swartz, Live at Nasdaq appeared first on CorpGov.",
-        "pubDate": "2026-12-10T21:56:44Z",
-        "displayTime": "2026-12-10T21:56:44Z",
+        "id": "04addf6e-f732-4d08-b7c8-0cec2c063c44",
+        "contentType": "VIDEO",
+        "title": "Anthropic is winning as cracks emerge in the AI boom",
+        "description": "<p>Anthropic (<a target=\"_blank\" rel=\"\" class=\"link\" href=\"https://finance.yahoo.com/quote/ANT/\" data-i13n=\"cpos:1;pos:1\">ANT</a>) is emerging as the apparent winner of the AI race, with Dario Amodei named TIME's Person of the Year, a record-setting IPO and Washington increasingly aligned with the company's positions on AI and chip exports. Meanwhile, OpenAI (<a target=\"_blank\" rel=\"\" class=\"link\" href=\"https://finance.yahoo.com/quote/OPAI.PVT/\" data-i13n=\"cpos:2;pos:1\">OPAI.PVT</a>) is facing delays and fundraising challenges, as mounting debt and infrastructure pressures raise questions about the financial foundations of the AI boom. As Anthropic (<a target=\"_blank\" rel=\"\" class=\"link\" href=\"https://finance.yahoo.com/quote/ANT/\" data-i13n=\"cpos:3;pos:1\">ANT</a>) gains influence, concerns are growing about how much power is concentrated in a handful of AI companies. Former Justice Department antitrust chief Jonathan Kanter joins Deirdre Bosa to discuss whether the industry's rapid consolidation could create the next big competition battle.</p>",
+        "summary": "Anthropic (ANT) is emerging as the apparent winner of the AI race, with Dario Amodei named TIME's Person of the Year, a record-setting IPO and Washington increasingly aligned with the company's positions on AI and chip exports. Meanwhile, OpenAI (OPAI.PVT) is facing delays and fundraising challenges, as mounting debt and infrastructure pressures raise questions about the financial foundations of the AI boom. As Anthropic (ANT) gains influence, concerns are growing about how much power is concentrated in a handful of AI companies. Former Justice Department antitrust chief Jonathan Kanter joins Deirdre Bosa to discuss whether the industry's rapid consolidation could create the next big competition battle.",
+        "pubDate": "2026-12-11T22:13:10Z",
+        "displayTime": "2026-12-11T22:13:10Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/corpgov_com_597/e51099c9c0622e9cb4b892e21fbefa80.png",
-          "originalWidth": 1362,
-          "originalHeight": 901,
+          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/dbl-episode-thumb-template-121126_5875.png",
+          "originalWidth": 1920,
+          "originalHeight": 1080,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/corpgov_com_597/e51099c9c0622e9cb4b892e21fbefa80.png",
-              "width": 1362,
-              "height": 901,
+              "url": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/dbl-episode-thumb-template-121126_5875.png",
+              "width": 1920,
+              "height": 1080,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/5f9aee822767221316dea5e4bd2bda8e9e16a97834c9b2a32fca298a81f11fa3/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcorpgov_com_597%2Fe51099c9c0622e9cb4b892e21fbefa80.png",
+              "url": "https://s.yimg.com/lo/mysterio/api/18805d6e7a50996164d689f39ce7f6ecb291e20c72c612e3ed02324645be94d8/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fdbl-episode-thumb-template-121126_5875.png",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -2025,64 +2101,79 @@
           ]
         },
         "provider": {
-          "displayName": "CorpGov.com",
-          "url": "http://corpgov.com/"
+          "displayName": "Yahoo Finance Video",
+          "url": "https://finance.yahoo.com/"
         },
         "canonicalUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-board-issue-vinson-elkins-215644294.html"
+          "url": "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-board-issue-vinson-elkins-215644294.html"
+          "url": "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html"
         },
         "finance": {
           "premiumFinance": {
             "isPremiumNews": false
           },
           "stockTickers": [
+            {
+              "symbol": "ANT"
+            },
+            {
+              "symbol": "GOOGN"
+            },
             {
               "symbol": "NVDA"
             },
             {
+              "symbol": "OPAI.PVT"
+            },
+            {
+              "symbol": "ORCL"
+            },
+            {
+              "symbol": "9984.T"
+            },
+            {
+              "symbol": "CRWV"
+            },
+            {
+              "symbol": "AAPL"
+            },
+            {
               "symbol": "META"
             },
             {
-              "symbol": "TSLA"
-            },
-            {
-              "symbol": "SMCI"
-            },
-            {
-              "symbol": "ABNB"
+              "symbol": "AMZN"
             }
           ]
         }
       }
     },
     {
-      "id": "06e0af95-be38-314d-a1f5-4270c9fe49fe",
+      "id": "19a59a98-90db-32f2-88e4-f5f134dce21a",
       "content": {
-        "id": "06e0af95-be38-314d-a1f5-4270c9fe49fe",
+        "id": "19a59a98-90db-32f2-88e4-f5f134dce21a",
         "contentType": "STORY",
-        "title": "Meta's 2-for-1 Stock Split Arrives in January. Is It a Buy Before 2026 Is Over?",
+        "title": "The AI Race Needs Cash, and Berkshire Has $350 Billion. Will Greg Abel Make a Move?",
         "description": null,
-        "summary": "Meta Platforms could beat the market in 2027.",
-        "pubDate": "2026-12-10T21:50:01Z",
-        "displayTime": "2026-12-10T21:50:01Z",
-        "isHosted": true,
-        "previewUrl": null,
+        "summary": "Financing the AI buildout is getting more expensive. Alphabet could be a natural partner for Berkshire Hathaway, but Greg Abel may have reason to wait.",
+        "pubDate": "2026-12-11T21:38:00Z",
+        "displayTime": "2026-12-11T21:38:00Z",
+        "isHosted": false,
+        "previewUrl": "https://finance.yahoo.com/m/19a59a98-90db-32f2-88e4-f5f134dce21a/the-ai-race-needs-cash-and.html",
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/motleyfool.com/fe87b05eca0470fcf0de7adc9e9b44da.jpg",
-          "originalWidth": 1400,
-          "originalHeight": 877,
+          "originalUrl": "https://media.zenfs.com/en/Barrons.com/84dc14f07319dfe1cf0b8f9afb08b18a.jpg_up.jpg",
+          "originalWidth": 1440,
+          "originalHeight": 720,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/motleyfool.com/fe87b05eca0470fcf0de7adc9e9b44da.jpg",
-              "width": 1400,
-              "height": 877,
+              "url": "https://media.zenfs.com/en/Barrons.com/84dc14f07319dfe1cf0b8f9afb08b18a.jpg_up.jpg",
+              "width": 1440,
+              "height": 720,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/1d68dee80dbd3bfb21ee1594e7bf46b478ffda8ad6656534ead2c019963b221c/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Ffe87b05eca0470fcf0de7adc9e9b44da.jpg",
+              "url": "https://s.yimg.com/lo/mysterio/api/8735bdb763bc97bfbf3fc8b3ac6f9a9a14724aafdc2602040ebaa7118af8eda9/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2FBarrons.com%2F84dc14f07319dfe1cf0b8f9afb08b18a.jpg_up.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -2090,22 +2181,38 @@
           ]
         },
         "provider": {
-          "displayName": "Motley Fool",
-          "url": "http://www.fool.com/"
+          "displayName": "Barrons.com",
+          "url": "http://www.barrons.com/"
         },
         "canonicalUrl": {
-          "url": "https://www.fool.com/investing/2026/12/10/meta-s-2-for-1-stock-split-arrives-in-january-is-it-a-buy-before-2026-is-over/"
+          "url": "https://www.barrons.com/articles/berkshire-hathaway-ai-alphabet-stock-greg-abel-c0381b36?siteid=yhoof2&yptr=yahoo"
         },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/metas-2-1-stock-split-215001142.html"
-        },
+        "clickThroughUrl": null,
         "finance": {
           "premiumFinance": {
             "isPremiumNews": false
           },
           "stockTickers": [
             {
+              "symbol": "GOOGN"
+            },
+            {
+              "symbol": "BRK-B"
+            },
+            {
+              "symbol": "CRWV"
+            },
+            {
               "symbol": "META"
+            },
+            {
+              "symbol": "ORCL"
+            },
+            {
+              "symbol": "AMZN"
+            },
+            {
+              "symbol": "GS"
             }
           ]
         }
