@@ -1,7 +1,7 @@
 {
   "metadata": {
     "ticker": "META",
-    "ts": "2026-12-13T09:23:12.801886",
+    "ts": "2026-12-14T09:47:01.595133",
     "ver": "V10-Final-Union"
   },
   "fundamental_summary": {
@@ -139,11 +139,11 @@
     "previousClose": 649.34,
     "open": 667.14,
     "dayLow": 660.5301,
-    "dayHigh": 687.93,
+    "dayHigh": 688.0,
     "regularMarketPreviousClose": 649.34,
     "regularMarketOpen": 667.14,
     "regularMarketDayLow": 660.5301,
-    "regularMarketDayHigh": 687.93,
+    "regularMarketDayHigh": 688.0,
     "dividendRate": 2.1,
     "dividendYield": 0.31,
     "exDividendDate": 1797206400,
@@ -151,8 +151,8 @@
     "beta": 1.258,
     "trailingPE": 23.4507,
     "forwardPE": 19.33012,
-    "volume": 22200238,
-    "regularMarketVolume": 22200238,
+    "volume": 22297686,
+    "regularMarketVolume": 22297686,
     "averageVolume": 20316112,
     "averageVolume10days": 15276910,
     "averageDailyVolume10Day": 15276910,
@@ -165,9 +165,9 @@
     "fiftyTwoWeekHigh": 779.82,
     "allTimeHigh": 796.25,
     "allTimeLow": 17.55,
-    "fulldayPrice": 687.34,
-    "fulldayChange": 40.159973,
-    "fulldayChangePercent": 6.184737,
+    "fulldayPrice": 687.05,
+    "fulldayChange": 0.23498535,
+    "fulldayChangePercent": 0.034213778,
     "priceToSalesTrailing12Months": 7.272229,
     "fiftyDayAverage": 654.5008,
     "twoHundredDayAverage": 627.434,
@@ -241,32 +241,29 @@
     "quoteSourceName": "Nasdaq Real Time Price",
     "triggerable": true,
     "customPriceAlertConfidence": "HIGH",
+    "exchange": "NMS",
+    "longName": "Meta Platforms, Inc.",
+    "corporateActions": [
+      {
+        "header": "Dividend",
+        "message": "META announced a cash dividend of $0.525 with an ex-date of Dec. 14, 2026",
+        "meta": {
+          "eventType": "DIVIDEND",
+          "dateEpochMs": 1797224400000,
+          "amount": "0.525"
+        }
+      }
+    ],
+    "preMarketTime": 1797241598,
+    "regularMarketTime": 1797022801,
+    "marketState": "PRE",
     "shortName": "Meta Platforms, Inc.",
-    "marketState": "CLOSED",
-    "hasPrePostMarketData": true,
-    "firstTradeDateMilliseconds": 1337347800000,
-    "postMarketChangePercent": 0.31425104,
-    "postMarketPrice": 689.5,
-    "postMarketChange": 2.1599731,
-    "regularMarketChange": 38.0,
-    "regularMarketChangePercent": 5.8520956,
-    "regularMarketPrice": 687.34,
-    "regularMarketDayRange": "660.5301 - 687.93",
-    "fullExchangeName": "NasdaqGS",
-    "averageDailyVolume3Month": 20316112,
-    "fiftyTwoWeekLowChange": 167.08002,
-    "fiftyTwoWeekLowChangePercent": 0.32114714,
-    "fiftyTwoWeekRange": "520.26 - 779.82",
-    "fiftyTwoWeekHighChange": -92.47998,
-    "fiftyTwoWeekHighChangePercent": -0.11859144,
-    "fiftyTwoWeekChangePercent": 6.151259,
-    "dividendDate": 1797897600,
-    "earningsTimestamp": 1792612800,
-    "earningsTimestampStart": 1801083600,
-    "earningsTimestampEnd": 1801083600,
-    "earningsCallTimestampStart": 1792612800,
-    "earningsCallTimestampEnd": 1792612800,
-    "isEarningsDateEstimate": true,
+    "messageBoardId": "finmb_20765463",
+    "exchangeTimezoneName": "America/New_York",
+    "exchangeTimezoneShortName": "EST",
+    "gmtOffSetMilliseconds": -18000000,
+    "market": "us_market",
+    "esgPopulated": false,
     "epsTrailingTwelveMonths": 29.31,
     "epsForward": 35.55798,
     "epsCurrentYear": 29.35775,
@@ -279,30 +276,33 @@
     "exchangeDataDelayedBy": 15,
     "ipoExpectedDate": "2022-06-09",
     "prevName": "Facebook, Inc.",
-    "nameChangeDate": "2026-12-12",
+    "nameChangeDate": "2026-12-13",
     "averageAnalystRating": "1.4 - Strong Buy",
-    "corporateActions": [
-      {
-        "header": "Dividend",
-        "message": "META announced a cash dividend of $0.525 with an ex-date of Dec. 14, 2026",
-        "meta": {
-          "eventType": "DIVIDEND",
-          "dateEpochMs": 1797224400000,
-          "amount": "0.525"
-        }
-      }
-    ],
-    "postMarketTime": 1797037183,
-    "regularMarketTime": 1797022801,
-    "exchange": "NMS",
-    "messageBoardId": "finmb_20765463",
-    "exchangeTimezoneName": "America/New_York",
-    "exchangeTimezoneShortName": "EST",
-    "gmtOffSetMilliseconds": -18000000,
-    "market": "us_market",
-    "esgPopulated": false,
-    "longName": "Meta Platforms, Inc.",
+    "preMarketPrice": 687.05,
+    "regularMarketChange": 38.0,
+    "fullExchangeName": "NasdaqGS",
+    "averageDailyVolume3Month": 20316112,
+    "fiftyTwoWeekLowChange": 167.08002,
+    "fiftyTwoWeekLowChangePercent": 0.32114714,
+    "fiftyTwoWeekRange": "520.26 - 779.82",
+    "fiftyTwoWeekHighChange": -92.47998,
+    "fiftyTwoWeekHighChangePercent": -0.11859144,
+    "regularMarketChangePercent": 5.8520956,
+    "regularMarketPrice": 687.34,
+    "regularMarketDayRange": "660.5301 - 688.0",
+    "fiftyTwoWeekChangePercent": 6.151259,
+    "dividendDate": 1797897600,
+    "earningsTimestamp": 1792612800,
+    "earningsTimestampStart": 1801083600,
+    "earningsTimestampEnd": 1801083600,
+    "earningsCallTimestampStart": 1792612800,
+    "earningsCallTimestampEnd": 1792612800,
+    "isEarningsDateEstimate": true,
     "cryptoTradeable": false,
+    "hasPrePostMarketData": true,
+    "firstTradeDateMilliseconds": 1337347800000,
+    "preMarketChange": 0.23498535,
+    "preMarketChangePercent": 0.034213778,
     "displayName": "Meta Platforms",
     "isCMEFuture": false,
     "trailingPegRatio": null
@@ -1552,30 +1552,30 @@
   },
   "news": [
     {
-      "id": "5a0dec09-3c12-3b4c-b3b9-4d69e27a8372",
+      "id": "0a6c87bb-7df2-32b9-8b5a-96f8f8a2a08a",
       "content": {
-        "id": "5a0dec09-3c12-3b4c-b3b9-4d69e27a8372",
+        "id": "0a6c87bb-7df2-32b9-8b5a-96f8f8a2a08a",
         "contentType": "STORY",
-        "title": "AI Capex Is “Running Into a Lot of Its Own Frications,” per a CNBC Guest. Nvidia Sells Into It",
+        "title": "Meta, Microsoft Suffer Outages Across Services",
         "description": null,
-        "summary": "Key TakeawaysNvidia (NVDA) generated nearly 93% of its latest quarterly revenue from data centers, leaving it particularly exposed to AI infrastructure spending. Microsoft (MSFT) increased annual capital spending nearly fivefold in four years, whileMeta Platforms (META) increased spending 87% in 2025.",
-        "pubDate": "2026-12-13T08:36:04Z",
-        "displayTime": "2026-12-13T08:36:04Z",
-        "isHosted": true,
-        "previewUrl": null,
+        "summary": "The outages are the latest in a wave of tech disruptions that have affected millions of users and businesses across the globe.",
+        "pubDate": "2026-12-14T09:25:00Z",
+        "displayTime": "2026-12-14T09:25:00Z",
+        "isHosted": false,
+        "previewUrl": "https://finance.yahoo.com/m/0a6c87bb-7df2-32b9-8b5a-96f8f8a2a08a/meta-microsoft-suffer.html",
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/20b18071894bdc3c5f346dc5e7a47793.png",
-          "originalWidth": 1280,
+          "originalUrl": "https://media.zenfs.com/en/wsj.com/c82d55f3ea01e329e3eb02d3bc23867d.jpg_up.jpg",
+          "originalWidth": 1440,
           "originalHeight": 720,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/tikr_258/20b18071894bdc3c5f346dc5e7a47793.png",
-              "width": 1280,
+              "url": "https://media.zenfs.com/en/wsj.com/c82d55f3ea01e329e3eb02d3bc23867d.jpg_up.jpg",
+              "width": 1440,
               "height": 720,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/92e9c9643f0815b1b9f0a8998a3e311cb5d71ac2feb7ffd0bc93c9b157bd5fd9/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F20b18071894bdc3c5f346dc5e7a47793.png",
+              "url": "https://s.yimg.com/lo/mysterio/api/c465756c131da1d55e08c5d1a4d59d7f193d1c52e983f88c5a21321f7f29ee58/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwsj.com%2Fc82d55f3ea01e329e3eb02d3bc23867d.jpg_up.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -1583,58 +1583,53 @@
           ]
         },
         "provider": {
-          "displayName": "TIKR",
-          "url": "https://www.tikr.com/"
+          "displayName": "The Wall Street Journal",
+          "url": "http://www.wsj.com/"
         },
         "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/ai-capex-is-running-into-a-lot-of-its-own-frications-per-a-cnbc-guest-nvidia-sells-into-it?ref=yahoofinance&tlnk=yf-261213-f77rrh8m"
+          "url": "https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a?siteid=yhoof2&yptr=yahoo"
         },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ai-capex-running-lot-own-083604890.html"
-        },
+        "clickThroughUrl": null,
         "finance": {
           "premiumFinance": {
             "isPremiumNews": false
           },
           "stockTickers": [
             {
-              "symbol": "NVDA"
+              "symbol": "MSFT"
             },
             {
               "symbol": "META"
-            },
-            {
-              "symbol": "AMZN"
             }
           ]
         }
       }
     },
     {
-      "id": "99621c65-112e-3bea-bd88-2bf3a085fffa",
+      "id": "81beb9f3-fab0-3c96-bf45-3c0e0f05179d",
       "content": {
-        "id": "99621c65-112e-3bea-bd88-2bf3a085fffa",
+        "id": "81beb9f3-fab0-3c96-bf45-3c0e0f05179d",
         "contentType": "STORY",
-        "title": "Anthropic raises a red flag weeks before training its next model",
+        "title": "Microsoft Fixes Azure Outage That Disrupted Instagram, WhatsApp And Flights In India",
         "description": null,
-        "summary": "CEO Dario Amodei says the bosses of Nvidia and Meta misread the technology. Anthropic’s newest risk disclosure suggests why he’s sounding the alarm now.",
-        "pubDate": "2026-12-13T00:37:00Z",
-        "displayTime": "2026-12-13T00:37:00Z",
+        "summary": "On Sunday, Microsoft disclosed that a bug in Azure storage infrastructure affected services across regions",
+        "pubDate": "2026-12-14T09:13:21Z",
+        "displayTime": "2026-12-14T09:13:21Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/thestreet_881/23c81d62f34653e3eda8731bf869e144.jpg",
-          "originalWidth": 3840,
-          "originalHeight": 2560,
+          "originalUrl": "https://media.zenfs.com/en/stocktwits_383/cdf6169c504d5016660249f787b4e6a5.jpg",
+          "originalWidth": 1280,
+          "originalHeight": 854,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/thestreet_881/23c81d62f34653e3eda8731bf869e144.jpg",
-              "width": 3840,
-              "height": 2560,
+              "url": "https://media.zenfs.com/en/stocktwits_383/cdf6169c504d5016660249f787b4e6a5.jpg",
+              "width": 1280,
+              "height": 854,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/ee1b4e6eafaa34a92a4722d7588a5f80e0c92060fabfdc82bf8f7069f9c948e9/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F23c81d62f34653e3eda8731bf869e144.jpg",
+              "url": "https://s.yimg.com/lo/mysterio/api/963b97f320d227b4da0138b5820835f8a29850b5e3f840ab2bc2f82f4142c6ad/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fcdf6169c504d5016660249f787b4e6a5.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -1642,14 +1637,14 @@
           ]
         },
         "provider": {
-          "displayName": "TheStreet",
-          "url": "https://www.thestreet.com/"
+          "displayName": "Stocktwits",
+          "url": "https://stocktwits.com/"
         },
         "canonicalUrl": {
-          "url": "https://www.thestreet.com/technology/anthropic-ai-risk-uncertain-amodei-huang-zuckerberg"
+          "url": "https://stocktwits.com/news-articles/markets/equity/microsoft-fixes-azure-outage-that-disrupted-instagram-whats-app-and-flights-in-india/cN5vYu4R9CM"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-raises-red-flag-weeks-003700970.html"
+          "url": "https://finance.yahoo.com/technology/articles/microsoft-fixes-azure-outage-disrupted-091321997.html"
         },
         "finance": {
           "premiumFinance": {
@@ -1657,13 +1652,122 @@
           },
           "stockTickers": [
             {
-              "symbol": "ANT"
-            },
-            {
-              "symbol": "NVDA"
+              "symbol": "MSFT"
             },
             {
               "symbol": "META"
+            },
+            {
+              "symbol": "INDIGO.NS"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "9c2b5c25-5329-3be7-85c5-7766c8c0f139",
+      "content": {
+        "id": "9c2b5c25-5329-3be7-85c5-7766c8c0f139",
+        "contentType": "STORY",
+        "title": "Meta outage: Facebook, Instagram, WhatsApp and other services down for users worldwide",
+        "description": null,
+        "summary": "Meta says it is working to get things back to normal ‘as quickly as possible’",
+        "pubDate": "2026-12-14T06:24:50Z",
+        "displayTime": "2026-12-14T06:24:50Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/the_independent_577/b5db290e4f99fa33c27cd75e5ef75669.jpg",
+          "originalWidth": 1280,
+          "originalHeight": 853,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/the_independent_577/b5db290e4f99fa33c27cd75e5ef75669.jpg",
+              "width": 1280,
+              "height": 853,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/feccd4a599c49d4ecbf46cfee916e7208cc47434ebe6c3078670cd4414c35471/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_577%2Fb5db290e4f99fa33c27cd75e5ef75669.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "The Independent",
+          "url": "http://www.independent.co.uk/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.independent.co.uk/tech/facebook-whatsapp-instagram-meta-down-latest-updates-b3102018.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/news/meta-outage-facebook-instagram-whatsapp-052443233.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "c9ead048-2eb7-32da-8a16-6557f4ec2385",
+      "content": {
+        "id": "c9ead048-2eb7-32da-8a16-6557f4ec2385",
+        "contentType": "STORY",
+        "title": "Instagram, WhatsApp and Facebook Face Widespread Outages as Meta Flags ‘High Disruptions’ (UPDATED)",
+        "description": null,
+        "summary": "Editor’s Note: This story has been updated to reflect the latest developments in the Meta outage. Update: WhatsApp Business is now allowing some users to send messages, images and voice notes that were previously failing to deliver. Instagram and Facebook apps also appear to be functioning normally for some users. However, Meta’s status dashboard continues to flag high disruptions across Facebook Ads Manager, the Marketing API and the WhatsApp Business Platform On Sunday, Meta Platforms, Inc. (N",
+        "pubDate": "2026-12-14T06:12:56Z",
+        "displayTime": "2026-12-14T06:12:56Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/Benzinga/23312df281ec9b58fc63fba7123f5aea.jpg",
+          "originalWidth": 1920,
+          "originalHeight": 1080,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/Benzinga/23312df281ec9b58fc63fba7123f5aea.jpg",
+              "width": 1920,
+              "height": 1080,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/3f63a77fe389c1b8e880f2a165d24eb48fb78c8fdf526293ed96af33ec4c6dcc/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2FBenzinga%2F23312df281ec9b58fc63fba7123f5aea.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Benzinga",
+          "url": "http://www.benzinga.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/media-advertising/articles/instagram-whatsapp-facebook-face-widespread-061256653.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/media-advertising/articles/instagram-whatsapp-facebook-face-widespread-061256653.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "META/USD"
             }
           ]
         }
@@ -1674,13 +1778,13 @@
       "content": {
         "id": "c098a5d0-5f18-3ad3-9746-2afd63666f0d",
         "contentType": "STORY",
-        "title": "Dow Jones Futures: Market Damaged With Oracle, Micron Due; Anthropic, Meta Lead 7 Strong Stocks",
+        "title": "Dow Jones Futures Rise In Battered Market. Oracle, Micron Earnings Ahead.",
         "description": null,
         "summary": "Tech stocks bounced Friday but it was an ugly market week. Anthropic and Meta lead seven strong stocks. Oracle and Micron earnings loom.",
-        "pubDate": "2026-12-12T18:34:21Z",
-        "displayTime": "2026-12-12T18:34:21Z",
+        "pubDate": "2026-12-14T04:05:48Z",
+        "displayTime": "2026-12-14T04:05:48Z",
         "isHosted": false,
-        "previewUrl": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-market.html",
+        "previewUrl": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-rise-in.html",
         "thumbnail": {
           "originalUrl": "https://media.zenfs.com/en/ibd.com/64480546b83242a391780eb9e9cc2a21.jpg_up.jpg",
           "originalWidth": 1280,
@@ -1757,30 +1861,30 @@
       }
     },
     {
-      "id": "ae2a1a6b-c2ef-38cd-8c67-6455a9967c1d",
+      "id": "778bae4f-65d9-3079-ad47-0a143015b527",
       "content": {
-        "id": "ae2a1a6b-c2ef-38cd-8c67-6455a9967c1d",
+        "id": "778bae4f-65d9-3079-ad47-0a143015b527",
         "contentType": "STORY",
-        "title": "The AI boom’s debt bonanza is drying up amid Fed rate hikes, raising fears of a credit bust and contagion",
+        "title": "Shopify (SHOP) Gets Investors Excited For 2 Reasons",
         "description": null,
-        "summary": "\"The bottom line is that pricier financing through wider credit spreads may soon force a slowdown in AI capex.\"",
-        "pubDate": "2026-12-12T16:49:00Z",
-        "displayTime": "2026-12-12T16:49:00Z",
+        "summary": "Shopify Inc. (NASDAQ:SHOP) is one of the 10 Stocks With Effortless Double-Digit Gains. Shopify climbed by 13.8 percent week-on-week after it was named one of JPMorgan’s top picks for 2027, supported by Meta’s ongoing global rollout of its AI agent Muse. JPMorgan on Friday named Shopify Inc. (NASDAQ:SHOP) as one of its three top internet […]",
+        "pubDate": "2026-12-14T03:02:21Z",
+        "displayTime": "2026-12-14T03:02:21Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/fortune_175/87c218bdcd700a8b8d09473310432a10.jpg",
-          "originalWidth": 2048,
-          "originalHeight": 1365,
+          "originalUrl": "https://media.zenfs.com/en/insidermonkey.com/1bbed385903296b1065f26362400638e.jpg",
+          "originalWidth": 6000,
+          "originalHeight": 4000,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/fortune_175/87c218bdcd700a8b8d09473310432a10.jpg",
-              "width": 2048,
-              "height": 1365,
+              "url": "https://media.zenfs.com/en/insidermonkey.com/1bbed385903296b1065f26362400638e.jpg",
+              "width": 6000,
+              "height": 4000,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/fe3495ffd60182dc660411e5a4676631bca652afadf58337bb067e83a8ac0a08/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffortune_175%2F87c218bdcd700a8b8d09473310432a10.jpg",
+              "url": "https://s.yimg.com/lo/mysterio/api/55907d1ddcca4aa2f78235b13225feb8a42f247b61a82f9ce3bffd2037c70f01/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F1bbed385903296b1065f26362400638e.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -1788,138 +1892,14 @@
           ]
         },
         "provider": {
-          "displayName": "Fortune",
-          "url": "http://fortune.com/"
+          "displayName": "Insider Monkey",
+          "url": "http://www.insidermonkey.com"
         },
         "canonicalUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/ai-boom-debt-bonanza-drying-164900853.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-gets-investors-excited-030221191.html"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/ai-boom-debt-bonanza-drying-164900853.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "MSFT"
-            },
-            {
-              "symbol": "ORCL"
-            },
-            {
-              "symbol": "GOOGN"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "NVDA"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "9130aef4-5471-302d-98e2-736e7087ea01",
-      "content": {
-        "id": "9130aef4-5471-302d-98e2-736e7087ea01",
-        "contentType": "STORY",
-        "title": "There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft",
-        "description": null,
-        "summary": "Key TakeawaysBarry Knapp of Ironsides Macroeconomics expects a Fed hike Wednesday and says AI spending now reacts to interest rates. Microsoft still pays for its AI buildout from cash flow, but analysts expect its free cash flow to fall by about half in fiscal 2027.",
-        "pubDate": "2026-12-12T15:21:19Z",
-        "displayTime": "2026-12-12T15:21:19Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/0c55b454beb448bf5c644f2a0b2a0677",
-          "originalWidth": 1280,
-          "originalHeight": 720,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/tikr_258/0c55b454beb448bf5c644f2a0b2a0677",
-              "width": 1280,
-              "height": 720,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/b45ea70662e37310ea89acd6aec96a3c5fdd478d5b2ad63172641936204eaa01/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F0c55b454beb448bf5c644f2a0b2a0677",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "TIKR",
-          "url": "https://www.tikr.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/there-wasnt-supposed-to-be-any-interest-rate-sensitivity-to-ai-spending-a-fed-hike-could-say-otherwise-for-microsoft?ref=yahoofinance&tlnk=yf-261212-qq96m8rx"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/wasn-t-supposed-interest-rate-152119401.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "MSFT"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "IREN"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "b4aa6569-cb06-38b3-b4dd-830136c03db9",
-      "content": {
-        "id": "b4aa6569-cb06-38b3-b4dd-830136c03db9",
-        "contentType": "STORY",
-        "title": "Holiday Sales Surge Could Change The Case For Shopify Stock",
-        "description": null,
-        "summary": "Shopify recently reported strong Black Friday weekend performance with merchandise sales 24% higher year over year, along with continued expansion in merchant volume and broader use of its payments and services stack. Meta’s new Muse AI shopping agent in Europe, which now routes checkouts through Shop Pay, highlights how Shopify’s infrastructure can plug into third party platforms and extend its reach beyond traditional storefronts. This article examines how Shopify’s long-term commerce...",
-        "pubDate": "2026-12-12T15:10:50Z",
-        "displayTime": "2026-12-12T15:10:50Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/simply_wall_st__316/01a7570e1daebd419bdec5750ea7e179.jpg",
-          "originalWidth": 1600,
-          "originalHeight": 900,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/simply_wall_st__316/01a7570e1daebd419bdec5750ea7e179.jpg",
-              "width": 1600,
-              "height": 900,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/af7426a4a45048a1f09e8ce503a4e88dd5ead2cfe2c2c68b75174da6c569239a/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F01a7570e1daebd419bdec5750ea7e179.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Simply Wall St.",
-          "url": "https://simplywall.st/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/holiday-sales-surge-could-change-151050345.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/holiday-sales-surge-could-change-151050345.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-gets-investors-excited-030221191.html"
         },
         "finance": {
           "premiumFinance": {
@@ -1931,101 +1911,42 @@
             },
             {
               "symbol": "META"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "b02e548c-5130-3f4b-b5a0-efb2bbef73ba",
-      "content": {
-        "id": "b02e548c-5130-3f4b-b5a0-efb2bbef73ba",
-        "contentType": "STORY",
-        "title": "Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?",
-        "description": null,
-        "summary": "Meta jumped while the broader market slid, and a new AI app is drawing millions of signups. Yet one cash number from last quarter turned negative, and it may matter more than the rally.",
-        "pubDate": "2026-12-12T13:33:33Z",
-        "displayTime": "2026-12-12T13:33:33Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/ec42e48564ad8fd96b518da6039164ed.jpg",
-          "originalWidth": 1500,
-          "originalHeight": 843,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/24_7_wall_st__718/ec42e48564ad8fd96b518da6039164ed.jpg",
-              "width": 1500,
-              "height": 843,
-              "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/dbd5edf530acd96c297de5014f0dfce26d5bed40f1c393c2ad40dd84658c7881/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Fec42e48564ad8fd96b518da6039164ed.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "24/7 Wall St.",
-          "url": "https://247wallst.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://247wallst.com/investing/2026/12/12/meta-stock-rose-10-in-a-week-the-market-fell-time-to-take-profits/"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-rose-10-week-133333858.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "^GSPC"
-            },
-            {
-              "symbol": "ORCL"
+              "symbol": "GOOGN"
             },
             {
               "symbol": "AMZN"
-            },
-            {
-              "symbol": "GOOG"
             }
           ]
         }
       }
     },
     {
-      "id": "c21b6a9a-da92-3099-abc3-de3ed884c085",
+      "id": "0b8414ae-4707-3e87-ac2c-25c23d579910",
       "content": {
-        "id": "c21b6a9a-da92-3099-abc3-de3ed884c085",
+        "id": "0b8414ae-4707-3e87-ac2c-25c23d579910",
         "contentType": "STORY",
-        "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+        "title": "Snowflake Stock and 2 AI Giants Facing a Stronger US Dollar",
         "description": null,
-        "summary": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
-        "pubDate": "2026-12-12T13:17:00Z",
-        "displayTime": "2026-12-12T13:17:00Z",
+        "summary": "The US dollar is flexing its muscle, the Federal Reserve is leaning back toward higher rates, and AI spending is pulling global money into a tight circle of market leaders. That mix can reward some companies and pressure others, which is why this moment matters. This article walks through 3 stocks from our AI and semiconductor screener that look especially exposed to these cross currents and explains what that might mean for your portfolio decisions. The three companies highlighted below are...",
+        "pubDate": "2026-12-14T01:08:22Z",
+        "displayTime": "2026-12-14T01:08:22Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/marketwatch_hosted_869/efc96fdefcf1ba9efc3a5e49df9d7269.jpg_up.jpg",
-          "originalWidth": 1440,
-          "originalHeight": 720,
+          "originalUrl": "https://media.zenfs.com/en/simply_wall_st__316/eebf07e3398894951234e8c94685b4dc.jpg",
+          "originalWidth": 1600,
+          "originalHeight": 900,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/marketwatch_hosted_869/efc96fdefcf1ba9efc3a5e49df9d7269.jpg_up.jpg",
-              "width": 1440,
-              "height": 720,
+              "url": "https://media.zenfs.com/en/simply_wall_st__316/eebf07e3398894951234e8c94685b4dc.jpg",
+              "width": 1600,
+              "height": 900,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/c9402d50fb7fbc8432c02d172b36c57262011cfcca5a49705961f515eb4c1fff/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmarketwatch_hosted_869%2Fefc96fdefcf1ba9efc3a5e49df9d7269.jpg_up.jpg",
+              "url": "https://s.yimg.com/lo/mysterio/api/e877646935549af91d966c78837cb0fddd122187110b34de00efb366c36f6bb2/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Feebf07e3398894951234e8c94685b4dc.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -2033,14 +1954,14 @@
           ]
         },
         "provider": {
-          "displayName": "MarketWatch",
-          "url": "http://www.marketwatch.com/"
+          "displayName": "Simply Wall St.",
+          "url": "https://simplywall.st/"
         },
         "canonicalUrl": {
-          "url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-stock-2-ai-giants-010822296.html"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/19-stocks-were-least-5-131700629.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-stock-2-ai-giants-010822296.html"
         },
         "finance": {
           "premiumFinance": {
@@ -2048,75 +1969,10 @@
           },
           "stockTickers": [
             {
-              "symbol": "^GSPC"
+              "symbol": "DX-Y.NYB"
             },
             {
-              "symbol": "COIN"
-            },
-            {
-              "symbol": "BTC-USD"
-            },
-            {
-              "symbol": "META"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "dc7cdd2b-cf23-394c-a9eb-ab8760b817c5",
-      "content": {
-        "id": "dc7cdd2b-cf23-394c-a9eb-ab8760b817c5",
-        "contentType": "STORY",
-        "title": "Is xAI Broadcom’s Mystery Fifth AI Customer? Two Analysts Think So",
-        "description": null,
-        "summary": "Hock Tan says Broadcom serves all five frontier AI labs but won't name them, and two analysts think they've spotted the missing one. The stock jumped anyway, yet one omission from Tan's forecast may matter far more than any customer name.",
-        "pubDate": "2026-12-12T12:32:24Z",
-        "displayTime": "2026-12-12T12:32:24Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/0b5dae4695debeb39b28bf63d737d62e",
-          "originalWidth": 1920,
-          "originalHeight": 1080,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/24_7_wall_st__718/0b5dae4695debeb39b28bf63d737d62e",
-              "width": 1920,
-              "height": 1080,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/4276ab0b38c817b9d4da6bcb1da07193a6c456f362c22d797bb98c633d1b7965/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F0b5dae4695debeb39b28bf63d737d62e",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "24/7 Wall St.",
-          "url": "https://247wallst.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://247wallst.com/investing/2026/12/12/is-xai-broadcoms-mystery-fifth-ai-customer-two-analysts-think-so/"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/xai-broadcom-mystery-fifth-ai-123224293.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "AVGO"
-            },
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "SPCX"
+              "symbol": "SNOW"
             },
             {
               "symbol": "GOOG"
@@ -2129,30 +1985,30 @@
       }
     },
     {
-      "id": "0735deed-fe7a-3494-998e-60c061f7b11c",
+      "id": "11e2d893-0947-3219-b586-0382c7c76e73",
       "content": {
-        "id": "0735deed-fe7a-3494-998e-60c061f7b11c",
+        "id": "11e2d893-0947-3219-b586-0382c7c76e73",
         "contentType": "STORY",
-        "title": "Suppliers May Be Building for More Capex Than “We Can Actually Install,” per a Fund Manager. Bad News for Nvidia",
+        "title": "An Open-Model Ban Would “Crater the Stock Market,” Says Chamath Palihapitiya. Nvidia and Meta Have the Most to Lose",
         "description": null,
-        "summary": "Key TakeawaysAlger’s Ankur Crawford warned that the AI supply chain is building for more capital spending than the US may be able to install. Alphabet, Amazon, Meta and Microsoft keep raising capex, and Nvidia’s revenue estimates assume all of it gets installed.",
-        "pubDate": "2026-12-12T12:05:47Z",
-        "displayTime": "2026-12-12T12:05:47Z",
+        "summary": "Key TakeawaysA House bill introduced on Dec. 9, the TRACE Act, would make platforms like Hugging Face register anyone who downloads powerful AI models built by foreign adversaries, such as Alibaba’s Qwen.",
+        "pubDate": "2026-12-14T00:21:19Z",
+        "displayTime": "2026-12-14T00:21:19Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/4c405a4805dfc405d515c07d969ad77c",
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/0dc03f30c084789caf9db38fe76c37ad",
           "originalWidth": 1280,
           "originalHeight": 720,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/tikr_258/4c405a4805dfc405d515c07d969ad77c",
+              "url": "https://media.zenfs.com/en/tikr_258/0dc03f30c084789caf9db38fe76c37ad",
               "width": 1280,
               "height": 720,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/9a662040fb774d158914c0699a379621a1c6074a462be8409fe7b13a45712b41/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F4c405a4805dfc405d515c07d969ad77c",
+              "url": "https://s.yimg.com/lo/mysterio/api/36a44de48c4fbc0d774e6fdf112ee1c2990aaa6a8e345aac8325ac15663b252d/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F0dc03f30c084789caf9db38fe76c37ad",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -2164,10 +2020,10 @@
           "url": "https://www.tikr.com/"
         },
         "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/suppliers-may-be-building-for-more-capex-than-we-can-actually-install-per-a-fund-manager-bad-news-for-nvidia?ref=yahoofinance&tlnk=yf-261212-qrrqf6hh"
+          "url": "https://www.tikr.com/blog/an-open-model-ban-would-crater-the-stock-market-says-chamath-palihapitiya-nvidia-and-meta-have-the-most-to-lose?ref=yahoofinance&tlnk=yf-261213-4gh8fjqm"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/suppliers-may-building-more-capex-120547732.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/open-model-ban-crater-stock-002119587.html"
         },
         "finance": {
           "premiumFinance": {
@@ -2178,14 +2034,114 @@
               "symbol": "NVDA"
             },
             {
-              "symbol": "GOOGN"
+              "symbol": "META"
             },
             {
-              "symbol": "MSFT"
+              "symbol": "BABA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "798d3c80-6b82-33e9-a886-ecd8cfa29771",
+      "content": {
+        "id": "798d3c80-6b82-33e9-a886-ecd8cfa29771",
+        "contentType": "STORY",
+        "title": "Meta Stock Is Back in Positive Territory for 2026. Here's Why I'm Not Buying.",
+        "description": null,
+        "summary": "The Facebook parent's shares have gained about 23% in three weeks without a new earnings report.",
+        "pubDate": "2026-12-13T22:57:02Z",
+        "displayTime": "2026-12-13T22:57:02Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/motleyfool.com/fe87b05eca0470fcf0de7adc9e9b44da.jpg",
+          "originalWidth": 1400,
+          "originalHeight": 877,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/motleyfool.com/fe87b05eca0470fcf0de7adc9e9b44da.jpg",
+              "width": 1400,
+              "height": 877,
+              "tag": "original"
             },
             {
-              "symbol": "AMZN"
+              "url": "https://s.yimg.com/lo/mysterio/api/1d68dee80dbd3bfb21ee1594e7bf46b478ffda8ad6656534ead2c019963b221c/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Ffe87b05eca0470fcf0de7adc9e9b44da.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Motley Fool",
+          "url": "http://www.fool.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.fool.com/investing/2026/12/13/meta-stock-is-back-in-positive-territory-for-2026-here-s-why-i-m-not-buying/"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-back-positive-territory-225702633.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "226bcb89-5c26-3292-aabc-f97cd393b291",
+      "content": {
+        "id": "226bcb89-5c26-3292-aabc-f97cd393b291",
+        "contentType": "STORY",
+        "title": "Meta Launched Muse Ember 1.1, Its Most Token-Efficient Model Yet. It Won’t Settle Meta’s Spending Debate on Its Own.",
+        "description": null,
+        "summary": "Meta released Muse Ember 1.1 on Dec. 8, calling it its most token-efficient model yet, with the update running at roughly half the cost per task of the prior version.",
+        "pubDate": "2026-12-13T22:24:49Z",
+        "displayTime": "2026-12-13T22:24:49Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/barchart_com_477/6cd32edbd84057b627556d96a52697ea.jpg",
+          "originalWidth": 1600,
+          "originalHeight": 1067,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/barchart_com_477/6cd32edbd84057b627556d96a52697ea.jpg",
+              "width": 1600,
+              "height": 1067,
+              "tag": "original"
             },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/6ce5245501dda4ac9e9a83cdf9db74f96e12b88f828ae701ab65d684f70838a1/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbarchart_com_477%2F6cd32edbd84057b627556d96a52697ea.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Barchart",
+          "url": "https://www.barchart.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.barchart.com/story/news/9267223/meta-launched-muse-ember-1-1-its-most-token-efficient-model-yet-it-wont-settle-metas-spending-debate-on-its-own"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/meta-launched-muse-ember-1-222449169.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
             {
               "symbol": "META"
             }
