@@ -2,7 +2,7 @@
   "metadata": {
     "ticker": "2330",
     "market": "TW",
-    "ts": "2026-12-14T09:46:57.122974"
+    "ts": "2026-12-15T15:52:49.415209"
   },
   "financials": {
     "annual": {
@@ -27528,13 +27528,6 @@
       {
         "date": "2026-12-14",
         "stock_id": "2330",
-        "buy": 18591490,
-        "name": "Foreign_Investor",
-        "sell": 16405455
-      },
-      {
-        "date": "2026-12-14",
-        "stock_id": "2330",
         "buy": 0,
         "name": "Foreign_Dealer_Self",
         "sell": 0
@@ -27559,6 +27552,48 @@
         "buy": 1890557,
         "name": "Dealer_Hedging",
         "sell": 388169
+      },
+      {
+        "date": "2026-12-14",
+        "stock_id": "2330",
+        "buy": 19720490,
+        "name": "Foreign_Investor",
+        "sell": 17534455
+      },
+      {
+        "date": "2026-12-15",
+        "stock_id": "2330",
+        "buy": 0,
+        "name": "Foreign_Dealer_Self",
+        "sell": 0
+      },
+      {
+        "date": "2026-12-15",
+        "stock_id": "2330",
+        "buy": 308000,
+        "name": "Dealer_self",
+        "sell": 297850
+      },
+      {
+        "date": "2026-12-15",
+        "stock_id": "2330",
+        "buy": 1973739,
+        "name": "Dealer_Hedging",
+        "sell": 229311
+      },
+      {
+        "date": "2026-12-15",
+        "stock_id": "2330",
+        "buy": 15367676,
+        "name": "Foreign_Investor",
+        "sell": 24869489
+      },
+      {
+        "date": "2026-12-15",
+        "stock_id": "2330",
+        "buy": 224126,
+        "name": "Investment_Trust",
+        "sell": 1335000
       }
     ],
     "margin_trading": [],
@@ -27566,366 +27601,30 @@
   },
   "news": [
     {
-      "id": "eb78856d-279f-35db-bd55-6120172c91e7",
+      "id": "703260dd-fc17-34d2-aacd-e7ef986ceee1",
       "content": {
-        "id": "eb78856d-279f-35db-bd55-6120172c91e7",
+        "id": "703260dd-fc17-34d2-aacd-e7ef986ceee1",
         "contentType": "STORY",
-        "title": "Forget Microsoft: Broadcom Has 10 Gigawatts Riding on “the WeWork of AI”",
+        "title": "Intel Doesn’t Have to Beat TSMC to Make Its Foundry Business a Success",
         "description": null,
-        "summary": "Key TakeawaysMicrosoft (MSFT) faces renewed scrutiny after OpenAI reportedly missed nearly all its internal fourth-quarter revenue targets in November. Broadcom (AVGO) has a 10-gigawatt partnership with OpenAI, making the AI developer’s financial health particularly important to its fiscal 2028 growth.",
-        "pubDate": "2026-12-14T09:28:28Z",
-        "displayTime": "2026-12-14T09:28:28Z",
+        "summary": "Intel's foundry arm is improving fast, but the stock still needs a monster year to reach triple digits. What would have to go right in 2027, and why has a gain this big happened only three times since 2000?",
+        "pubDate": "2026-12-15T14:47:17Z",
+        "displayTime": "2026-12-15T14:47:17Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/45ab5da9ce8ea93717b75faa46eaa37d",
-          "originalWidth": 1280,
-          "originalHeight": 720,
+          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/b0dcb6467e27a108b7a5f12632e7cdd2.jpg",
+          "originalWidth": 1366,
+          "originalHeight": 768,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/tikr_258/45ab5da9ce8ea93717b75faa46eaa37d",
-              "width": 1280,
-              "height": 720,
+              "url": "https://media.zenfs.com/en/24_7_wall_st__718/b0dcb6467e27a108b7a5f12632e7cdd2.jpg",
+              "width": 1366,
+              "height": 768,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/4ff318a2580e8bf160b69c1b096cdc35d9731ddb6a397eac715d96c2954103be/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F45ab5da9ce8ea93717b75faa46eaa37d",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "TIKR",
-          "url": "https://www.tikr.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/forget-microsoft-broadcom-has-10-gigawatts-riding-on-the-wework-of-ai?ref=yahoofinance&tlnk=yf-261214-j83m75g9"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/forget-microsoft-broadcom-10-gigawatts-092828903.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "MSFT"
-            },
-            {
-              "symbol": "AVGO"
-            },
-            {
-              "symbol": "OPAI.PVT"
-            },
-            {
-              "symbol": "TSM"
-            },
-            {
-              "symbol": "ANT"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "dda4502e-a2fc-33df-a10e-94d9cf2f9892",
-      "content": {
-        "id": "dda4502e-a2fc-33df-a10e-94d9cf2f9892",
-        "contentType": "STORY",
-        "title": "Nvidia’s Fall “Has Already Been Steeper” Than Cisco’s Dot-Com Slide, per Joe Weisenthal. Is the Worst Over?",
-        "description": null,
-        "summary": "Key TakeawaysNvidia’s forward P/E hit its five-year low of 8. 7x on Dec.",
-        "pubDate": "2026-12-14T08:36:07Z",
-        "displayTime": "2026-12-14T08:36:07Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/d1874d1292c07d9c573f63a1e787d5c1",
-          "originalWidth": 1280,
-          "originalHeight": 720,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/tikr_258/d1874d1292c07d9c573f63a1e787d5c1",
-              "width": 1280,
-              "height": 720,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/e497d4353bee077b59d2bd5caa469fbf6107586ac191c195ca8e29218c9e1b5d/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fd1874d1292c07d9c573f63a1e787d5c1",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "TIKR",
-          "url": "https://www.tikr.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/nvidias-fall-has-already-been-steeper-than-ciscos-dot-com-slide-per-joe-weisenthal-is-the-worst-over?ref=yahoofinance&tlnk=yf-261214-g94hqmpp"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-fall-already-steeper-cisco-083607986.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "CSCO"
-            },
-            {
-              "symbol": "DELL"
-            },
-            {
-              "symbol": "TSM"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2f49e3d5-f892-3832-b2ec-a758c9c84c99",
-      "content": {
-        "id": "2f49e3d5-f892-3832-b2ec-a758c9c84c99",
-        "contentType": "STORY",
-        "title": "TSMC Reportedly Plans 10% Price Hike As Chip Demand Tightens, Stock Ticks Higher Overnight",
-        "description": null,
-        "summary": "Taiwan Semiconductor Manufacturing is expected to raise prices amid tight chip supply.",
-        "pubDate": "2026-12-14T08:19:42Z",
-        "displayTime": "2026-12-14T08:19:42Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/stocktwits_383/c015b3dea4d90c60ca32918a337993d6",
-          "originalWidth": 1280,
-          "originalHeight": 853,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/stocktwits_383/c015b3dea4d90c60ca32918a337993d6",
-              "width": 1280,
-              "height": 853,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/8e615e87b99d6d468a21bb3351f5ed9fd0ba8eabd6bb145d424f6631d05913c5/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fc015b3dea4d90c60ca32918a337993d6",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Stocktwits",
-          "url": "https://stocktwits.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://stocktwits.com/news-articles/markets/equity/tsmc-reportedly-plans-10-price-hike-as-chip-demand-tightens-stock-ticks-higher-overnight/cN5v8gxR9Cp"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-reportedly-plans-10-price-081942929.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "TSM"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "105f93df-ac0e-3634-9ef3-b0611d068004",
-      "content": {
-        "id": "105f93df-ac0e-3634-9ef3-b0611d068004",
-        "contentType": "STORY",
-        "title": "Asia stocks rise as chipmakers rebound; AI concerns remain",
-        "description": null,
-        "summary": "Investing.com-- Asian stocks climbed Monday after a sharp selloff in the previous session, as a rebound in U.S. technology shares lifted sentiment towards artificial intelligence-related stocks.",
-        "pubDate": "2026-12-14T04:08:15Z",
-        "displayTime": "2026-12-14T04:08:15Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": null,
-        "provider": {
-          "displayName": "Investing.com",
-          "url": "https://www.investing.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-rise-chipmakers-rebound-040815164.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-rise-chipmakers-rebound-040815164.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "SKHY"
-            },
-            {
-              "symbol": "TSM"
-            },
-            {
-              "symbol": "^IXIC"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "7a2eb374-415c-3ecd-8263-302c18744d48",
-      "content": {
-        "id": "7a2eb374-415c-3ecd-8263-302c18744d48",
-        "contentType": "STORY",
-        "title": "Trump Thinks AI Could Become Too Powerful? Anthropic CEO Dario Amodei Recalls His ‘A Little Too Super’ Remark",
-        "description": null,
-        "summary": "During an interview released Sunday, Anthropic PBC (NASDAQ:ANT) CEO Dario Amodei recalled President Donald Trump saying that superintelligence could become \"a little too super\" during a discussion about the risks of advanced AI. What Trump Said About Superintelligence While speaking with Ross Douthat on CBS’s 60 Minutes, Amodei was asked whether Trump understands the unpredictable nature of advanced AI systems and shares his concerns. Amodei recalled a remark Trump made during the Taiwan Semicon",
-        "pubDate": "2026-12-14T03:19:04Z",
-        "displayTime": "2026-12-14T03:19:04Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/Benzinga/6dbcdf9d2b311805a455eeded6a0dbad.jpg",
-          "originalWidth": 1920,
-          "originalHeight": 1080,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/Benzinga/6dbcdf9d2b311805a455eeded6a0dbad.jpg",
-              "width": 1920,
-              "height": 1080,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/211f1e3c1dcc9b31a29f0fe5329689576970a2469de31ab1b253ad5eba5c1d89/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2FBenzinga%2F6dbcdf9d2b311805a455eeded6a0dbad.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Benzinga",
-          "url": "http://www.benzinga.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/trump-thinks-ai-could-become-031904832.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/trump-thinks-ai-could-become-031904832.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "ANT"
-            },
-            {
-              "symbol": "TSM"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "f6ba3bb0-bc80-3345-856d-560ef87fb762",
-      "content": {
-        "id": "f6ba3bb0-bc80-3345-856d-560ef87fb762",
-        "contentType": "STORY",
-        "title": "Nvidia Is “More Important to the Market Now Than Apple.” That’s a Big Problem as Investigations Ramp Up",
-        "description": null,
-        "summary": "Key TakeawaysNvidia earned $183. 3 billion of GAAP net income in the first three quarters of its current fiscal year, more than Apple earned in all of fiscal 2026.",
-        "pubDate": "2026-12-14T01:50:54Z",
-        "displayTime": "2026-12-14T01:50:54Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/fdd5f8478a2e69415916adbfe96ee196",
-          "originalWidth": 1280,
-          "originalHeight": 720,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/tikr_258/fdd5f8478a2e69415916adbfe96ee196",
-              "width": 1280,
-              "height": 720,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/3ac66ad8b1f53f8ff096693eebb41138ea0e5e63ae3256b9af4ef90c1a50a31b/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Ffdd5f8478a2e69415916adbfe96ee196",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "TIKR",
-          "url": "https://www.tikr.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/nvidia-is-more-important-to-the-market-now-than-apple-thats-a-big-problem-as-investigations-ramp-up?ref=yahoofinance&tlnk=yf-261213-j8gjwhxq"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-more-important-market-now-015054146.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "AAPL"
-            },
-            {
-              "symbol": "TSM"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "a42c52f3-ba5e-3236-b208-c7a1f77cb8ac",
-      "content": {
-        "id": "a42c52f3-ba5e-3236-b208-c7a1f77cb8ac",
-        "contentType": "STORY",
-        "title": "Tesla’s Semiconductor Ambitions Could Undermine Samsung’s $16.5 Billion Chip Deal",
-        "description": null,
-        "summary": "Tesla needs Samsung to build its next-generation AI chips, yet it is quietly courting the very engineers who make that possible. As a canceled processor exposes new cracks, who ends up paying for the contradiction?",
-        "pubDate": "2026-12-13T22:10:59Z",
-        "displayTime": "2026-12-13T22:10:59Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/e87a842b2a18ac4aea2b0e1f86683631.jpg",
-          "originalWidth": 2560,
-          "originalHeight": 1707,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/24_7_wall_st__718/e87a842b2a18ac4aea2b0e1f86683631.jpg",
-              "width": 2560,
-              "height": 1707,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/7a421c761195372ca97c3e391c9449be8eefed8228a1d5b763384565cd70620c/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Fe87a842b2a18ac4aea2b0e1f86683631.jpg",
+              "url": "https://s.yimg.com/lo/mysterio/api/dde116b0b3a4489aa0c0a9de1548a6da1edb02d573e8ef5704f69db6f2b433a1/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Fb0dcb6467e27a108b7a5f12632e7cdd2.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -27937,10 +27636,10 @@
           "url": "https://247wallst.com/"
         },
         "canonicalUrl": {
-          "url": "https://247wallst.com/investing/2026/12/13/teslas-semiconductor-ambitions-could-undermine-samsungs-16-5-billion-chip-deal/"
+          "url": "https://247wallst.com/investing/2026/12/15/intel-doesnt-have-to-beat-tsmc-to-make-its-foundry-business-a-success/"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/tesla-semiconductor-ambitions-could-undermine-221059700.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-doesn-t-beat-tsmc-144717289.html"
         },
         "finance": {
           "premiumFinance": {
@@ -27948,10 +27647,438 @@
           },
           "stockTickers": [
             {
-              "symbol": "TSLA"
+              "symbol": "INTC"
             },
             {
-              "symbol": "005930.KS"
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "MSFT"
+            },
+            {
+              "symbol": "TSM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "715ed017-b6b9-31f4-ae3c-985f684e8b6b",
+      "content": {
+        "id": "715ed017-b6b9-31f4-ae3c-985f684e8b6b",
+        "contentType": "STORY",
+        "title": "Applied Materials Is Up 16% in 2026 but 60% Off Its June High. Is It Time to Load Up?",
+        "description": null,
+        "summary": "Key TakeawaysApplied Materials is up 16% in 2026 but sits 60% below its June 30 high, as investors sold it, Lam Research and KLA on fears that chip-equipment spending peaks in 2027. The business kept growing: revenue hit a record $10.",
+        "pubDate": "2026-12-15T14:31:06Z",
+        "displayTime": "2026-12-15T14:31:06Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/396c60c29ea5edac53657c9ef2655285",
+          "originalWidth": 1280,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/tikr_258/396c60c29ea5edac53657c9ef2655285",
+              "width": 1280,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/beea0092db1077e00138794dae47c42144536d65eded166e9031a26989276be4/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F396c60c29ea5edac53657c9ef2655285",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "TIKR",
+          "url": "https://www.tikr.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.tikr.com/blog/applied-materials-is-up-16-in-2026-but-60-off-its-june-high-is-it-time-to-load-up?ref=yahoofinance&tlnk=yf-261215-qr4mhv3v"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-16-2026-60-143106587.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "AMAT"
+            },
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "LRCX"
+            },
+            {
+              "symbol": "0981.HK"
+            },
+            {
+              "symbol": "ASML"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "4d00d556-f2da-3347-aff5-b458958d2428",
+      "content": {
+        "id": "4d00d556-f2da-3347-aff5-b458958d2428",
+        "contentType": "STORY",
+        "title": "Taiwan Semiconductor (TSM) Posted a Record November. Here’s the Catch.",
+        "description": null,
+        "summary": "We just published a list of the 10 Major Stocks to Buy According to Hedge Funds and Taiwan Semiconductor Manufacturing Company Limited (NYSE:TSM) ranked 6th on this list. AI-linked stocks were swinging between gains and losses ahead of the opening bell on December 14 after a selloff driven by worries about how the technology will […]",
+        "pubDate": "2026-12-15T14:15:48Z",
+        "displayTime": "2026-12-15T14:15:48Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/insidermonkey.com/f90919c411d1aa5d89e5e74b1fb5e45e.jpg",
+          "originalWidth": 1456,
+          "originalHeight": 816,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/insidermonkey.com/f90919c411d1aa5d89e5e74b1fb5e45e.jpg",
+              "width": 1456,
+              "height": 816,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/675e159bb03510fe6d5a71dc178c6990f47620b139054e752c900c5110d770ec/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2Ff90919c411d1aa5d89e5e74b1fb5e45e.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Insider Monkey",
+          "url": "http://www.insidermonkey.com"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-tsm-posted-record-141548072.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-tsm-posted-record-141548072.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "^GSPC"
+            },
+            {
+              "symbol": "^IXIC"
+            },
+            {
+              "symbol": "CL=F"
+            },
+            {
+              "symbol": "TSM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "6bdbf589-fd5d-3cf2-bfcf-1252c3c830f2",
+      "content": {
+        "id": "6bdbf589-fd5d-3cf2-bfcf-1252c3c830f2",
+        "contentType": "STORY",
+        "title": "Is It Worth Investing in TSMC (TSM) Based on Wall Street's Bullish Views?",
+        "description": null,
+        "summary": "Based on the average brokerage recommendation (ABR), TSMC (TSM) should be added to one's portfolio. Wall Street analysts' overly optimistic recommendations cast doubt on the effectiveness of this highly sought-after metric. So, is the stock worth buying?",
+        "pubDate": "2026-12-15T13:30:06Z",
+        "displayTime": "2026-12-15T13:30:06Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/zacks.com/432476d296d64c50172213c0415587c9.jpg_up.jpg",
+          "originalWidth": 1280,
+          "originalHeight": 772,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/zacks.com/432476d296d64c50172213c0415587c9.jpg_up.jpg",
+              "width": 1280,
+              "height": 772,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/5cab24c5af75368249b989e3531a6542074ce57d6649160afc91c1ac8701a6f3/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2F432476d296d64c50172213c0415587c9.jpg_up.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Zacks",
+          "url": "http://www.zacks.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/worth-investing-tsmc-tsm-based-133006634.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/worth-investing-tsmc-tsm-based-133006634.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "TSM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "de8964c5-eea2-33ee-a193-cf03b71d2867",
+      "content": {
+        "id": "de8964c5-eea2-33ee-a193-cf03b71d2867",
+        "contentType": "STORY",
+        "title": "TSMC Is Up Just 11% in a Year as November Sales Jumped 63.5%. Time to Load Up?",
+        "description": null,
+        "summary": "Key TakeawaysTSMC stock is up 11% in the past year, far behind Micron and AMD, and it sits 34% below its October high after the AI chip selloff. The business didn’t slow: revenue through November rose 45.",
+        "pubDate": "2026-12-15T13:07:47Z",
+        "displayTime": "2026-12-15T13:07:47Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/8d7574c467d2a44a303dc63352e3cb79",
+          "originalWidth": 1280,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/tikr_258/8d7574c467d2a44a303dc63352e3cb79",
+              "width": 1280,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/020584f2280325ce4323142acc8a1104b403b0a1521eaa0c4dbec90069d43b97/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F8d7574c467d2a44a303dc63352e3cb79",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "TIKR",
+          "url": "https://www.tikr.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.tikr.com/blog/tsmc-is-up-just-11-in-a-year-as-november-sales-jumped-63-5-time-to-load-up?ref=yahoofinance&tlnk=yf-261215-2wqc2g5h"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-just-11-november-sales-130747823.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "MU"
+            },
+            {
+              "symbol": "AMD"
+            },
+            {
+              "symbol": "NVDA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2866b4a3-d074-3361-9922-c15e50a74e78",
+      "content": {
+        "id": "2866b4a3-d074-3361-9922-c15e50a74e78",
+        "contentType": "STORY",
+        "title": "Nvidia Has Given Back the Reinstatement Rally Prof G Markets Called “a Sugar High.” Is the Worst Over?",
+        "description": null,
+        "summary": "Key TakeawaysNvidia is down 25% since it announced Jensen Huang’s return as CEO on Nov. 23, a rally Prof G Markets had said wouldn’t last.",
+        "pubDate": "2026-12-15T12:51:48Z",
+        "displayTime": "2026-12-15T12:51:48Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/bf36fe7b65e8c843ed171e6e30b61eae",
+          "originalWidth": 1280,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/tikr_258/bf36fe7b65e8c843ed171e6e30b61eae",
+              "width": 1280,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/fcd25b7a6a7e950426568d7f619e59fa5bf5e75043668d048c949aca4114665e/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fbf36fe7b65e8c843ed171e6e30b61eae",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "TIKR",
+          "url": "https://www.tikr.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.tikr.com/blog/nvidia-has-given-back-the-reinstatement-rally-prof-g-markets-called-a-sugar-high-is-the-worst-over?ref=yahoofinance&tlnk=yf-261215-qmxjx268"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-given-back-reinstatement-rally-125148776.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "NVDA"
+            },
+            {
+              "symbol": "AVGO"
+            },
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "AMD"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2e7570ba-28fa-3b5e-97fc-beb80cb32cbb",
+      "content": {
+        "id": "2e7570ba-28fa-3b5e-97fc-beb80cb32cbb",
+        "contentType": "STORY",
+        "title": "Below $130 a Share, Nvidia Trades at “Less Than 10 Times Next Year’s” Earnings. What’s Priced In?",
+        "description": null,
+        "summary": "Key TakeawaysAt about $124 a share, Nvidia trades under 9x the earnings analysts expect over the next 12 months, against a five-year average of 35x. Analysts still expect Nvidia’s earnings per share to rise 72% in the fiscal year ending January 2028, even as Evercore ISI and BofA Securities cut their price targets on Dec.",
+        "pubDate": "2026-12-15T12:22:28Z",
+        "displayTime": "2026-12-15T12:22:28Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/add1b2c8cfa3180a358faf2010a0def8",
+          "originalWidth": 1280,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/tikr_258/add1b2c8cfa3180a358faf2010a0def8",
+              "width": 1280,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/036e761192a96af48b201489a5d2fd6d267c063df6b385904c32c45555e51a7e/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fadd1b2c8cfa3180a358faf2010a0def8",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "TIKR",
+          "url": "https://www.tikr.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.tikr.com/blog/below-130-a-share-nvidia-trades-at-less-than-10-times-next-years-earnings-whats-priced-in?ref=yahoofinance&tlnk=yf-261215-2h5qvrmg"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/below-130-share-nvidia-trades-122228763.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "NVDA"
+            },
+            {
+              "symbol": "TSM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "6b0a977d-789f-32a1-9a98-59a4d27a2bb9",
+      "content": {
+        "id": "6b0a977d-789f-32a1-9a98-59a4d27a2bb9",
+        "contentType": "STORY",
+        "title": "Billionaire Philippe Laffont Made Taiwan Semiconductor His #1 Holding and I’m Following",
+        "description": null,
+        "summary": "While everyone argues over which AI chip designer will win, one investor skips the debate and owns the company they all depend on. The case rests on three numbers, one nagging risk, and a surprising reason to pass on NVIDIA and Intel.",
+        "pubDate": "2026-12-15T12:15:24Z",
+        "displayTime": "2026-12-15T12:15:24Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/249325436422ce20780b0e157d81a7dd",
+          "originalWidth": 2560,
+          "originalHeight": 1440,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/24_7_wall_st__718/249325436422ce20780b0e157d81a7dd",
+              "width": 2560,
+              "height": 1440,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/0519bcee3bde71ca7de15fdbe38b6848b6942646be59c541200a7360fc7a04cc/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F249325436422ce20780b0e157d81a7dd",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "24/7 Wall St.",
+          "url": "https://247wallst.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://247wallst.com/investing/2026/12/15/billionaire-philippe-laffont-made-taiwan-semiconductor-his-1-holding-and-im-following/"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-philippe-laffont-made-taiwan-121524097.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "NVDA"
             },
             {
               "symbol": "INTC"
@@ -27964,30 +28091,83 @@
       }
     },
     {
-      "id": "74334e54-ab0e-3f4d-8373-846d852879e8",
+      "id": "151e5839-ac3f-3054-89c7-576512fc8040",
       "content": {
-        "id": "74334e54-ab0e-3f4d-8373-846d852879e8",
+        "id": "151e5839-ac3f-3054-89c7-576512fc8040",
         "contentType": "STORY",
-        "title": "Prediction: These 5 Stocks Will Join the $2 Trillion Club in 2027",
+        "title": "Taiwan's TSMC reaches record 74% global foundry market share",
         "description": null,
-        "summary": "I expect TSMC, SpaceX, Meta Platforms, Broadcom, and Anthropic to all become $2 trillion stocks next year.",
-        "pubDate": "2026-12-13T15:58:02Z",
-        "displayTime": "2026-12-13T15:58:02Z",
+        "summary": "Taiwan Semiconductor Manufacturing Co (TSMC) (TWSE: 2330, NYSE: TSM) took a record 74% of the global foundry market in the third quarter, up from 72. 5% in the second, Taipei Times reported on December 14, citing market researcher TrendForce.",
+        "pubDate": "2026-12-15T01:06:27Z",
+        "displayTime": "2026-12-15T01:06:27Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/motleyfool.com/345b8948f0d6bf8a0eb21a377eaf279e.jpg",
-          "originalWidth": 1280,
-          "originalHeight": 905,
+          "originalUrl": "https://media.zenfs.com/en/intellinews_516/3aaff917ab26462881e4c16744c320f6",
+          "originalWidth": 2231,
+          "originalHeight": 1255,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/motleyfool.com/345b8948f0d6bf8a0eb21a377eaf279e.jpg",
-              "width": 1280,
-              "height": 905,
+              "url": "https://media.zenfs.com/en/intellinews_516/3aaff917ab26462881e4c16744c320f6",
+              "width": 2231,
+              "height": 1255,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/8240271cd6400826089bbafb19a6eb52631a73c37a580b190ea03c93b07cdb21/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F345b8948f0d6bf8a0eb21a377eaf279e.jpg",
+              "url": "https://s.yimg.com/lo/mysterio/api/bb179a51dd27922ec94a1ae247ef580d90f1df5255c2d4956f97e4651356d6f1/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fintellinews_516%2F3aaff917ab26462881e4c16744c320f6",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "IntelliNews",
+          "url": "https://www.intellinews.com/"
+        },
+        "canonicalUrl": {
+          "url": "http://www.intellinews.com/taiwans-tsmc-reaches-record-74-global-foundry-market-share/"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/articles/taiwans-tsmc-reaches-record-74-010627384.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "TSM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fe9820fa-95b3-3bc9-a218-d787e42a8dfa",
+      "content": {
+        "id": "fe9820fa-95b3-3bc9-a218-d787e42a8dfa",
+        "contentType": "STORY",
+        "title": "Taiwan Semiconductor Manufacturing vs. ASML: Which AI Stock Will Outperform in 2027?",
+        "description": null,
+        "summary": "TSMC and ASML are two of the most important companies in the semiconductor space.",
+        "pubDate": "2026-12-14T22:05:02Z",
+        "displayTime": "2026-12-14T22:05:02Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/motleyfool.com/58452c1c0866b0bcdabae558935163b2.jpg",
+          "originalWidth": 1400,
+          "originalHeight": 1050,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/motleyfool.com/58452c1c0866b0bcdabae558935163b2.jpg",
+              "width": 1400,
+              "height": 1050,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/6ebacc5bf086a596ffd33dc300a87fc660c500be885a785d39a41f1ca0b931ba/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F58452c1c0866b0bcdabae558935163b2.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -27999,10 +28179,10 @@
           "url": "http://www.fool.com/"
         },
         "canonicalUrl": {
-          "url": "https://www.fool.com/investing/2026/12/13/prediction-these-5-stocks-will-join-the-usd2-trillion-club-in-2027/"
+          "url": "https://www.fool.com/investing/2026/12/14/taiwan-semiconductor-manufacturing-vs-asml-which-ai-stock-will-outperform-in-2027/"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-5-stocks-join-2-155802632.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-vs-asml-220502418.html"
         },
         "finance": {
           "premiumFinance": {
@@ -28011,124 +28191,12 @@
           "stockTickers": [
             {
               "symbol": "TSM"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "3ebdafaf-78f4-3918-b051-2af3603c0223",
-      "content": {
-        "id": "3ebdafaf-78f4-3918-b051-2af3603c0223",
-        "contentType": "STORY",
-        "title": "Broadcom’s Mystery AI Chip Customer: “Perhaps the Fifth Is xAI,” per Susquehanna. That’s a Warning for Nvidia",
-        "description": null,
-        "summary": "Key TakeawaysBroadcom says it works with all five top US AI labs, and a Susquehanna analyst guessed that the unnamed one is SpaceX’s xAI. SpaceX just agreed to lease up to $51.",
-        "pubDate": "2026-12-13T13:35:36Z",
-        "displayTime": "2026-12-13T13:35:36Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/b82ccc7059fbd9fb0a0e069f2666d65d",
-          "originalWidth": 1280,
-          "originalHeight": 720,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/tikr_258/b82ccc7059fbd9fb0a0e069f2666d65d",
-              "width": 1280,
-              "height": 720,
-              "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/8a40bd05b6ff1795bccdb094bffd5ea315f9ad9314f1ae7dbc11ff9bade75ce0/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fb82ccc7059fbd9fb0a0e069f2666d65d",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "TIKR",
-          "url": "https://www.tikr.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/broadcoms-mystery-ai-chip-customer-perhaps-the-fifth-is-xai-per-susquehanna-thats-a-warning-for-nvidia?ref=yahoofinance&tlnk=yf-261213-jp738c27"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-mystery-ai-chip-customer-133536411.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "AVGO"
+              "symbol": "ASML"
             },
             {
               "symbol": "NVDA"
-            },
-            {
-              "symbol": "TSM"
-            },
-            {
-              "symbol": "SPCX"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "5cd41a0f-def8-3d28-8a24-05fd2202a808",
-      "content": {
-        "id": "5cd41a0f-def8-3d28-8a24-05fd2202a808",
-        "contentType": "STORY",
-        "title": "Lead Times for HBM Are “Lengthening, Not Shortening”, per Stephanie Aliaga. Bernstein’s Memory Peak Call Ignores That",
-        "description": null,
-        "summary": "Key TakeawaysBernstein downgraded Micron to Market Perform on Dec. 7 and cut its price target to $760 from $1,300, saying it expects DRAM prices to peak in about 12 months.",
-        "pubDate": "2026-12-13T13:08:04Z",
-        "displayTime": "2026-12-13T13:08:04Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/f4438865d40cbeee55170da8a9f29bce",
-          "originalWidth": 1280,
-          "originalHeight": 720,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/tikr_258/f4438865d40cbeee55170da8a9f29bce",
-              "width": 1280,
-              "height": 720,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/05cbda928f46e31b5fec6acf92e6c280bd5d78236a4d5c1ec3d8fab70162a002/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Ff4438865d40cbeee55170da8a9f29bce",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "TIKR",
-          "url": "https://www.tikr.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/lead-times-for-hbm-are-lengthening-not-shortening-per-stephanie-aliaga-bernsteins-memory-peak-call-ignores-that?ref=yahoofinance&tlnk=yf-261213-6c47f66v"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lead-times-hbm-lengthening-not-130804960.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "MU"
-            },
-            {
-              "symbol": "TSM"
             }
           ]
         }
@@ -28241,55 +28309,55 @@
     "executiveTeam": [],
     "maxAge": 86400,
     "priceHint": 2,
-    "previousClose": 2010.0,
-    "open": 2045.0,
-    "dayLow": 2030.0,
-    "dayHigh": 2080.0,
-    "regularMarketPreviousClose": 2010.0,
-    "regularMarketOpen": 2045.0,
-    "regularMarketDayLow": 2030.0,
-    "regularMarketDayHigh": 2080.0,
+    "previousClose": 2050.0,
+    "open": 2000.0,
+    "dayLow": 1995.0,
+    "dayHigh": 2015.0,
+    "regularMarketPreviousClose": 2050.0,
+    "regularMarketOpen": 2000.0,
+    "regularMarketDayLow": 1995.0,
+    "regularMarketDayHigh": 2015.0,
     "dividendRate": 26.0,
-    "dividendYield": 1.29,
+    "dividendYield": 1.27,
     "exDividendDate": 1804723200,
     "payoutRatio": 0.24620001,
     "fiveYearAvgDividendYield": 1.5,
     "beta": 1.236,
-    "trailingPE": 21.032112,
-    "forwardPE": 13.670947,
-    "volume": 27930642,
-    "regularMarketVolume": 27930642,
-    "averageVolume": 31466586,
-    "averageVolume10days": 32304661,
-    "averageDailyVolume10Day": 32304661,
-    "bid": 2050.0,
-    "ask": 2055.0,
+    "trailingPE": 20.519135,
+    "forwardPE": 13.337509,
+    "volume": 35017869,
+    "regularMarketVolume": 35017869,
+    "averageVolume": 31907514,
+    "averageVolume10days": 29227437,
+    "averageDailyVolume10Day": 29227437,
+    "bid": 1995.0,
+    "ask": 2000.0,
     "bidSize": 0,
     "askSize": 0,
-    "marketCap": 53161351970816,
+    "marketCap": 51864733220864,
     "fiftyTwoWeekLow": 1415.0,
     "fiftyTwoWeekHigh": 2590.0,
     "allTimeHigh": 2590.0,
     "allTimeLow": 26.918774,
-    "fulldayPrice": 2050.0,
-    "fulldayChange": 40.0,
-    "fulldayChangePercent": 1.9900497,
-    "priceToSalesTrailing12Months": 10.750923,
-    "fiftyDayAverage": 2308.0,
-    "twoHundredDayAverage": 2268.25,
+    "fulldayPrice": 2000.0,
+    "fulldayChange": -50.0,
+    "fulldayChangePercent": -2.4390242,
+    "priceToSalesTrailing12Months": 10.488705,
+    "fiftyDayAverage": 2299.0,
+    "twoHundredDayAverage": 2268.625,
     "trailingAnnualDividendRate": 28.0,
-    "trailingAnnualDividendYield": 0.013930349,
+    "trailingAnnualDividendYield": 0.013658537,
     "currency": "TWD",
     "tradeable": false,
-    "enterpriseValue": 49222153928704,
+    "enterpriseValue": 50259447250944,
     "profitMargins": 0.51116,
     "floatShares": 23651872822,
     "sharesOutstanding": 25932364970,
     "heldPercentInsiders": 0.0005,
-    "heldPercentInstitutions": 0.43405,
+    "heldPercentInstitutions": 0.43019,
     "impliedSharesOutstanding": 25932364970,
     "bookValue": 269.852,
-    "priceToBook": 7.596757,
+    "priceToBook": 7.4114704,
     "lastFiscalYearEnd": 1767139200,
     "nextFiscalYearEnd": 1798675200,
     "mostRecentQuarter": 1790726400,
@@ -28297,17 +28365,17 @@
     "netIncomeToCommon": 2527571476480,
     "trailingEps": 97.47,
     "forwardEps": 149.95303,
-    "pegRatio": 0.59,
+    "pegRatio": 0.6,
     "lastSplitFactor": "1.005:1",
     "lastSplitDate": 1247616000,
-    "enterpriseToRevenue": 9.954,
-    "enterpriseToEbitda": 13.672,
-    "52WeekChange": 0.38620687,
-    "SandP52WeekChange": 0.036625743,
+    "enterpriseToRevenue": 10.164,
+    "enterpriseToEbitda": 13.96,
+    "52WeekChange": 0.42857146,
+    "SandP52WeekChange": 0.027104855,
     "lastDividendValue": 9.0,
     "lastDividendDate": 1804723200,
     "quoteType": "EQUITY",
-    "currentPrice": 2050.0,
+    "currentPrice": 2000.0,
     "targetHighPrice": 5000.0,
     "targetLowPrice": 2700.0,
     "targetMeanPrice": 3417.0,
@@ -28342,50 +28410,50 @@
     "quoteSourceName": "Delayed Quote",
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
-    "exchange": "TAI",
-    "epsTrailingTwelveMonths": 97.47,
-    "epsForward": 149.95303,
-    "epsCurrentYear": 110.70286,
-    "priceEpsCurrentYear": 18.51804,
-    "fiftyDayAverageChange": -258.0,
-    "fiftyDayAverageChangePercent": -0.1117851,
-    "twoHundredDayAverageChange": -218.25,
-    "twoHundredDayAverageChangePercent": -0.096219555,
-    "cryptoTradeable": false,
-    "shortName": "TAIWAN SEMICONDUCTOR MANUFACTUR",
-    "longName": "Taiwan Semiconductor Manufacturing Company Limited",
-    "regularMarketChange": 40.0,
-    "regularMarketChangePercent": 1.9900497,
-    "regularMarketPrice": 2050.0,
-    "regularMarketDayRange": "2030.0 - 2080.0",
-    "marketState": "POSTPOST",
-    "hasPrePostMarketData": false,
-    "firstTradeDateMilliseconds": 946947600000,
-    "corporateActions": [],
-    "regularMarketTime": 1797226203,
-    "messageBoardId": "finmb_380075",
-    "exchangeTimezoneName": "Asia/Taipei",
-    "exchangeTimezoneShortName": "CST",
-    "gmtOffSetMilliseconds": 28800000,
-    "market": "tw_market",
-    "esgPopulated": false,
+    "regularMarketChange": -50.0,
+    "regularMarketChangePercent": -2.4390242,
+    "regularMarketPrice": 2000.0,
+    "regularMarketDayRange": "1995.0 - 2015.0",
     "fullExchangeName": "Taiwan",
-    "averageDailyVolume3Month": 31466586,
-    "fiftyTwoWeekLowChange": 635.0,
-    "fiftyTwoWeekLowChangePercent": 0.44876325,
+    "averageDailyVolume3Month": 31907514,
+    "fiftyTwoWeekLowChange": 585.0,
+    "fiftyTwoWeekLowChangePercent": 0.41342756,
     "fiftyTwoWeekRange": "1415.0 - 2590.0",
-    "fiftyTwoWeekHighChange": -540.0,
-    "fiftyTwoWeekHighChangePercent": -0.2084942,
-    "fiftyTwoWeekChangePercent": 38.620686,
+    "fiftyTwoWeekHighChange": -590.0,
+    "fiftyTwoWeekHighChangePercent": -0.22779922,
+    "fiftyTwoWeekChangePercent": 42.857147,
     "earningsTimestamp": 1792042200,
     "earningsTimestampStart": 1799920800,
     "earningsTimestampEnd": 1799920800,
     "earningsCallTimestampStart": 1792044000,
     "earningsCallTimestampEnd": 1792044000,
     "isEarningsDateEstimate": true,
+    "epsTrailingTwelveMonths": 97.47,
+    "epsForward": 149.95303,
+    "epsCurrentYear": 110.70286,
+    "priceEpsCurrentYear": 18.066381,
+    "fiftyDayAverageChange": -299.0,
+    "fiftyDayAverageChangePercent": -0.13005655,
+    "twoHundredDayAverageChange": -268.625,
+    "twoHundredDayAverageChangePercent": -0.118408725,
     "sourceInterval": 20,
     "exchangeDataDelayedBy": 20,
     "averageAnalystRating": "1.3 - Strong Buy",
+    "exchange": "TAI",
+    "hasPrePostMarketData": false,
+    "firstTradeDateMilliseconds": 946947600000,
+    "corporateActions": [],
+    "regularMarketTime": 1797312603,
+    "shortName": "TAIWAN SEMICONDUCTOR MANUFACTUR",
+    "longName": "Taiwan Semiconductor Manufacturing Company Limited",
+    "messageBoardId": "finmb_380075",
+    "exchangeTimezoneName": "Asia/Taipei",
+    "exchangeTimezoneShortName": "CST",
+    "gmtOffSetMilliseconds": 28800000,
+    "market": "tw_market",
+    "esgPopulated": false,
+    "marketState": "POSTPOST",
+    "cryptoTradeable": false,
     "isCMEFuture": false,
     "trailingPegRatio": null
   }
