@@ -1,7 +1,7 @@
 {
   "metadata": {
     "ticker": "META",
-    "ts": "2026-12-16T09:40:31.198063",
+    "ts": "2026-12-17T01:59:59.310500",
     "ver": "V10-Final-Union"
   },
   "fundamental_summary": {
@@ -136,46 +136,46 @@
     "executiveTeam": [],
     "maxAge": 86400,
     "priceHint": 2,
-    "previousClose": 659.14,
-    "open": 673.6,
-    "dayLow": 657.71,
-    "dayHigh": 678.4125,
-    "regularMarketPreviousClose": 659.14,
-    "regularMarketOpen": 673.6,
-    "regularMarketDayLow": 657.71,
-    "regularMarketDayHigh": 678.4125,
+    "previousClose": 657.72,
+    "open": 668.9,
+    "dayLow": 661.551,
+    "dayHigh": 681.27,
+    "regularMarketPreviousClose": 657.72,
+    "regularMarketOpen": 668.9,
+    "regularMarketDayLow": 661.551,
+    "regularMarketDayHigh": 681.27,
     "dividendRate": 2.1,
     "dividendYield": 0.32,
     "exDividendDate": 1797206400,
     "payoutRatio": 0.0716,
     "beta": 1.258,
-    "trailingPE": 22.440123,
-    "forwardPE": 18.497112,
-    "volume": 11810259,
-    "regularMarketVolume": 11810259,
-    "averageVolume": 20282839,
-    "averageVolume10days": 14981050,
-    "averageDailyVolume10Day": 14981050,
-    "bid": 668.0,
-    "ask": 664.08,
+    "trailingPE": 23.128965,
+    "forwardPE": 19.064919,
+    "volume": 13241535,
+    "regularMarketVolume": 13241535,
+    "averageVolume": 20198947,
+    "averageVolume10days": 14682490,
+    "averageDailyVolume10Day": 14682490,
+    "bid": 676.22,
+    "ask": 679.0,
     "bidSize": 1,
-    "askSize": 1,
-    "marketCap": 1681290821632,
+    "askSize": 2,
+    "marketCap": 1732901339136,
     "fiftyTwoWeekLow": 520.26,
     "fiftyTwoWeekHigh": 779.82,
     "allTimeHigh": 796.25,
     "allTimeLow": 17.55,
-    "fulldayPrice": 667.0452,
-    "fulldayChange": 9.325256,
-    "fulldayChangePercent": 1.4178156,
-    "priceToSalesTrailing12Months": 6.9588413,
-    "fiftyDayAverage": 653.122,
-    "twoHundredDayAverage": 627.48883,
+    "fulldayPrice": 677.91,
+    "fulldayChange": 23.860046,
+    "fulldayChangePercent": 3.6276908,
+    "priceToSalesTrailing12Months": 7.1724563,
+    "fiftyDayAverage": 651.4384,
+    "twoHundredDayAverage": 627.50964,
     "trailingAnnualDividendRate": 2.1,
-    "trailingAnnualDividendYield": 0.0031859693,
+    "trailingAnnualDividendYield": 0.003192848,
     "currency": "USD",
     "tradeable": false,
-    "enterpriseValue": 1713683955712,
+    "enterpriseValue": 1765294473216,
     "profitMargins": 0.31145,
     "floatShares": 2211225371,
     "sharesOutstanding": 2214472367,
@@ -190,7 +190,7 @@
     "shortPercentOfFloat": 0.026800001,
     "impliedSharesOutstanding": 2556241253,
     "bookValue": 106.567,
-    "priceToBook": 6.1718917,
+    "priceToBook": 6.3613496,
     "lastFiscalYearEnd": 1767139200,
     "nextFiscalYearEnd": 1798675200,
     "mostRecentQuarter": 1790726400,
@@ -199,17 +199,17 @@
     "trailingEps": 29.31,
     "forwardEps": 35.55798,
     "pegRatio": 1.41,
-    "enterpriseToRevenue": 7.093,
-    "enterpriseToEbitda": 14.749,
-    "52WeekChange": 0.0030282736,
-    "SandP52WeekChange": 0.027104855,
+    "enterpriseToRevenue": 7.307,
+    "enterpriseToEbitda": 15.193,
+    "52WeekChange": 0.012655854,
+    "SandP52WeekChange": 0.025594234,
     "lastDividendValue": 0.525,
     "lastDividendDate": 1797206400,
     "quoteType": "EQUITY",
-    "currentPrice": 657.72,
+    "currentPrice": 677.91,
     "targetHighPrice": 1050.0,
     "targetLowPrice": 685.0,
-    "targetMeanPrice": 842.9173,
+    "targetMeanPrice": 841.3071,
     "targetMedianPrice": 850.0,
     "recommendationMean": 1.39683,
     "recommendationKey": "strong_buy",
@@ -242,41 +242,33 @@
     "triggerable": true,
     "customPriceAlertConfidence": "HIGH",
     "exchange": "NMS",
+    "postMarketChangePercent": 0.18488546,
+    "postMarketPrice": 679.1633,
+    "postMarketChange": 1.2533569,
+    "regularMarketChange": 20.19,
+    "regularMarketChangePercent": 3.0697,
+    "regularMarketPrice": 677.91,
+    "regularMarketDayRange": "661.551 - 681.27",
+    "fullExchangeName": "NasdaqGS",
+    "averageDailyVolume3Month": 20198947,
+    "fiftyTwoWeekLowChange": 157.64996,
+    "fiftyTwoWeekLowChangePercent": 0.3030215,
+    "fiftyTwoWeekRange": "520.26 - 779.82",
+    "fiftyTwoWeekHighChange": -101.910034,
+    "fiftyTwoWeekHighChangePercent": -0.13068405,
+    "fiftyTwoWeekChangePercent": 1.2655854,
+    "dividendDate": 1797897600,
+    "cryptoTradeable": false,
     "corporateActions": [],
-    "preMarketTime": 1797413851,
-    "regularMarketTime": 1797368401,
+    "postMarketTime": 1797469029,
+    "regularMarketTime": 1797454801,
     "messageBoardId": "finmb_20765463",
     "exchangeTimezoneName": "America/New_York",
     "exchangeTimezoneShortName": "EST",
     "gmtOffSetMilliseconds": -18000000,
     "market": "us_market",
     "esgPopulated": false,
-    "marketState": "PRE",
-    "ipoExpectedDate": "2022-06-09",
-    "prevName": "Facebook, Inc.",
-    "nameChangeDate": "2026-12-15",
-    "averageAnalystRating": "1.4 - Strong Buy",
-    "cryptoTradeable": false,
-    "shortName": "Meta Platforms, Inc.",
-    "longName": "Meta Platforms, Inc.",
-    "hasPrePostMarketData": true,
-    "firstTradeDateMilliseconds": 1337347800000,
-    "preMarketChange": 9.325256,
-    "preMarketChangePercent": 1.4178156,
-    "preMarketPrice": 667.0452,
-    "regularMarketChange": -1.42004,
-    "regularMarketChangePercent": -0.215439,
-    "regularMarketPrice": 657.72,
-    "regularMarketDayRange": "657.71 - 678.4125",
-    "fullExchangeName": "NasdaqGS",
-    "averageDailyVolume3Month": 20282839,
-    "fiftyTwoWeekLowChange": 137.45996,
-    "fiftyTwoWeekLowChangePercent": 0.26421398,
-    "fiftyTwoWeekRange": "520.26 - 779.82",
-    "fiftyTwoWeekHighChange": -122.10004,
-    "fiftyTwoWeekHighChangePercent": -0.15657464,
-    "fiftyTwoWeekChangePercent": 0.30282736,
-    "dividendDate": 1797897600,
+    "marketState": "POSTPOST",
     "earningsTimestamp": 1792612800,
     "earningsTimestampStart": 1801083600,
     "earningsTimestampEnd": 1801083600,
@@ -286,13 +278,21 @@
     "epsTrailingTwelveMonths": 29.31,
     "epsForward": 35.55798,
     "epsCurrentYear": 29.35775,
-    "priceEpsCurrentYear": 22.403624,
-    "fiftyDayAverageChange": 4.5979614,
-    "fiftyDayAverageChangePercent": 0.007039973,
-    "twoHundredDayAverageChange": 30.23114,
-    "twoHundredDayAverageChangePercent": 0.048177972,
+    "priceEpsCurrentYear": 23.091347,
+    "fiftyDayAverageChange": 26.471558,
+    "fiftyDayAverageChangePercent": 0.04063555,
+    "twoHundredDayAverageChange": 50.40033,
+    "twoHundredDayAverageChangePercent": 0.08031802,
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 15,
+    "ipoExpectedDate": "2022-06-09",
+    "prevName": "Facebook, Inc.",
+    "nameChangeDate": "2026-12-16",
+    "averageAnalystRating": "1.4 - Strong Buy",
+    "shortName": "Meta Platforms, Inc.",
+    "longName": "Meta Platforms, Inc.",
+    "hasPrePostMarketData": true,
+    "firstTradeDateMilliseconds": 1337347800000,
     "displayName": "Meta Platforms",
     "isCMEFuture": false,
     "trailingPegRatio": null
@@ -1537,88 +1537,35 @@
       "Earnings Average": 8.71875,
       "Revenue High": 76065000000,
       "Revenue Low": 74010000000,
-      "Revenue Average": 75177889320
+      "Revenue Average": 75172740390
     }
   },
   "news": [
     {
-      "id": "febb61e0-b436-3374-8098-1a6fc3b37646",
+      "id": "6d39678f-32ce-4c03-a26e-b3b05c2d05e8",
       "content": {
-        "id": "febb61e0-b436-3374-8098-1a6fc3b37646",
+        "id": "6d39678f-32ce-4c03-a26e-b3b05c2d05e8",
         "contentType": "STORY",
-        "title": "Zacks Investment Ideas feature highlights: Anthropic, Google, Meta, Microsoft, Amazon and Oracle",
+        "title": "December outages: From Principal Financial to Meta, a running list as AI hacking fears grow",
         "description": null,
-        "summary": "Despite record-low AI sentiment, surging hyperscaler spending, resilient GPU demand and improving cash flow prospects signal long-term growth potential.",
-        "pubDate": "2026-12-16T07:50:00Z",
-        "displayTime": "2026-12-16T07:50:00Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": null,
-        "provider": {
-          "displayName": "Zacks",
-          "url": "http://www.zacks.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-075000502.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-075000502.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "ANT"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "GOOGN"
-            },
-            {
-              "symbol": "MSFT"
-            },
-            {
-              "symbol": "AMZN"
-            },
-            {
-              "symbol": "ORCL"
-            },
-            {
-              "symbol": "^NDX"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "23d53de3-b00d-3e1d-948d-7c51419b39c7",
-      "content": {
-        "id": "23d53de3-b00d-3e1d-948d-7c51419b39c7",
-        "contentType": "STORY",
-        "title": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
-        "description": null,
-        "summary": "BENGALURU, Dec 16 (Reuters) - Meta launched its Muse AI agent in India on Wednesday, bringing a tool that can shop, book travel and send emails for users through an app and WhatsApp in its biggest",
-        "pubDate": "2026-12-16T05:40:08Z",
-        "displayTime": "2026-12-16T05:40:08Z",
+        "summary": "There have been a handful of high-profile outages and cybersecurity incidents in the first half of December.",
+        "pubDate": "2026-12-14T19:31:24Z",
+        "displayTime": "2026-12-16T19:55:45Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/reuters.com/614c5333e6195ee2b795286bcb868adb.jpg_up.jpg",
-          "originalWidth": 1280,
-          "originalHeight": 784,
+          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/2026-12/96e350f6-b080-4b20-9bbe-fbc9b0949bc0",
+          "originalWidth": 6560,
+          "originalHeight": 4373,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/reuters.com/614c5333e6195ee2b795286bcb868adb.jpg_up.jpg",
-              "width": 1280,
-              "height": 784,
+              "url": "https://d29szjachogqwa.cloudfront.net/images/2026-12/96e350f6-b080-4b20-9bbe-fbc9b0949bc0",
+              "width": 6560,
+              "height": 4373,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/188d55368a5367169f5f2a3fd3d7984dcdb965d9e46229444bc92b814bfe640e/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F614c5333e6195ee2b795286bcb868adb.jpg_up.jpg",
+              "url": "https://s.yimg.com/lo/mysterio/api/ced8417d6c6bdac9229bf042fc18095e7f3b8de0c05a7ee1793a1ccedc6e75b2/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F96e350f6-b080-4b20-9bbe-fbc9b0949bc0",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -1626,318 +1573,14 @@
           ]
         },
         "provider": {
-          "displayName": "Reuters",
-          "url": "https://www.reuters.com/"
+          "displayName": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/"
         },
         "canonicalUrl": {
-          "url": "https://ca.finance.yahoo.com/news/meta-launches-muse-ai-agent-053501151.html"
+          "url": "https://finance.yahoo.com/markets/article/december-outages-from-principal-financial-to-meta-a-running-list-as-ai-hacking-fears-grow-193124048.html"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/news/meta-launches-muse-ai-agent-053501151.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "ANT"
-            },
-            {
-              "symbol": "OPAI.PVT"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "7c530ae5-9202-3c78-8b51-21930fd196b4",
-      "content": {
-        "id": "7c530ae5-9202-3c78-8b51-21930fd196b4",
-        "contentType": "STORY",
-        "title": "Anthropic CEO has a warning for Jensen Huang and Mark Zuckerberg",
-        "description": null,
-        "summary": "Dario Amodei is going toe to toe with Silicon Valley heavyweights.",
-        "pubDate": "2026-12-16T03:03:00Z",
-        "displayTime": "2026-12-16T03:03:00Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/thestreet_881/57abee553c2490ca4edde5d4f0f95c4e.jpg",
-          "originalWidth": 3840,
-          "originalHeight": 2560,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/thestreet_881/57abee553c2490ca4edde5d4f0f95c4e.jpg",
-              "width": 3840,
-              "height": 2560,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/03545182150687519495f4918a86987b55a74996c93b8d1467ac3a56b9299e53/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F57abee553c2490ca4edde5d4f0f95c4e.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "TheStreet",
-          "url": "https://www.thestreet.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.thestreet.com/technology/anthropic-ceo-has-a-warning-for-jensen-huang-and-mark-zuckerberg"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-warning-jensen-huang-030300908.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "ANT"
-            },
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "META"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "a3a7a0a9-dbbe-3af6-9cc3-ac2c2a8115fd",
-      "content": {
-        "id": "a3a7a0a9-dbbe-3af6-9cc3-ac2c2a8115fd",
-        "contentType": "STORY",
-        "title": "Amazon & Meta shares could rise before their free cash flow rebounds",
-        "description": null,
-        "summary": "Evercore’s Mark Mahaney sees a potential turning point for internet stocks if investors gain confidence that heavy AI spending will eventually pay off.",
-        "pubDate": "2026-12-16T02:56:41Z",
-        "displayTime": "2026-12-16T02:56:41Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/thestreet_881/236b3189e0b1b303332c65422d764be5.jpg",
-          "originalWidth": 3840,
-          "originalHeight": 2719,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/thestreet_881/236b3189e0b1b303332c65422d764be5.jpg",
-              "width": 3840,
-              "height": 2719,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/96495e905c3652b3d50e446ed63763fc29362fdd192cc9eb4ee138b6c0f0b0cf/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F236b3189e0b1b303332c65422d764be5.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "TheStreet",
-          "url": "https://www.thestreet.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.thestreet.com/investing/amazon-meta-shares-could-rise-before-their-free-cash-flow-rebounds"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-meta-shares-could-rise-025641149.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "AMZN"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "16ab2ac4-c859-3179-b291-14555c84a5bb",
-      "content": {
-        "id": "16ab2ac4-c859-3179-b291-14555c84a5bb",
-        "contentType": "STORY",
-        "title": "Stocks fall with energy shares, US Treasury yields dip",
-        "description": null,
-        "summary": "By Caroline Valetkevitch and Johann M Cherian Dec 15 (Reuters) - Major stock indexes fell on Tuesday as energy shares dropped with oil prices, while US Treasury yields dipped as the selloff in stocks",
-        "pubDate": "2026-12-15T23:45:19Z",
-        "displayTime": "2026-12-15T23:45:19Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/reuters.com/fd246358de3ee31f9037eaea2573384d.jpg_up.jpg",
-          "originalWidth": 1280,
-          "originalHeight": 941,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/reuters.com/fd246358de3ee31f9037eaea2573384d.jpg_up.jpg",
-              "width": 1280,
-              "height": 941,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/0fc6ce337fe2a7220ae765f9248348a637c2164326125f902f49f0da8b19abb9/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Ffd246358de3ee31f9037eaea2573384d.jpg_up.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Reuters",
-          "url": "https://www.reuters.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-near-3-week-020207579.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-near-3-week-020207579.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "^GSPC"
-            },
-            {
-              "symbol": "ORCL"
-            },
-            {
-              "symbol": "CL=F"
-            },
-            {
-              "symbol": "GOOGN"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "NVDA"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "4eacea05-6f2a-3014-803e-589eec3e06b3",
-      "content": {
-        "id": "4eacea05-6f2a-3014-803e-589eec3e06b3",
-        "contentType": "STORY",
-        "title": "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
-        "description": null,
-        "summary": "Key TakeawaysEvercore ISI’s Mark Mahaney named Amazon, Meta and Netflix his top three large-cap picks for 2027, calling the setup the most attractive he’s seen since 2023. Alphabet didn’t make his list, even though the stock trades at 19x forward earnings.",
-        "pubDate": "2026-12-15T22:50:56Z",
-        "displayTime": "2026-12-15T22:50:56Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/1a0cf0339ffb219d9b73f4f3c8e2f71d",
-          "originalWidth": 1280,
-          "originalHeight": 720,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/tikr_258/1a0cf0339ffb219d9b73f4f3c8e2f71d",
-              "width": 1280,
-              "height": 720,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/279fe35960755dcce6ab30d2b68597fdd544ee4123cc5b2ed7355c59668d2431/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F1a0cf0339ffb219d9b73f4f3c8e2f71d",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "TIKR",
-          "url": "https://www.tikr.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/amazon-meta-and-netflix-are-mark-mahaneys-top-three-picks-in-large-cap-time-to-buy?ref=yahoofinance&tlnk=yf-261215-67qp6wv9"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-meta-netflix-mark-mahaney-225056659.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "NFLX"
-            },
-            {
-              "symbol": "AMZN"
-            },
-            {
-              "symbol": "GOOGN"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "9c1114d3-7197-39d8-93d7-128fb199c3a7",
-      "content": {
-        "id": "9c1114d3-7197-39d8-93d7-128fb199c3a7",
-        "contentType": "STORY",
-        "title": "AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong",
-        "description": null,
-        "summary": "Key TakeawaysAI scientist Gary Marcus said on CNBC’s Fast Money that AI spending has risen about 1,000x in recent years, while the productivity gain is “basically none. ”Microsoft’s capital expenditures nearly quintupled to $116 billion in fiscal 2026, and Alphabet and Meta each guide to well over $100 billion this year.",
-        "pubDate": "2026-12-15T22:39:16Z",
-        "displayTime": "2026-12-15T22:39:16Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/d6aca17df2c3fc4c1ecb1848c39dc6b6",
-          "originalWidth": 1280,
-          "originalHeight": 720,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/tikr_258/d6aca17df2c3fc4c1ecb1848c39dc6b6",
-              "width": 1280,
-              "height": 720,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/ea47f62332fa53d55bd93a8ee54f809f3c94e8d38e61fc8f9f6f6ebd4af6999b/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fd6aca17df2c3fc4c1ecb1848c39dc6b6",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "TIKR",
-          "url": "https://www.tikr.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/ais-productivity-gain-is-basically-none-after-a-1000x-spending-jump-per-gary-marcus-microsoft-has-to-prove-him-wrong?ref=yahoofinance&tlnk=yf-261215-qc495p23"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/ai-productivity-gain-basically-none-223916591.html"
+          "url": "https://finance.yahoo.com/markets/article/december-outages-from-principal-financial-to-meta-a-running-list-as-ai-hacking-fears-grow-193124048.html"
         },
         "finance": {
           "premiumFinance": {
@@ -1948,46 +1591,46 @@
               "symbol": "MSFT"
             },
             {
+              "symbol": "PFG"
+            },
+            {
               "symbol": "META"
             },
             {
-              "symbol": "GOOGN"
+              "symbol": "AJB.L"
             },
             {
-              "symbol": "CRM"
-            },
-            {
-              "symbol": "ANET"
+              "symbol": "INDIGO.NS"
             }
           ]
         }
       }
     },
     {
-      "id": "16f55493-0616-32f4-b03a-2b2985bf5fc3",
+      "id": "f805ba7b-48d1-330b-a880-b143223ff3df",
       "content": {
-        "id": "16f55493-0616-32f4-b03a-2b2985bf5fc3",
+        "id": "f805ba7b-48d1-330b-a880-b143223ff3df",
         "contentType": "STORY",
-        "title": "Democratic Senators Introduce Bill To Tax AI Data Centers On Power Usage",
+        "title": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus",
         "description": null,
-        "summary": "Democratic Senators Elizabeth Warren and Lisa Blunt Rochester on Tuesday introduced a tiered electricity tax on large artificial intelligence data centers.",
-        "pubDate": "2026-12-15T21:59:28Z",
-        "displayTime": "2026-12-15T21:59:28Z",
+        "summary": "Anthropic PBC is reportedly in talks with lenders to raise about $17 billion to buy chips from Nvidia Corp, Bloomberg reported.",
+        "pubDate": "2026-12-17T00:34:19Z",
+        "displayTime": "2026-12-17T00:34:19Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/stocktwits_383/d08eb5ebd2ddae159b87ac07befe0b58",
+          "originalUrl": "https://media.zenfs.com/en/stocktwits_383/976ccdc2c0086fa2d6bbd98c5641cd5f.jpg_up.jpg",
           "originalWidth": 1280,
-          "originalHeight": 853,
+          "originalHeight": 854,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/stocktwits_383/d08eb5ebd2ddae159b87ac07befe0b58",
+              "url": "https://media.zenfs.com/en/stocktwits_383/976ccdc2c0086fa2d6bbd98c5641cd5f.jpg_up.jpg",
               "width": 1280,
-              "height": 853,
+              "height": 854,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/763c549a8e34623a9015e1fe7be80506c06d236eb1f9c89a1a20191ece43f57d/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fd08eb5ebd2ddae159b87ac07befe0b58",
+              "url": "https://s.yimg.com/lo/mysterio/api/e5eb98dc6fc9af850ea25d8f03161cfbfdc455afd98de9cc2e11669e6cd2304d/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F976ccdc2c0086fa2d6bbd98c5641cd5f.jpg_up.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -1999,10 +1642,10 @@
           "url": "https://stocktwits.com/"
         },
         "canonicalUrl": {
-          "url": "https://stocktwits.com/news-articles/markets/equity/democratic-senators-introduce-bill-to-tax-ai-data-centers-on-power-usage/cN5yLWGRaby"
+          "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-gain-amid-uptick-in-chipmaker-stocks-meta-ant-nvda-avgo-in-focus/cNdTUWSRac5"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/economy/policy/articles/democratic-senators-introduce-bill-tax-215928147.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-futures-gain-003419663.html"
         },
         "finance": {
           "premiumFinance": {
@@ -2010,46 +1653,247 @@
           },
           "stockTickers": [
             {
-              "symbol": "GOOGN"
+              "symbol": "^GSPC"
             },
             {
-              "symbol": "ORCL"
+              "symbol": "^DJI"
+            },
+            {
+              "symbol": "MU"
+            },
+            {
+              "symbol": "^IXIC"
+            },
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "NVDA"
+            },
+            {
+              "symbol": "AVGO"
+            },
+            {
+              "symbol": "^NDX"
+            },
+            {
+              "symbol": "AAPL"
+            },
+            {
+              "symbol": "SPY"
+            },
+            {
+              "symbol": "DIA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "aed3c09f-7638-3984-bfb1-a3576ceeaf9f",
+      "content": {
+        "id": "aed3c09f-7638-3984-bfb1-a3576ceeaf9f",
+        "contentType": "STORY",
+        "title": "Meta Reportedly Plans To Set Monthly AI Limits To Curb Compute Costs",
+        "description": null,
+        "summary": "Meta plans to enforce role-based monthly AI token allowances for full-time workers starting in January to control internal spending after surging usage, The Information reported.",
+        "pubDate": "2026-12-17T00:03:00Z",
+        "displayTime": "2026-12-17T00:03:00Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/stocktwits_383/0c0fe3ea7937d365b1ecd5bee802a027.jpg",
+          "originalWidth": 594,
+          "originalHeight": 396,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/stocktwits_383/0c0fe3ea7937d365b1ecd5bee802a027.jpg",
+              "width": 594,
+              "height": 396,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/8d9acb66db7375e4cd740f3e49c4ce740ca52d07b72f497d9de1e3cdac45906c/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F0c0fe3ea7937d365b1ecd5bee802a027.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Stocktwits",
+          "url": "https://stocktwits.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://stocktwits.com/news-articles/markets/equity/meta-reportedly-plans-to-set-monthly-ai-limits-to-curb-compute-costs/cNdTxZIRac2"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/meta-reportedly-plans-set-monthly-000300407.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "TSLA"
+            },
+            {
+              "symbol": "CRM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "7c6a22db-9e73-3850-ae1f-27e25b44ee64",
+      "content": {
+        "id": "7c6a22db-9e73-3850-ae1f-27e25b44ee64",
+        "contentType": "STORY",
+        "title": "Cathie Wood Just Sold $8 Million of Meta. I’d Hold, but Its Spending Plan Is the Risk",
+        "description": null,
+        "summary": "Key TakeawaysCathie Wood’s ARK Invest sold 11,984 Meta shares from the ARK Innovation ETF on Dec. 15.",
+        "pubDate": "2026-12-16T23:20:29Z",
+        "displayTime": "2026-12-16T23:20:29Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/3bf2db33e20343c5ef197a621200ac16",
+          "originalWidth": 1280,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/tikr_258/3bf2db33e20343c5ef197a621200ac16",
+              "width": 1280,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/c2e2b8238ecccd32e1ab1fa97d4fac3f252b399dcd9d75e68934bd0974a1bbc9/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F3bf2db33e20343c5ef197a621200ac16",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "TIKR",
+          "url": "https://www.tikr.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.tikr.com/blog/cathie-wood-just-sold-8-million-of-meta?ref=yahoofinance&tlnk=yf-261216-jq7r4cr8"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-just-sold-8-232029564.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "ARKK"
+            },
+            {
+              "symbol": "ANET"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "4a8550cb-95a0-3c66-9cbb-b3ee8dc8fb2c",
+      "content": {
+        "id": "4a8550cb-95a0-3c66-9cbb-b3ee8dc8fb2c",
+        "contentType": "STORY",
+        "title": "This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now",
+        "description": null,
+        "summary": "J.P. Morgan named Alphabet, Amazon, and Meta Platforms as its top internet stock picks for 2027.",
+        "pubDate": "2026-12-16T23:20:02Z",
+        "displayTime": "2026-12-16T23:20:02Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/motleyfool.com/fc25e74e2d4cab48c32ce7923aca9f23.png",
+          "originalWidth": 1400,
+          "originalHeight": 787,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/motleyfool.com/fc25e74e2d4cab48c32ce7923aca9f23.png",
+              "width": 1400,
+              "height": 787,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/84638ca9416a8ec98e8e336fe956af08310d3b90a61de04e40f5d7eb54779bed/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Ffc25e74e2d4cab48c32ce7923aca9f23.png",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Motley Fool",
+          "url": "http://www.fool.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.fool.com/investing/2026/12/16/this-wall-street-analyst-s-top-3-picks-for-2027-are-too-good-to-ignore-i-d-be-buying-all-3-of-these-ai-stock-right-now/"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-top-3-232002972.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "META"
             },
             {
               "symbol": "AMZN"
             },
             {
-              "symbol": "META"
+              "symbol": "GOOGN"
+            },
+            {
+              "symbol": "^GSPC"
             }
           ]
         }
       }
     },
     {
-      "id": "26e09dc2-9ce9-4316-a7fd-a3351b3356ba",
+      "id": "653c810d-f54e-4f88-b717-dfcba8855a69",
       "content": {
-        "id": "26e09dc2-9ce9-4316-a7fd-a3351b3356ba",
-        "contentType": "VIDEO",
-        "title": "Is Oracle proving that the AI buildout is still alive? 'Pieces are coming together'",
-        "description": "<p>Oracle stock (<a target=\"_blank\" rel=\"\" class=\"link\" href=\"https://finance.yahoo.com/quote/ORCL/\" data-i13n=\"cpos:1;pos:1\">ORCL</a>) climbed higher in Tuesday's regular trading hours after topping fiscal second quarter revenue estimates, driven by cloud computing demand.</p>\n<p>Citizens head of technology equity research Pat Walravens sits down with Deirdre Bosa to discuss whether this proves that demand for AI infrastructure is starting to materialize.</p>\n<p></p>",
-        "summary": "Oracle stock (ORCL) climbed higher in Tuesday's regular trading hours after topping fiscal second quarter revenue estimates, driven by cloud computing demand.\n\nCitizens head of technology equity research Pat Walravens sits down with Deirdre Bosa to discuss whether this proves that demand for AI infrastructure is starting to materialize.\n\n",
-        "pubDate": "2026-12-15T21:47:23Z",
-        "displayTime": "2026-12-15T21:47:23Z",
+        "id": "653c810d-f54e-4f88-b717-dfcba8855a69",
+        "contentType": "STORY",
+        "title": "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers",
+        "description": null,
+        "summary": "Just five end customers accounted for 50% of Broadcom's net revenue in fiscal 2026, up from 40% a year earlier, according to a new filing.",
+        "pubDate": "2026-12-16T22:35:56Z",
+        "displayTime": "2026-12-16T22:46:47Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/video-frame-1797371179999_5477.jpg_b0717e3e32ae26bf3f8c3ca58fb5f2b23df53388085cbe9e11cc0149551e5191.jpg",
-          "originalWidth": 1120,
-          "originalHeight": 630,
+          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/cc73d1ed-9d73-440b-84e4-935d3d425f17_1782feba00f386f8a52fd261b921efe487fd86178f925258e3e6a0e9aa3d072c.jpg",
+          "originalWidth": 5171,
+          "originalHeight": 2908,
           "resolutions": [
             {
-              "url": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/video-frame-1797371179999_5477.jpg_b0717e3e32ae26bf3f8c3ca58fb5f2b23df53388085cbe9e11cc0149551e5191.jpg",
-              "width": 1120,
-              "height": 630,
+              "url": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/cc73d1ed-9d73-440b-84e4-935d3d425f17_1782feba00f386f8a52fd261b921efe487fd86178f925258e3e6a0e9aa3d072c.jpg",
+              "width": 5171,
+              "height": 2908,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/20698e6cde7afe0bf55e513306009a7cb3bc85abf08bc15301e55d5c92e7e839/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1797371179999_5477.jpg_b0717e3e32ae26bf3f8c3ca58fb5f2b23df53388085cbe9e11cc0149551e5191.jpg",
+              "url": "https://s.yimg.com/lo/mysterio/api/a4088c59040502d2adda98af381a2bdb7d998e894fd309c3e127aeb20738491f/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fcc73d1ed-9d73-440b-84e4-935d3d425f17_1782feba00f386f8a52fd261b921efe487fd86178f925258e3e6a0e9aa3d072c.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -2057,87 +1901,291 @@
           ]
         },
         "provider": {
-          "displayName": "Yahoo Finance Video",
+          "displayName": "Yahoo Finance",
           "url": "https://finance.yahoo.com/"
         },
         "canonicalUrl": {
-          "url": "https://finance.yahoo.com/video/is-oracle-proving-that-the-ai-buildout-is-still-alive-pieces-are-coming-together-214723842.html"
+          "url": "https://finance.yahoo.com/markets/stocks/article/broadcom-partners-with-spacex-as-chipmaker-reveals-half-its-revenue-comes-from-5-customers-225402334.html"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/video/is-oracle-proving-that-the-ai-buildout-is-still-alive-pieces-are-coming-together-214723842.html"
+          "url": "https://finance.yahoo.com/markets/stocks/article/broadcom-partners-with-spacex-as-chipmaker-reveals-half-its-revenue-comes-from-5-customers-225402334.html"
         },
         "finance": {
           "premiumFinance": {
             "isPremiumNews": false
           },
           "stockTickers": [
+            {
+              "symbol": "AVGO"
+            },
+            {
+              "symbol": "GOOGN"
+            },
+            {
+              "symbol": "ANT"
+            },
+            {
+              "symbol": "SPCX"
+            },
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "OPAI.PVT"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "a65bc8bd-7690-3e31-beac-0da493c8bb22",
+      "content": {
+        "id": "a65bc8bd-7690-3e31-beac-0da493c8bb22",
+        "contentType": "STORY",
+        "title": "Why Warby Parker’s Lack of A-List Celebrities Is a Problem for Its AI Glasses",
+        "description": null,
+        "summary": "Store signage and social media marketing efforts have been more limited compared with rival smart glasses sellers, one Wall Street analyst says.",
+        "pubDate": "2026-12-16T22:34:00Z",
+        "displayTime": "2026-12-16T22:34:00Z",
+        "isHosted": false,
+        "previewUrl": "https://finance.yahoo.com/m/a65bc8bd-7690-3e31-beac-0da493c8bb22/why-warby-parker-s-lack-of.html",
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/Barrons.com/aebf83a665abebbdf2071daa023a8a91.jpg_up.jpg",
+          "originalWidth": 1440,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/Barrons.com/aebf83a665abebbdf2071daa023a8a91.jpg_up.jpg",
+              "width": 1440,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/7e08a490cb7595465747473f68effca1e04c58f62810dd923b1699d49d70fbcb/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2FBarrons.com%2Faebf83a665abebbdf2071daa023a8a91.jpg_up.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Barrons.com",
+          "url": "http://www.barrons.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.barrons.com/articles/warby-parker-lack-a-list-celebrity-ai-glasses-d377be79?siteid=yhoof2&yptr=yahoo"
+        },
+        "clickThroughUrl": null,
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "WRBY"
+            },
+            {
+              "symbol": "005930.KS"
+            },
+            {
+              "symbol": "GOOG"
+            },
+            {
+              "symbol": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "acf3b242-fc99-3750-887d-11c51cb39840",
+      "content": {
+        "id": "acf3b242-fc99-3750-887d-11c51cb39840",
+        "contentType": "STORY",
+        "title": "Meta Met Its 2026 Data Center Capacity Target Early and Is Already Building for 2027. That’s Great News for Nvidia",
+        "description": null,
+        "summary": "Key TakeawaysMeta said today that it met its 2026 data center capacity target ahead of year-end and is already building capacity for 2027. Meta’s early start on 2027 cuts against the view that AI spending peaks next year, which is great news for Nvidia and Arista Networks.",
+        "pubDate": "2026-12-16T22:21:24Z",
+        "displayTime": "2026-12-16T22:21:24Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/45fb40da994feff0f727f87d42d49463",
+          "originalWidth": 1280,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/tikr_258/45fb40da994feff0f727f87d42d49463",
+              "width": 1280,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/d42d69607274ed9d2ed998b76fa7cabee5a78d7ead621ada4c348cd0fdb425d6/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F45fb40da994feff0f727f87d42d49463",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "TIKR",
+          "url": "https://www.tikr.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.tikr.com/blog/meta-met-its-2026-data-center-capacity-target-early-and-is-already-building-for-2027-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-261216-w8x9mw59"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/articles/meta-met-2026-data-center-222124792.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "NVDA"
+            },
+            {
+              "symbol": "ANET"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "d987c5b6-b0ff-3fde-af79-2c4dae7d7850",
+      "content": {
+        "id": "d987c5b6-b0ff-3fde-af79-2c4dae7d7850",
+        "contentType": "STORY",
+        "title": "4 States Sue Anthropic, SpaceX, and OpenAI to Curb AI Development",
+        "description": null,
+        "summary": "The states want independent safety oversight and restrictions on the computing power AI companies can devote to developing more powerful models.",
+        "pubDate": "2026-12-16T21:30:00Z",
+        "displayTime": "2026-12-16T21:30:00Z",
+        "isHosted": false,
+        "previewUrl": "https://finance.yahoo.com/m/d987c5b6-b0ff-3fde-af79-2c4dae7d7850/4-states-sue-anthropic-.html",
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/Barrons.com/155a8e3bbb947799bd49316dedc51280.jpg_up.jpg",
+          "originalWidth": 1440,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/Barrons.com/155a8e3bbb947799bd49316dedc51280.jpg_up.jpg",
+              "width": 1440,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/419a40b1dbd6542595c422f052c0d17a584dff6be05db9f12972fb8aa29666bc/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2FBarrons.com%2F155a8e3bbb947799bd49316dedc51280.jpg_up.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Barrons.com",
+          "url": "http://www.barrons.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.barrons.com/articles/anthropic-spacex-openai-lawsuit-ai-safety-states-19aad6be?siteid=yhoof2&yptr=yahoo"
+        },
+        "clickThroughUrl": null,
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "ANT"
+            },
+            {
+              "symbol": "BABA"
+            },
+            {
+              "symbol": "GOOG"
+            },
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "SPCX"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "d6cd4288-d4bb-3b7e-8b35-0ded73839543",
+      "content": {
+        "id": "d6cd4288-d4bb-3b7e-8b35-0ded73839543",
+        "contentType": "STORY",
+        "title": "Why Are Tech Stocks Rallying Today?",
+        "description": null,
+        "summary": "It's been a brutal quarter so far for artificial-intelligence stocks.",
+        "pubDate": "2026-12-16T20:59:01Z",
+        "displayTime": "2026-12-16T20:59:01Z",
+        "isHosted": false,
+        "previewUrl": "https://finance.yahoo.com/m/d6cd4288-d4bb-3b7e-8b35-0ded73839543/why-are-tech-stocks-rallying.html",
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/wsj.com/7b2c285183be07ca3c4e8242b25a59a8.png_up.jpg",
+          "originalWidth": 1372,
+          "originalHeight": 721,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/wsj.com/7b2c285183be07ca3c4e8242b25a59a8.png_up.jpg",
+              "width": 1372,
+              "height": 721,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/741fa49619a3dc2a1a0efb35ad8b1a469c00cc258c52646e4f1c5af5a030eca5/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwsj.com%2F7b2c285183be07ca3c4e8242b25a59a8.png_up.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "The Wall Street Journal",
+          "url": "http://www.wsj.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026/card/why-are-tech-stocks-rallying-today--NqmyuA5zxLzNKoXcIy0e?siteid=yhoof2&yptr=yahoo"
+        },
+        "clickThroughUrl": null,
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "JBL"
+            },
             {
               "symbol": "ORCL"
             },
             {
-              "symbol": "META"
-            },
-            {
-              "symbol": "GOOGN"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "e2ae47ef-5a24-36e9-a568-36918bdabbb1",
-      "content": {
-        "id": "e2ae47ef-5a24-36e9-a568-36918bdabbb1",
-        "contentType": "STORY",
-        "title": "Elon Musk Says the AI Debt Crisis Is ‘Already Here.’ Here’s Why META Stock Is Rising Anyway.",
-        "description": null,
-        "summary": "Musk warned that even Meta struggles to borrow for AI, but investors bought the stock anyway, betting its huge ad business can fund the AI race.",
-        "pubDate": "2026-12-15T21:41:34Z",
-        "displayTime": "2026-12-15T21:41:34Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/barchart_com_477/ecdba7f18a7819e4c2a5a6de6eaa044f.jpg",
-          "originalWidth": 1600,
-          "originalHeight": 879,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/barchart_com_477/ecdba7f18a7819e4c2a5a6de6eaa044f.jpg",
-              "width": 1600,
-              "height": 879,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/bb021cebc96008d2ce2f415f03b37bbba78d712ec38a71dff12ae8a0b3de93ac/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbarchart_com_477%2Fecdba7f18a7819e4c2a5a6de6eaa044f.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Barchart",
-          "url": "https://www.barchart.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.barchart.com/story/news/9299044/elon-musk-says-the-ai-debt-crisis-is-already-here-heres-why-meta-stock-is-rising-anyway"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-says-ai-debt-214134217.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "APLD"
-            },
-            {
               "symbol": "ANT"
+            },
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "^GSPC"
+            },
+            {
+              "symbol": "MU"
+            },
+            {
+              "symbol": "SOX"
+            },
+            {
+              "symbol": "AAPL"
             }
           ]
         }
