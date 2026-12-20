@@ -1,7 +1,7 @@
 {
   "metadata": {
     "ticker": "META",
-    "ts": "2026-12-19T00:58:36.799456",
+    "ts": "2026-12-20T00:19:37.718921",
     "ver": "V10-Final-Union"
   },
   "fundamental_summary": {
@@ -153,9 +153,9 @@
     "forwardPE": 20.036572,
     "volume": 19636729,
     "regularMarketVolume": 19636729,
-    "averageVolume": 19988293,
-    "averageVolume10days": 15449660,
-    "averageDailyVolume10Day": 15449660,
+    "averageVolume": 19983678,
+    "averageVolume10days": 16055540,
+    "averageDailyVolume10Day": 16055540,
     "bid": 676.22,
     "ask": 718.0,
     "bidSize": 1,
@@ -165,12 +165,12 @@
     "fiftyTwoWeekHigh": 779.82,
     "allTimeHigh": 796.25,
     "allTimeLow": 17.55,
-    "fulldayPrice": 714.9729,
-    "fulldayChange": 11.172913,
-    "fulldayChangePercent": 1.5875125,
+    "fulldayPrice": 712.46,
+    "fulldayChange": 11.190002,
+    "fulldayChangePercent": 1.5899407,
     "priceToSalesTrailing12Months": 7.5380044,
-    "fiftyDayAverage": 649.8688,
-    "twoHundredDayAverage": 627.80414,
+    "fiftyDayAverage": 649.7002,
+    "twoHundredDayAverage": 628.0636,
     "trailingAnnualDividendRate": 2.1,
     "trailingAnnualDividendYield": 0.0029838022,
     "currency": "USD",
@@ -201,8 +201,8 @@
     "pegRatio": 1.5,
     "enterpriseToRevenue": 7.672,
     "enterpriseToEbitda": 15.953,
-    "52WeekChange": 0.06835461,
-    "SandP52WeekChange": 0.052981257,
+    "52WeekChange": 0.077037096,
+    "SandP52WeekChange": 0.061472774,
     "lastDividendValue": 0.525,
     "lastDividendDate": 1797206400,
     "quoteType": "EQUITY",
@@ -241,23 +241,34 @@
     "quoteSourceName": "Nasdaq Real Time Price",
     "triggerable": true,
     "customPriceAlertConfidence": "HIGH",
-    "postMarketChangePercent": 0.3527045,
-    "postMarketPrice": 714.9729,
-    "postMarketChange": 2.5128784,
-    "regularMarketChange": 8.66003,
-    "regularMarketChangePercent": 1.23047,
+    "exchange": "NMS",
+    "corporateActions": [],
+    "postMarketTime": 1797641981,
+    "regularMarketTime": 1797627600,
+    "messageBoardId": "finmb_20765463",
+    "exchangeTimezoneName": "America/New_York",
+    "exchangeTimezoneShortName": "EST",
+    "gmtOffSetMilliseconds": -18000000,
+    "market": "us_market",
+    "esgPopulated": false,
+    "marketState": "CLOSED",
+    "hasPrePostMarketData": true,
+    "firstTradeDateMilliseconds": 1337347800000,
+    "postMarketChangePercent": 0.3551032,
+    "postMarketPrice": 714.99,
+    "postMarketChange": 2.5299683,
+    "regularMarketChange": 8.660034,
+    "regularMarketChangePercent": 1.230468,
     "regularMarketPrice": 712.46,
     "regularMarketDayRange": "706.7015 - 716.38",
     "fullExchangeName": "NasdaqGS",
-    "averageDailyVolume3Month": 19988293,
+    "averageDailyVolume3Month": 19983678,
     "fiftyTwoWeekLowChange": 192.20001,
     "fiftyTwoWeekLowChangePercent": 0.3694307,
     "fiftyTwoWeekRange": "520.26 - 779.82",
     "fiftyTwoWeekHighChange": -67.359985,
     "fiftyTwoWeekHighChangePercent": -0.08637889,
-    "fiftyTwoWeekChangePercent": 6.8354607,
-    "exchange": "NMS",
-    "firstTradeDateMilliseconds": 1337347800000,
+    "fiftyTwoWeekChangePercent": 7.7037096,
     "dividendDate": 1797897600,
     "earningsTimestamp": 1792612800,
     "earningsTimestampStart": 1801083600,
@@ -269,30 +280,19 @@
     "epsForward": 35.55798,
     "epsCurrentYear": 29.35775,
     "priceEpsCurrentYear": 24.26821,
-    "fiftyDayAverageChange": 62.591248,
-    "fiftyDayAverageChangePercent": 0.09631367,
-    "twoHundredDayAverageChange": 84.65588,
-    "twoHundredDayAverageChangePercent": 0.13484442,
+    "fiftyDayAverageChange": 62.759827,
+    "fiftyDayAverageChangePercent": 0.09659813,
+    "twoHundredDayAverageChange": 84.39642,
+    "twoHundredDayAverageChangePercent": 0.1343756,
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 15,
     "ipoExpectedDate": "2022-06-09",
     "prevName": "Facebook, Inc.",
-    "marketState": "POST",
-    "messageBoardId": "finmb_20765463",
-    "exchangeTimezoneName": "America/New_York",
-    "exchangeTimezoneShortName": "EST",
-    "gmtOffSetMilliseconds": -18000000,
-    "market": "us_market",
-    "esgPopulated": false,
-    "corporateActions": [],
-    "postMarketTime": 1797641874,
-    "regularMarketTime": 1797627600,
-    "nameChangeDate": "2026-12-17",
+    "nameChangeDate": "2026-12-18",
     "averageAnalystRating": "1.4 - Strong Buy",
     "cryptoTradeable": false,
     "shortName": "Meta Platforms, Inc.",
     "longName": "Meta Platforms, Inc.",
-    "hasPrePostMarketData": true,
     "displayName": "Meta Platforms",
     "isCMEFuture": false,
     "trailingPegRatio": null
@@ -1597,6 +1597,553 @@
   },
   "news": [
     {
+      "id": "89aa833f-10a2-3870-9b1f-9ce36b3bf6a8",
+      "content": {
+        "id": "89aa833f-10a2-3870-9b1f-9ce36b3bf6a8",
+        "contentType": "STORY",
+        "title": "Tech Billionaire Marc Andreessen’s Firm Has 92% of Its $19.89 Billion Stock Portfolio in Just One Stock",
+        "description": null,
+        "summary": "A venture giant's latest filing looks like the boldest bet in finance, but the story behind it is far more ordinary. Before you copy that kind of concentration, see what it really says about risk, and where smaller investors can find space exposure.",
+        "pubDate": "2026-12-19T21:03:50Z",
+        "displayTime": "2026-12-19T21:03:50Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/cf75d972aca0feadd3ac1e265b8d6ed1.jpg",
+          "originalWidth": 1366,
+          "originalHeight": 768,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/24_7_wall_st__718/cf75d972aca0feadd3ac1e265b8d6ed1.jpg",
+              "width": 1366,
+              "height": 768,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/3500ba318339fff16dafee56ae2e81d4c1e05cba7f3e60841b0d2f7989dd6439/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Fcf75d972aca0feadd3ac1e265b8d6ed1.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "24/7 Wall St.",
+          "url": "https://247wallst.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://247wallst.com/investing/2026/12/19/tech-billionaire-marc-andreessens-firm-has-92-of-its-19-89-billion-stock-portfolio-in-just-one-stock/"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tech-billionaire-marc-andreessen-firm-210350416.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "SPCX"
+            },
+            {
+              "symbol": "RKLB"
+            },
+            {
+              "symbol": "FIG"
+            },
+            {
+              "symbol": "IRDM"
+            },
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "NAVN"
+            },
+            {
+              "symbol": "RVMD"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "122ccc82-3420-3db0-bb79-4f3c4219bfa3",
+      "content": {
+        "id": "122ccc82-3420-3db0-bb79-4f3c4219bfa3",
+        "contentType": "STORY",
+        "title": "Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes",
+        "description": null,
+        "summary": "Quick Read Cathie Wood’s ARK Invest continued trimming Nvidia, selling another $1.4 million in shares Wednesday after unloading roughly $42.2 million the previous session. ARK also reduced positions in Meta, Palantir and Amazon, raising questions about how the high-profile fund...",
+        "pubDate": "2026-12-19T19:00:07Z",
+        "displayTime": "2026-12-19T19:00:07Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/benzinga_79/b7cb208358ba0b5beceb3ef08b86ce8f.jpg",
+          "originalWidth": 1920,
+          "originalHeight": 1080,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/benzinga_79/b7cb208358ba0b5beceb3ef08b86ce8f.jpg",
+              "width": 1920,
+              "height": 1080,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/a1fed6d590680e0231d2847d1ca7907d562f0d42d6a7a4b8eeeeac8b87664f31/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2Fb7cb208358ba0b5beceb3ef08b86ce8f.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Benzinga",
+          "url": "https://www.benzinga.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-keeps-selling-nvidia-190007139.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-keeps-selling-nvidia-190007139.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "NVDA"
+            },
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "PLTR"
+            },
+            {
+              "symbol": "AMZN"
+            },
+            {
+              "symbol": "ARKK"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "b341ee31-1008-3eb8-bc13-9f992eb93bad",
+      "content": {
+        "id": "b341ee31-1008-3eb8-bc13-9f992eb93bad",
+        "contentType": "STORY",
+        "title": "Meta’s new AI video tool sends a signal to Meta stock investors",
+        "description": null,
+        "summary": "Meta’s new AI video model is aimed straight at the people who pay for its ads. The price says a lot about where Mark Zuckerberg thinks the money is.",
+        "pubDate": "2026-12-19T17:33:00Z",
+        "displayTime": "2026-12-19T17:33:00Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/thestreet_881/7e632bb131d4b42ec977a197dc11065b.jpg",
+          "originalWidth": 3840,
+          "originalHeight": 2560,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/thestreet_881/7e632bb131d4b42ec977a197dc11065b.jpg",
+              "width": 3840,
+              "height": 2560,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/39c378866ae1c2b5be66c3108da64f468c7824ac6d72b7db70bbaf15b51a9922/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F7e632bb131d4b42ec977a197dc11065b.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "TheStreet",
+          "url": "https://www.thestreet.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.thestreet.com/investing/stocks/metas-new-ai-video-tool-sends-a-signal-to-meta-stock-investors"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/meta-ai-video-tool-sends-173300893.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "571279be-b82f-3b01-9d13-2b8110b5c149",
+      "content": {
+        "id": "571279be-b82f-3b01-9d13-2b8110b5c149",
+        "contentType": "STORY",
+        "title": "What Does Meta (META) Face From A New UK WhatsApp AI Probe?",
+        "description": null,
+        "summary": "Meta Platforms (NasdaqGS:META) is facing a new UK Competition and Markets Authority antitrust probe into WhatsApp access for rival AI agents. The CMA inquiry focuses on whether Meta restricts third party AI assistants from integrating with WhatsApp while expanding its own Muse AI agent. At the same time, Meta is rolling out Muse AI through partnerships with platforms including Prisjakt and Trivago across commerce, travel and shopping. The CMA scrutiny of Muse AI inside WhatsApp matters, but...",
+        "pubDate": "2026-12-19T16:07:58Z",
+        "displayTime": "2026-12-19T16:07:58Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/simply_wall_st__316/e70faf69adb58a11417039c474d60f34.jpg",
+          "originalWidth": 1600,
+          "originalHeight": 900,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/simply_wall_st__316/e70faf69adb58a11417039c474d60f34.jpg",
+              "width": 1600,
+              "height": 900,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/231dfbf51d1cca0096bec1fec1610e257bbb84b1ec2ebe37a48385f638efd902/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Fe70faf69adb58a11417039c474d60f34.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Simply Wall St.",
+          "url": "https://simplywall.st/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/does-meta-meta-face-uk-160758793.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/does-meta-meta-face-uk-160758793.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "PJ.ST"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "f1d799f6-373b-3cc8-9115-5b76513d2d73",
+      "content": {
+        "id": "f1d799f6-373b-3cc8-9115-5b76513d2d73",
+        "contentType": "STORY",
+        "title": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index",
+        "description": null,
+        "summary": "Key TakeawaysGoldman Sachs’ Ben Snider said AI capital spending accounts for about half of S&P 500 earnings growth in 2026, with Nvidia alone driving about a quarter of it. That money comes from Microsoft, Meta, Alphabet and Amazon, and it lands as revenue at suppliers like Nvidia.",
+        "pubDate": "2026-12-19T15:52:08Z",
+        "displayTime": "2026-12-19T15:52:08Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/c8b8b134d0e745f1aa628ac37e334e34",
+          "originalWidth": 1280,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/tikr_258/c8b8b134d0e745f1aa628ac37e334e34",
+              "width": 1280,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/6b6b794732d5268b1bc81431a7d2db3c6520ff3e9be210a1774fc325071c0af4/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fc8b8b134d0e745f1aa628ac37e334e34",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "TIKR",
+          "url": "https://www.tikr.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.tikr.com/blog/ai-capex-is-about-half-of-sp-earnings-growth-in-2026-per-goldman-any-capex-cut-hits-the-whole-index?ref=yahoofinance&tlnk=yf-261219-mrh65fh9"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ai-capex-half-p-earnings-155208851.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "NVDA"
+            },
+            {
+              "symbol": "GOOGN"
+            },
+            {
+              "symbol": "MSFT"
+            },
+            {
+              "symbol": "AMZN"
+            },
+            {
+              "symbol": "^GSPC"
+            },
+            {
+              "symbol": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "78896f75-5a8c-39fd-9650-7cfed0a1b070",
+      "content": {
+        "id": "78896f75-5a8c-39fd-9650-7cfed0a1b070",
+        "contentType": "STORY",
+        "title": "Alphabet and Anthropic Could Face “a Strict Liability Standard” for AI Cyberattacks Under a Senate Bill",
+        "description": null,
+        "summary": "Key TakeawaysSen. Angus King’s bill would hold AI developers such as Alphabet and Anthropic strictly liable for cyberattacks on critical infrastructure that use their models, without proof of negligence.",
+        "pubDate": "2026-12-19T13:06:39Z",
+        "displayTime": "2026-12-19T13:06:39Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/aa287a8f52415c33034e005d015801fb",
+          "originalWidth": 1280,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/tikr_258/aa287a8f52415c33034e005d015801fb",
+              "width": 1280,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/af1f85a2fef68178e37d394fd9cc5503d3616b235139c33df60f0ad45cbaf923/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Faa287a8f52415c33034e005d015801fb",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "TIKR",
+          "url": "https://www.tikr.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.tikr.com/blog/alphabet-and-anthropic-could-face-a-strict-liability-standard-for-ai-cyberattacks-under-a-senate-bill?ref=yahoofinance&tlnk=yf-261219-x8chq263"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-anthropic-could-face-strict-130639240.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "GOOGN"
+            },
+            {
+              "symbol": "ANT"
+            },
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "MSFT"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "32121e9d-0c88-379b-a38e-14d3823c42df",
+      "content": {
+        "id": "32121e9d-0c88-379b-a38e-14d3823c42df",
+        "contentType": "STORY",
+        "title": "Meta’s 2027 Plan Is to Train a Model “in the Same Class as Today’s Leaders.” Meta’s Capex Isn’t Done",
+        "description": null,
+        "summary": "Key TakeawaysA reported internal memo puts training an AI model “in the same class as today’s leaders” among Meta’s 2027 goals, along with launching Muse for Enterprise in the first half of the year. That goal admits Meta’s models trail rivals such as Alphabet’s Gemini, and catching up points to more capital spending in 2027.",
+        "pubDate": "2026-12-19T13:06:37Z",
+        "displayTime": "2026-12-19T13:06:37Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/4e29a78f45fe33c1ca1e04acc23e3924",
+          "originalWidth": 1280,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/tikr_258/4e29a78f45fe33c1ca1e04acc23e3924",
+              "width": 1280,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/7f3e3e330d274da464a813c3941aa00e928a364bf323e3292446915847e1e82d/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F4e29a78f45fe33c1ca1e04acc23e3924",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "TIKR",
+          "url": "https://www.tikr.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.tikr.com/blog/metas-2027-plan-is-to-train-a-model-in-the-same-class-as-todays-leaders-metas-capex-isnt-done?ref=yahoofinance&tlnk=yf-261219-r6mj7749"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/meta-2027-plan-train-model-130637183.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "NVDA"
+            },
+            {
+              "symbol": "GOOGN"
+            },
+            {
+              "symbol": "ANET"
+            },
+            {
+              "symbol": "ETR"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "10aa1fae-0329-3474-ab6c-fb58eb183739",
+      "content": {
+        "id": "10aa1fae-0329-3474-ab6c-fb58eb183739",
+        "contentType": "STORY",
+        "title": "MarketBeat Week In Review - 12/14 - 12/18",
+        "description": null,
+        "summary": "A tech-led rally revives Santa Claus rally hopes ahead of the Dec. 23 PCE report, as MarketBeat recaps its most popular stock analyses from Hughes, Quirke, Markoch, Hasson, Miller, Reiff, Schmidt, Johnson, and Frank.",
+        "pubDate": "2026-12-19T12:00:00Z",
+        "displayTime": "2026-12-19T12:00:00Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/marketbeat_955/44201abc471f96a6a8b5d0bf5687ce50.jpg_up.jpg",
+          "originalWidth": 1290,
+          "originalHeight": 721,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/marketbeat_955/44201abc471f96a6a8b5d0bf5687ce50.jpg_up.jpg",
+              "width": 1290,
+              "height": 721,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/64ff72b51687c310d3ab9425cf12e81eb491a42357cf6dcfa1efcd26abf042b7/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmarketbeat_955%2F44201abc471f96a6a8b5d0bf5687ce50.jpg_up.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "MarketBeat",
+          "url": "https://www.marketbeat.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.marketbeat.com/articles/marketbeat-week-in-review-2026-12-14-12-18/?utm_source=yahoofinance&utm_medium=yahoofinance"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/marketbeat-week-review-12-14-120000017.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "^DJI"
+            },
+            {
+              "symbol": "COST"
+            },
+            {
+              "symbol": "^IXIC"
+            },
+            {
+              "symbol": "COST\nNYSE"
+            },
+            {
+              "symbol": "ORCL"
+            },
+            {
+              "symbol": "TSLA"
+            },
+            {
+              "symbol": "NET"
+            },
+            {
+              "symbol": "BAC"
+            },
+            {
+              "symbol": "PLTR"
+            },
+            {
+              "symbol": "NVDA"
+            },
+            {
+              "symbol": "RKLB"
+            },
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "AVGO"
+            },
+            {
+              "symbol": "ANT"
+            },
+            {
+              "symbol": "AAPL"
+            },
+            {
+              "symbol": "MU"
+            },
+            {
+              "symbol": "ZION"
+            },
+            {
+              "symbol": "UNFI"
+            },
+            {
+              "symbol": "MA"
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "0bafcd7b-9618-3949-b738-7da47008a429",
       "content": {
         "id": "0bafcd7b-9618-3949-b738-7da47008a429",
@@ -1697,506 +2244,6 @@
           "stockTickers": [
             {
               "symbol": "META"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "4862c3c4-746a-3287-8bac-01a93618b2ae",
-      "content": {
-        "id": "4862c3c4-746a-3287-8bac-01a93618b2ae",
-        "contentType": "STORY",
-        "title": "Warren Buffett’s Timeless Wisdom and AI’s Reality Check",
-        "description": null,
-        "summary": "A reflection on Warren Buffett’s incredible investing legacy, the lessons that will stand the test of time, and what’s next for Berkshire Hathaway.",
-        "pubDate": "2026-12-18T23:50:02Z",
-        "displayTime": "2026-12-18T23:50:02Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/motleyfool.com/c2cb4e0c988b9551eccf310fb8becb0d.jpg",
-          "originalWidth": 1280,
-          "originalHeight": 720,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/motleyfool.com/c2cb4e0c988b9551eccf310fb8becb0d.jpg",
-              "width": 1280,
-              "height": 720,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/10e903bd8cc9de8bd1afdb28affc48476461f01b792d3eee3bdb94fc1b3934f9/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fc2cb4e0c988b9551eccf310fb8becb0d.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Motley Fool",
-          "url": "http://www.fool.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.fool.com/investing/2026/12/18/warren-buffetts-timeless-wisdom-and-ais-reality-check/"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-timeless-wisdom-ai-235002974.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "BRK-B"
-            },
-            {
-              "symbol": "META"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "14564fd6-6f49-3c2a-bead-ab4e5a7251c6",
-      "content": {
-        "id": "14564fd6-6f49-3c2a-bead-ab4e5a7251c6",
-        "contentType": "STORY",
-        "title": "Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer.",
-        "description": null,
-        "summary": "Constellation Energy has gotten caught up in the AI trade, but these AI deals haven't actually kicked in just yet.",
-        "pubDate": "2026-12-18T23:05:01Z",
-        "displayTime": "2026-12-18T23:05:01Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/motleyfool.com/cefdd01a1704a05dd6dd1371e84f5e54.jpg",
-          "originalWidth": 1400,
-          "originalHeight": 933,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/motleyfool.com/cefdd01a1704a05dd6dd1371e84f5e54.jpg",
-              "width": 1400,
-              "height": 933,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/809fe23995b11bf1e566585949e88fc1f7ebde0761eecfb60cba11cf6de5ed88/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fcefdd01a1704a05dd6dd1371e84f5e54.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Motley Fool",
-          "url": "http://www.fool.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.fool.com/investing/2026/12/18/where-will-constellation-energy-stock-be-in-5-years-these-3-nuclear-deals-hold-the-answer/"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/where-constellation-energy-stock-5-230501230.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "CEG"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "GOOGN"
-            },
-            {
-              "symbol": "AMZN"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "9df59b68-1857-33c0-a7cf-ec0da86570ac",
-      "content": {
-        "id": "9df59b68-1857-33c0-a7cf-ec0da86570ac",
-        "contentType": "STORY",
-        "title": "Hedge Funds’ 5 Favorite Stocks Right Now",
-        "description": null,
-        "summary": "Chris Hohn’s TCI Fund Management generated $18.9 billion in profits for investors in 2025, according to Institutional Investor, and The Wall Street Journal reported that made it the most profitable hedge-fund firm of the year. Hohn’s main fund rose 27.8%, and Hohn himself earned $4.9 billion, a new record for an individual on Institutional Investor‘s […]",
-        "pubDate": "2026-12-18T22:37:39Z",
-        "displayTime": "2026-12-18T22:37:39Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/insidermonkey.com/e3382bce766b30a2dfad95dd204d3016.jpg",
-          "originalWidth": 1672,
-          "originalHeight": 941,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/insidermonkey.com/e3382bce766b30a2dfad95dd204d3016.jpg",
-              "width": 1672,
-              "height": 941,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/e6c476fb662291511d544e887c5d382d79ecfae99223a62d7ce68f35cb5502a5/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2Fe3382bce766b30a2dfad95dd204d3016.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Insider Monkey",
-          "url": "http://www.insidermonkey.com"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/hedge-funds-5-favorite-stocks-223739156.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/hedge-funds-5-favorite-stocks-223739156.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "GOOG"
-            },
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "MSFT"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "AMZN"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "135e3f13-f4e1-3226-98c7-73dc1e85f634",
-      "content": {
-        "id": "135e3f13-f4e1-3226-98c7-73dc1e85f634",
-        "contentType": "STORY",
-        "title": "The Bond Market Will Send You the Bill",
-        "description": null,
-        "summary": "Readers weigh in on the outlook for 2027, Jensen Huang’s future with Nvidia, and the case for animal testing vs. new approach methodologies.",
-        "pubDate": "2026-12-18T22:17:00Z",
-        "displayTime": "2026-12-18T22:17:00Z",
-        "isHosted": false,
-        "previewUrl": "https://finance.yahoo.com/m/135e3f13-f4e1-3226-98c7-73dc1e85f634/the-bond-market-will-send-you.html",
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/Barrons.com/18f2576e1a871f87504c228abf75c3c0.jpg_up.jpg",
-          "originalWidth": 1440,
-          "originalHeight": 720,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/Barrons.com/18f2576e1a871f87504c228abf75c3c0.jpg_up.jpg",
-              "width": 1440,
-              "height": 720,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/726124df8f24997978cf18828fc419f412439da8b2c7c142d258f259ed3ef2fe/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2FBarrons.com%2F18f2576e1a871f87504c228abf75c3c0.jpg_up.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Barrons.com",
-          "url": "http://www.barrons.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.barrons.com/articles/the-bond-market-will-send-you-the-bill-3e07eb1f?siteid=yhoof2&yptr=yahoo"
-        },
-        "clickThroughUrl": null,
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "GOOG"
-            },
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "META"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "192dc93f-2d31-4038-a4ad-b9c963407782",
-      "content": {
-        "id": "192dc93f-2d31-4038-a4ad-b9c963407782",
-        "contentType": "STORY",
-        "title": "Anthropic market cap tops $2 trillion as stock soars to record high",
-        "description": null,
-        "summary": "Anthropic finished the week with plenty to celebrate: The stock hit a record high, its six-day winning streak remains intact, and shares are poised to join a major index.",
-        "pubDate": "2026-12-18T22:10:09Z",
-        "displayTime": "2026-12-18T22:10:09Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/2026-11/4d0443a3-229d-443c-bb80-284050a1ee65",
-          "originalWidth": 2025,
-          "originalHeight": 1350,
-          "resolutions": [
-            {
-              "url": "https://d29szjachogqwa.cloudfront.net/images/2026-11/4d0443a3-229d-443c-bb80-284050a1ee65",
-              "width": 2025,
-              "height": 1350,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/7dd830b144cf353103e6b71d93c770411441346aba46cc2fe3a55e47c9e98ff3/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2F4d0443a3-229d-443c-bb80-284050a1ee65",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/markets/article/anthropic-market-cap-tops-2-trillion-as-stock-soars-to-record-high-221009618.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/article/anthropic-market-cap-tops-2-trillion-as-stock-soars-to-record-high-221009618.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "ANT"
-            },
-            {
-              "symbol": "TSM"
-            },
-            {
-              "symbol": "^NDX"
-            },
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "AVGO"
-            },
-            {
-              "symbol": "SPCX"
-            },
-            {
-              "symbol": "IVZ"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "8dbce8bf-b399-361b-a0e6-b627bff5e90d",
-      "content": {
-        "id": "8dbce8bf-b399-361b-a0e6-b627bff5e90d",
-        "contentType": "STORY",
-        "title": "“I’m Taking the Under” on $1.6 Trillion of AI Capex, Says Marathon’s CEO. Nvidia Has the Most to Lose",
-        "description": null,
-        "summary": "Key TakeawaysBruce Richards, head of CVC Marathon, said he doesn’t think capital markets can fund $1. 6 trillion to $1.",
-        "pubDate": "2026-12-18T21:12:43Z",
-        "displayTime": "2026-12-18T21:12:43Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/058fc4bb1b9f495a69ccec403f521067",
-          "originalWidth": 1280,
-          "originalHeight": 720,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/tikr_258/058fc4bb1b9f495a69ccec403f521067",
-              "width": 1280,
-              "height": 720,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/0e3c78a6afd1080412dd769cb2565d3329e7da813b0108ed5920bb86a5d90d07/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F058fc4bb1b9f495a69ccec403f521067",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "TIKR",
-          "url": "https://www.tikr.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/im-taking-the-under-on-1-6-trillion-of-ai-capex-says-marathons-ceo-nvidia-has-the-most-to-lose?ref=yahoofinance&tlnk=yf-261218-gwcpcq56"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/m-taking-under-1-6-211243973.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "MSFT"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "GOOGN"
-            },
-            {
-              "symbol": "AMZN"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "6bcb3664-0ca4-3af4-ba86-eb71282ffff3",
-      "content": {
-        "id": "6bcb3664-0ca4-3af4-ba86-eb71282ffff3",
-        "contentType": "STORY",
-        "title": "“Where Is the Money?” Meta and Microsoft Need More Cash to Fund the AI Buildout",
-        "description": null,
-        "summary": "Key TakeawaysRockefeller International chairman Ruchir Sharma says the AI boom has a “fundamental flaw”: the spending plans don’t say where the money comes from. Analysts expect Meta’s free cash flow to go from $43.",
-        "pubDate": "2026-12-18T20:43:11Z",
-        "displayTime": "2026-12-18T20:43:11Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/b5b404e498b9abb61dd0a4eb518e1271",
-          "originalWidth": 1280,
-          "originalHeight": 720,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/tikr_258/b5b404e498b9abb61dd0a4eb518e1271",
-              "width": 1280,
-              "height": 720,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/d5f0023e4808fdd5f2c7216f8d909233a0c8f770d3c4cf4b7422505e9ab60ec0/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fb5b404e498b9abb61dd0a4eb518e1271",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "TIKR",
-          "url": "https://www.tikr.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/where-is-the-money-meta-and-microsoft-need-more-cash-to-fund-the-ai-buildout?ref=yahoofinance&tlnk=yf-261218-x5mw24x4"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/where-money-meta-microsoft-more-204311955.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "MSFT"
-            },
-            {
-              "symbol": "GOOGN"
-            },
-            {
-              "symbol": "AMZN"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "0f80f1a8-ee40-3c71-a4a3-1f197c2da96d",
-      "content": {
-        "id": "0f80f1a8-ee40-3c71-a4a3-1f197c2da96d",
-        "contentType": "STORY",
-        "title": "What Does PayPal Holdings (PYPL) Hiring A New Product Chief Mean?",
-        "description": null,
-        "summary": "PayPal Holdings (NasdaqGS:PYPL) has appointed Meron Colbeci as Executive Vice President and Chief Product Officer, effective January 2027. Colbeci joins from Checkout.com, where he led product efforts focused on payments and merchant solutions. He previously held senior product leadership roles at Meta's Novi, SoFi, and an earlier stint at PayPal. By handing Checkout Solutions and the wider product group to Meron Colbeci, PayPal is signaling a fresh product direction. Find out what the 2...",
-        "pubDate": "2026-12-18T20:09:10Z",
-        "displayTime": "2026-12-18T20:09:10Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/simply_wall_st__316/8a4455c6939f19b32c24be59b8a5455a.jpg",
-          "originalWidth": 1600,
-          "originalHeight": 900,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/simply_wall_st__316/8a4455c6939f19b32c24be59b8a5455a.jpg",
-              "width": 1600,
-              "height": 900,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/e963b04435d66daf869b4d13e067b451af67ddc08ccf465d6e7765cbb5a9f8a6/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F8a4455c6939f19b32c24be59b8a5455a.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Simply Wall St.",
-          "url": "https://simplywall.st/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/does-paypal-holdings-pypl-hiring-200910357.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/does-paypal-holdings-pypl-hiring-200910357.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "PYPL"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "SOFI"
             }
           ]
         }
