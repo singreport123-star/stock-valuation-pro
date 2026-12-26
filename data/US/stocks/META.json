@@ -1,7 +1,7 @@
 {
   "metadata": {
     "ticker": "META",
-    "ts": "2026-12-25T02:01:35.057750",
+    "ts": "2026-12-26T01:57:43.492771",
     "ver": "V10-Final-Union"
   },
   "fundamental_summary": {
@@ -145,7 +145,7 @@
     "regularMarketDayLow": 729.51,
     "regularMarketDayHigh": 744.64,
     "dividendRate": 2.1,
-    "dividendYield": 0.3,
+    "dividendYield": 0.29,
     "exDividendDate": 1797206400,
     "payoutRatio": 0.0716,
     "beta": 1.258,
@@ -153,9 +153,9 @@
     "forwardPE": 20.72362,
     "volume": 5385109,
     "regularMarketVolume": 5385109,
-    "averageVolume": 18582901,
-    "averageVolume10days": 14969870,
-    "averageDailyVolume10Day": 14969870,
+    "averageVolume": 18258431,
+    "averageVolume10days": 14019070,
+    "averageDailyVolume10Day": 14019070,
     "bid": 734.43,
     "ask": 757.0,
     "bidSize": 1,
@@ -169,8 +169,8 @@
     "fulldayChange": 6.0300293,
     "fulldayChangePercent": 0.8257826,
     "priceToSalesTrailing12Months": 7.79648,
-    "fiftyDayAverage": 648.9126,
-    "twoHundredDayAverage": 629.25574,
+    "fiftyDayAverage": 648.8996,
+    "twoHundredDayAverage": 629.6659,
     "trailingAnnualDividendRate": 2.1,
     "trailingAnnualDividendYield": 0.0028758456,
     "currency": "USD",
@@ -185,7 +185,7 @@
     "dateShortInterest": 1795996800,
     "sharesPercentSharesOut": 0.0232,
     "heldPercentInsiders": 0.00166,
-    "heldPercentInstitutions": 0.78790003,
+    "heldPercentInstitutions": 0.78791,
     "shortRatio": 3.41,
     "shortPercentOfFloat": 0.026800001,
     "impliedSharesOutstanding": 2556241253,
@@ -198,11 +198,11 @@
     "netIncomeToCommon": 75249000448,
     "trailingEps": 29.31,
     "forwardEps": 35.55798,
-    "pegRatio": 1.54,
+    "pegRatio": 1.58,
     "enterpriseToRevenue": 7.931,
     "enterpriseToEbitda": 16.491,
-    "52WeekChange": 0.10090613,
-    "SandP52WeekChange": 0.0647192,
+    "52WeekChange": 0.11096203,
+    "SandP52WeekChange": 0.07229352,
     "lastDividendValue": 0.525,
     "lastDividendDate": 1797206400,
     "quoteType": "EQUITY",
@@ -242,20 +242,46 @@
     "triggerable": true,
     "customPriceAlertConfidence": "HIGH",
     "exchange": "NMS",
+    "corporateActions": [],
+    "postMarketTime": 1798149585,
+    "regularMarketTime": 1798135201,
+    "shortName": "Meta Platforms, Inc.",
+    "longName": "Meta Platforms, Inc.",
     "messageBoardId": "finmb_20765463",
     "exchangeTimezoneName": "America/New_York",
     "exchangeTimezoneShortName": "EST",
     "gmtOffSetMilliseconds": -18000000,
     "market": "us_market",
     "esgPopulated": false,
-    "shortName": "Meta Platforms, Inc.",
-    "corporateActions": [],
-    "longName": "Meta Platforms, Inc.",
-    "postMarketTime": 1798149585,
-    "regularMarketTime": 1798135201,
-    "marketState": "POSTPOST",
+    "fiftyDayAverageChange": 87.99042,
+    "fiftyDayAverageChangePercent": 0.13559943,
+    "twoHundredDayAverageChange": 107.22412,
+    "twoHundredDayAverageChangePercent": 0.17028733,
+    "sourceInterval": 15,
+    "exchangeDataDelayedBy": 15,
+    "ipoExpectedDate": "2022-06-09",
+    "prevName": "Facebook, Inc.",
+    "nameChangeDate": "2026-12-26",
+    "averageAnalystRating": "1.4 - Strong Buy",
+    "cryptoTradeable": false,
+    "marketState": "CLOSED",
+    "postMarketChangePercent": -0.08685348,
+    "postMarketPrice": 736.25,
+    "postMarketChange": -0.64001465,
+    "regularMarketChange": 6.67004,
+    "regularMarketChangePercent": 0.913429,
+    "regularMarketPrice": 736.89,
+    "regularMarketDayRange": "729.51 - 744.64",
+    "fullExchangeName": "NasdaqGS",
+    "hasPrePostMarketData": true,
+    "firstTradeDateMilliseconds": 1337347800000,
+    "averageDailyVolume3Month": 18258431,
+    "fiftyTwoWeekLowChange": 216.63,
+    "fiftyTwoWeekLowChangePercent": 0.41638798,
+    "fiftyTwoWeekRange": "520.26 - 779.82",
+    "fiftyTwoWeekHighChange": -42.929993,
     "fiftyTwoWeekHighChangePercent": -0.055051155,
-    "fiftyTwoWeekChangePercent": 10.090613,
+    "fiftyTwoWeekChangePercent": 11.096203,
     "dividendDate": 1797897600,
     "earningsTimestamp": 1792612800,
     "earningsTimestampStart": 1801083600,
@@ -267,32 +293,6 @@
     "epsForward": 35.55798,
     "epsCurrentYear": 29.35775,
     "priceEpsCurrentYear": 25.100357,
-    "fiftyDayAverageChange": 87.97742,
-    "fiftyDayAverageChangePercent": 0.13557668,
-    "twoHundredDayAverageChange": 107.63428,
-    "twoHundredDayAverageChangePercent": 0.17105013,
-    "sourceInterval": 15,
-    "exchangeDataDelayedBy": 15,
-    "ipoExpectedDate": "2022-06-09",
-    "prevName": "Facebook, Inc.",
-    "nameChangeDate": "2026-12-24",
-    "averageAnalystRating": "1.4 - Strong Buy",
-    "cryptoTradeable": false,
-    "hasPrePostMarketData": true,
-    "firstTradeDateMilliseconds": 1337347800000,
-    "postMarketChangePercent": -0.08685348,
-    "postMarketPrice": 736.25,
-    "postMarketChange": -0.64001465,
-    "regularMarketChange": 6.67004,
-    "regularMarketChangePercent": 0.913429,
-    "regularMarketPrice": 736.89,
-    "regularMarketDayRange": "729.51 - 744.64",
-    "fullExchangeName": "NasdaqGS",
-    "averageDailyVolume3Month": 18582901,
-    "fiftyTwoWeekLowChange": 216.63,
-    "fiftyTwoWeekLowChangePercent": 0.41638798,
-    "fiftyTwoWeekRange": "520.26 - 779.82",
-    "fiftyTwoWeekHighChange": -42.929993,
     "displayName": "Meta Platforms",
     "isCMEFuture": false,
     "trailingPegRatio": null
@@ -1597,107 +1597,30 @@
   },
   "news": [
     {
-      "id": "9a7b7082-d0f7-4965-ae73-bd568186d814",
+      "id": "287dcbd0-5b3d-3804-9429-df2937e686cf",
       "content": {
-        "id": "9a7b7082-d0f7-4965-ae73-bd568186d814",
-        "contentType": "VIDEO",
-        "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
-        "description": "<p>Yahoo Finance Executive Editor Brian Sozzi lays out three things that the Magnificent Seven needs in 2027 to turn it around after badly lagging the equal-weight S&P 500 in the fourth quarter.</p>",
-        "summary": "Yahoo Finance Executive Editor Brian Sozzi lays out three things that the Magnificent Seven needs in 2027 to turn it around after badly lagging the equal-weight S&amp;P 500 in the fourth quarter.",
-        "pubDate": "2026-12-24T14:57:02Z",
-        "displayTime": "2026-12-24T14:57:02Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/7edbc047-5d86-4fe4-ac92-588a47afb3c1_0474.jpeg",
-          "originalWidth": 1920,
-          "originalHeight": 1080,
-          "resolutions": [
-            {
-              "url": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/7edbc047-5d86-4fe4-ac92-588a47afb3c1_0474.jpeg",
-              "width": 1920,
-              "height": 1080,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/0dc6c11b44c38b82b54b28005066f3911923ab626a5af75784c1a777cd3bd731/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F7edbc047-5d86-4fe4-ac92-588a47afb3c1_0474.jpeg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Yahoo Finance Video",
-          "url": "https://finance.yahoo.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "TSLA"
-            },
-            {
-              "symbol": "MSFT"
-            },
-            {
-              "symbol": "AAPL"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "GOOGL"
-            },
-            {
-              "symbol": "SPCX"
-            },
-            {
-              "symbol": "GOOG"
-            },
-            {
-              "symbol": "^GSPC"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "909f5859-b3aa-3f27-a064-b448345058eb",
-      "content": {
-        "id": "909f5859-b3aa-3f27-a064-b448345058eb",
+        "id": "287dcbd0-5b3d-3804-9429-df2937e686cf",
         "contentType": "STORY",
-        "title": "Shopify Stock Is 74 Cents From a Record at 109 Times Earnings. Time to Take Profits?",
+        "title": "Billionaire George Soros’ Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
         "description": null,
-        "summary": "Shopify's quarterly numbers look strong, yet the stock has already sprinted past most analyst targets. One looming AI threat and one checkout screen could decide whether the rally holds or the market reprices it hard.",
-        "pubDate": "2026-12-24T21:02:44Z",
-        "displayTime": "2026-12-24T21:02:44Z",
+        "summary": "Soros Fund Management quietly rebalanced two giants of the AI trade last quarter, loading up on one and trimming the other. The numbers behind the shift reveal a growth-versus-price bet, and a catch that every follower should weigh.",
+        "pubDate": "2026-12-25T21:48:35Z",
+        "displayTime": "2026-12-25T21:48:35Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/99f6e8179cd91743c561efc1dd474bcc.jpg",
+          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/666e7ea8b31a320595c5d54701297fec.jpg",
           "originalWidth": 1366,
           "originalHeight": 767,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/24_7_wall_st__718/99f6e8179cd91743c561efc1dd474bcc.jpg",
+              "url": "https://media.zenfs.com/en/24_7_wall_st__718/666e7ea8b31a320595c5d54701297fec.jpg",
               "width": 1366,
               "height": 767,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/db5316efc3ca070a2b0d61609b75e1c0310718b0efde30de6a7cb72bf35bb25c/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F99f6e8179cd91743c561efc1dd474bcc.jpg",
+              "url": "https://s.yimg.com/lo/mysterio/api/cde596e7ba4575978742fab2c39cc05a5850e731ea3ce14f0e73618c70786168/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F666e7ea8b31a320595c5d54701297fec.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -1709,131 +1632,10 @@
           "url": "https://247wallst.com/"
         },
         "canonicalUrl": {
-          "url": "https://247wallst.com/investing/2026/12/24/shopify-stock-is-74-cents-from-a-record-at-109-times-earnings-time-to-take-profits/"
+          "url": "https://247wallst.com/investing/2026/12/25/billionaire-george-soros-fund-increased-its-stake-in-one-magnificent-seven-stock-by-596-while-cutting-another-by-26/"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/shopify-stock-74-cents-record-210244563.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "SHOP"
-            },
-            {
-              "symbol": "META"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "cd86de98-9492-3368-b53a-a119a5fd13c1",
-      "content": {
-        "id": "cd86de98-9492-3368-b53a-a119a5fd13c1",
-        "contentType": "STORY",
-        "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-        "description": null,
-        "summary": "By Saeed Azhar, Avinash P and Anjana Jayakrishnan Nair NEW YORK, Dec 24 (Reuters) - Wall Street ended higher on Thursday, with the main indexes posting weekly gains after a shortened Christmas Eve",
-        "pubDate": "2026-12-24T18:26:07Z",
-        "displayTime": "2026-12-24T18:26:07Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/reuters.com/4bca29faf57aff7ce785b42f618a0687.jpg_up.jpg",
-          "originalWidth": 1280,
-          "originalHeight": 853,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/reuters.com/4bca29faf57aff7ce785b42f618a0687.jpg_up.jpg",
-              "width": 1280,
-              "height": 853,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/675d355ae1e3c716e2ecdc7e04a74e4458c14b9deaa5a634c96466952ae3304d/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F4bca29faf57aff7ce785b42f618a0687.jpg_up.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Reuters",
-          "url": "https://www.reuters.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "GOOGN"
-            },
-            {
-              "symbol": "ANT"
-            },
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "MRVL"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "0ef28540-9360-4616-943a-e80d811f41ea",
-      "content": {
-        "id": "0ef28540-9360-4616-943a-e80d811f41ea",
-        "contentType": "VIDEO",
-        "title": "Apple reclaims title as most valuable company, re-approaches $5T",
-        "description": "<p>Apple (<a target=\"_blank\" rel=\"\" class=\"link\" href=\"https://finance.yahoo.com/quote/AAPL/\" data-i13n=\"cpos:1;pos:1\">AAPL</a>) is back at the top as the most valuable company in the world, as its market cap nears $5 trillion.</p>\n<p>Yahoo Finance Executive Editor Brian Sozzi assesses the tech giant's latest stock moves and performance.</p>",
-        "summary": "Apple (AAPL) is back at the top as the most valuable company in the world, as its market cap nears $5 trillion.\n\nYahoo Finance Executive Editor Brian Sozzi assesses the tech giant's latest stock moves and performance.",
-        "pubDate": "2026-12-24T18:24:43Z",
-        "displayTime": "2026-12-24T18:24:43Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/0c66a8ed-8847-405f-8794-824ad64385a0_e27a04eeea060c87c57327235cef1e8fae67fd9cc5163afea1a15bba70192f10.jpg",
-          "originalWidth": 2919,
-          "originalHeight": 1642,
-          "resolutions": [
-            {
-              "url": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/0c66a8ed-8847-405f-8794-824ad64385a0_e27a04eeea060c87c57327235cef1e8fae67fd9cc5163afea1a15bba70192f10.jpg",
-              "width": 2919,
-              "height": 1642,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/10004f8e1165c140d5040e4ce8ba844dcd572fca946239438397c5c0c44e37d1/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F0c66a8ed-8847-405f-8794-824ad64385a0_e27a04eeea060c87c57327235cef1e8fae67fd9cc5163afea1a15bba70192f10.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Yahoo Finance Video",
-          "url": "https://finance.yahoo.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-george-soros-fund-increased-214835727.html"
         },
         "finance": {
           "premiumFinance": {
@@ -1842,6 +1644,549 @@
           "stockTickers": [
             {
               "symbol": "AAPL"
+            },
+            {
+              "symbol": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "760f1b7b-acbd-3a17-999d-1ce45f3d45be",
+      "content": {
+        "id": "760f1b7b-acbd-3a17-999d-1ce45f3d45be",
+        "contentType": "STORY",
+        "title": "Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More",
+        "description": null,
+        "summary": "AMD's data center business is booming, yet a unanimous House vote and a Commerce Secretary's warning put its China revenue in the crosshairs. Three specific milestones could decide whether this volatile stock earns a bigger position or a hard second look.",
+        "pubDate": "2026-12-25T17:47:51Z",
+        "displayTime": "2026-12-25T17:47:51Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/31906370a742b7a1e1868a772e6df33e.jpg",
+          "originalWidth": 1366,
+          "originalHeight": 768,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/24_7_wall_st__718/31906370a742b7a1e1868a772e6df33e.jpg",
+              "width": 1366,
+              "height": 768,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/c20a07bffb6b3bf98bf861c7a2fc2126f4f09213d76fb37d3eeef9afd22c4fc1/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F31906370a742b7a1e1868a772e6df33e.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "24/7 Wall St.",
+          "url": "https://247wallst.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://247wallst.com/investing/2026/12/25/hold-amd-near-480-export-headlines-keep-volatility-high-heres-what-i-need-to-see-to-add-more/"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/hold-amd-near-480-export-174751086.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "AMD"
+            },
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "OPAI.PVT"
+            },
+            {
+              "symbol": "ORCL"
+            },
+            {
+              "symbol": "MSFT"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "390c97db-1240-3710-8ba3-6409b3cf81bb",
+      "content": {
+        "id": "390c97db-1240-3710-8ba3-6409b3cf81bb",
+        "contentType": "STORY",
+        "title": "Prediction: This Stock Could Double by the End of 2027",
+        "description": null,
+        "summary": "Oracle's cloud business is growing at triple digits, yet the stock has lost more than a third of its value this year. The gap between the two raises one question: what would have to go right for investors to change their minds?",
+        "pubDate": "2026-12-25T17:04:15Z",
+        "displayTime": "2026-12-25T17:04:15Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/04674bdd2c709b8833b418a00de59b65.jpg",
+          "originalWidth": 1920,
+          "originalHeight": 1080,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/24_7_wall_st__718/04674bdd2c709b8833b418a00de59b65.jpg",
+              "width": 1920,
+              "height": 1080,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/af1d445f92935ce42b1a657874a1d5a61961b0feb29e584370272e3c1e927e22/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F04674bdd2c709b8833b418a00de59b65.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "24/7 Wall St.",
+          "url": "https://247wallst.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://247wallst.com/investing/2026/12/25/prediction-this-stock-could-double-by-the-end-of-2027/"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-stock-could-double-end-170415515.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "ORCL"
+            },
+            {
+              "symbol": "^GSPC"
+            },
+            {
+              "symbol": "GOOGN"
+            },
+            {
+              "symbol": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "9c378776-ab88-3dc5-bece-e31f7d466ae8",
+      "content": {
+        "id": "9c378776-ab88-3dc5-bece-e31f7d466ae8",
+        "contentType": "STORY",
+        "title": "Dad Is 74 and Keeps $600,000 in CDs at the Bank Down the Street for Less Than 2%. A 10-Year Treasury Pays About 5%, or $19,000 More a Year. He Says He Sleeps Fine. Is He Wrong?",
+        "description": null,
+        "summary": "Dad has a few good reasons for sticking with his bank, and one of them is a tax trap that could cost him on Social Security. But a bigger risk may be hiding in the account he calls safe, and a simple fix exists.",
+        "pubDate": "2026-12-25T15:10:24Z",
+        "displayTime": "2026-12-25T15:10:24Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/07da15fd33b5bdbd535862cc5e9a46c3.jpg",
+          "originalWidth": 2560,
+          "originalHeight": 1707,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/24_7_wall_st__718/07da15fd33b5bdbd535862cc5e9a46c3.jpg",
+              "width": 2560,
+              "height": 1707,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/f486252c1e1d8250234c459943b0a0ced8b2f52ba35065316a18a9a166937629/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F07da15fd33b5bdbd535862cc5e9a46c3.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "24/7 Wall St.",
+          "url": "https://247wallst.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://247wallst.com/personal-finance/2026/12/25/dad-is-74-and-keeps-600000-in-cds-at-the-bank-down-the-street-for-less-than-2-a-10-year-treasury-pays-about-5-or-19000-more-a-year-he-says-he-sleeps-fine-is-he-wrong/"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/currencies/articles/dad-74-keeps-600-000-151024456.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ae399cca-b7f5-3c1c-8bc1-b151d9c7063f",
+      "content": {
+        "id": "ae399cca-b7f5-3c1c-8bc1-b151d9c7063f",
+        "contentType": "STORY",
+        "title": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.",
+        "description": null,
+        "summary": "From billion-dollar personal stakes to overwhelming voting power, new research explores how executive ownership, corporate control and unexpected leadership changes could shape investors' fortunes.",
+        "pubDate": "2026-12-25T14:34:01Z",
+        "displayTime": "2026-12-25T14:34:01Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/international_business_times_990/a924824081a482afe95c3085a251c4ce.jpg",
+          "originalWidth": 2500,
+          "originalHeight": 1667,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/international_business_times_990/a924824081a482afe95c3085a251c4ce.jpg",
+              "width": 2500,
+              "height": 1667,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/aef33e371806555e865d4e5ebae99611b684ec6cdbb19a9737ac16cf4ee3b0a8/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finternational_business_times_990%2Fa924824081a482afe95c3085a251c4ce.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "International Business Times",
+          "url": "https://www.ibtimes.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.ibtimes.com/ceo-departure-market-value-risk-study-3811076"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-tops-list-ceos-143401615.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "SPCX"
+            },
+            {
+              "symbol": "AAPL"
+            },
+            {
+              "symbol": "ANT"
+            },
+            {
+              "symbol": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "5ed3f4ff-dc29-30cd-83bb-07617501d1e2",
+      "content": {
+        "id": "5ed3f4ff-dc29-30cd-83bb-07617501d1e2",
+        "contentType": "STORY",
+        "title": "Anthropic Is Now Worth More Than Meta With 15% of Its Revenue",
+        "description": null,
+        "summary": "Anthropic has passed Meta in market value, yet one number says the two companies are nowhere near equals. Before the first earnings report lands, a paper loss, a compute bill, and an ad empire's cash flow show which valuation has firmer footing.",
+        "pubDate": "2026-12-25T14:03:47Z",
+        "displayTime": "2026-12-25T14:03:47Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/34675f3648fa52b96c1cfc8430366e9c",
+          "originalWidth": 2560,
+          "originalHeight": 1440,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/24_7_wall_st__718/34675f3648fa52b96c1cfc8430366e9c",
+              "width": 2560,
+              "height": 1440,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/47845d46e4f6d76e2ef2775e7fa142ae18161ef5d49292e2ee6be049fa10dca5/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F34675f3648fa52b96c1cfc8430366e9c",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "24/7 Wall St.",
+          "url": "https://247wallst.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://247wallst.com/investing/2026/12/25/anthropic-is-now-worth-more-than-meta-with-15-of-its-revenue/"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-now-worth-more-meta-140347178.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "ANT"
+            },
+            {
+              "symbol": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "29619ea7-5a4f-3082-8458-0a0970cb5437",
+      "content": {
+        "id": "29619ea7-5a4f-3082-8458-0a0970cb5437",
+        "contentType": "STORY",
+        "title": "Opinion: AI Debt Issuance Has “Finished With the First Period” of Three. Expect Far More Bonds From Meta and Oracle",
+        "description": null,
+        "summary": "Key TakeawaysJPMorgan Asset Management’s Kelsey Berro expects about $1. 5 trillion of AI-related debt over the next few years, and she says about a third of it has been issued.",
+        "pubDate": "2026-12-25T12:36:21Z",
+        "displayTime": "2026-12-25T12:36:21Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/b8ab0ab5e66ce98a6bd5051f35687776",
+          "originalWidth": 1280,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/tikr_258/b8ab0ab5e66ce98a6bd5051f35687776",
+              "width": 1280,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/50ffcaedfb4147a1414b7801de8246d58d668bcf179aaf2e79f46118341fc04f/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fb8ab0ab5e66ce98a6bd5051f35687776",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "TIKR",
+          "url": "https://www.tikr.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.tikr.com/blog/opinion-ai-debt-issuance-has-finished-with-the-first-period-of-three-expect-far-more-bonds-from-meta-and-oracle?ref=yahoofinance&tlnk=yf-261225-wxr4x8w5"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-ai-debt-issuance-finished-123621263.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "ORCL"
+            },
+            {
+              "symbol": "AMZN"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "bd66eef3-e6ff-3fcf-aa8e-d23553dd0ccd",
+      "content": {
+        "id": "bd66eef3-e6ff-3fcf-aa8e-d23553dd0ccd",
+        "contentType": "STORY",
+        "title": "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?",
+        "description": null,
+        "summary": "An IBT analysis of Amazon, Alphabet, Microsoft and Meta examines whether record infrastructure investments are translating into sustainable business returns.",
+        "pubDate": "2026-12-25T12:32:01Z",
+        "displayTime": "2026-12-25T12:32:01Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/international_business_times_990/3cf02dc7066e005c65a9cdc262cf3ae0.jpg",
+          "originalWidth": 2500,
+          "originalHeight": 1663,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/international_business_times_990/3cf02dc7066e005c65a9cdc262cf3ae0.jpg",
+              "width": 2500,
+              "height": 1663,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/5da1ac7a6bfe4db02ec1f8aee607d3482727d540171bc2bba2b6be1e0f46d2ce/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finternational_business_times_990%2F3cf02dc7066e005c65a9cdc262cf3ae0.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "International Business Times",
+          "url": "https://www.ibtimes.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.ibtimes.com/big-tech-ai-spending-free-cash-flow-decline-3811203"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/big-tech-nearly-doubled-capital-123201813.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "MSFT"
+            },
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "AMZN"
+            },
+            {
+              "symbol": "GOOGN"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "0736ab82-3b33-34d7-baba-5a9eec32a6ed",
+      "content": {
+        "id": "0736ab82-3b33-34d7-baba-5a9eec32a6ed",
+        "contentType": "STORY",
+        "title": "AI’s Build-Out Reaches “at Least 60% of the S&P 500,” per Steve Eisman. Index Holders Own the AI Trade Regardless",
+        "description": null,
+        "summary": "Key TakeawaysSteve Eisman counts at least 60% of the S&P 500 as tied to AI once power, industrial and financial companies join tech giants like Alphabet, Meta and Amazon. An S&P 500 fund can’t diversify away from that, so its holders own the AI trade whether they chose it or not.",
+        "pubDate": "2026-12-25T12:06:23Z",
+        "displayTime": "2026-12-25T12:06:23Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/75c101f50dc5683bf2eee417105778a5",
+          "originalWidth": 1280,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/tikr_258/75c101f50dc5683bf2eee417105778a5",
+              "width": 1280,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/0b5b9fe5ee8c9ae8ed3f552432ed433986e33bae986e652151961c9529c3746e/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F75c101f50dc5683bf2eee417105778a5",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "TIKR",
+          "url": "https://www.tikr.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.tikr.com/blog/ais-build-out-reaches-at-least-60-of-the-sp-500-per-steve-eisman-index-holders-own-the-ai-trade-regardless?ref=yahoofinance&tlnk=yf-261225-wj398vc8"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ai-build-reaches-least-60-120623773.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "^GSPC"
+            },
+            {
+              "symbol": "AMZN"
+            },
+            {
+              "symbol": "GOOGN"
+            },
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "NVDA"
+            },
+            {
+              "symbol": "GEV"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "9a8fde8d-1597-3faa-8abe-994de498cb58",
+      "content": {
+        "id": "9a8fde8d-1597-3faa-8abe-994de498cb58",
+        "contentType": "STORY",
+        "title": "AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny",
+        "description": null,
+        "summary": "Recent developments in the AI chip market have seen significant changes in financial practices among major players, with Nvidia reportedly offering extended payment terms to key clients like Amazon and Meta for their high-end AI chips. These terms have granted up to 364 days for payments from Amazon and 90 days from Meta, diverging from Nvidia's typical payment requirements. This move appears amid heightened scrutiny and pending legal action concerning Nvidia's financial reporting and...",
+        "pubDate": "2026-12-25T11:37:15Z",
+        "displayTime": "2026-12-25T11:37:15Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/simply_wall_st__316/e6251d5b66a3d9915d9c3c1b9b27c900.jpg",
+          "originalWidth": 1600,
+          "originalHeight": 900,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/simply_wall_st__316/e6251d5b66a3d9915d9c3c1b9b27c900.jpg",
+              "width": 1600,
+              "height": 900,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/fa5dfc290cc5b9863ba1a1e203e278aaff7a132035f2dbd88b207e4ddb87a4bc/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Fe6251d5b66a3d9915d9c3c1b9b27c900.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Simply Wall St.",
+          "url": "https://simplywall.st/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-nvidia-shifts-113715784.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-nvidia-shifts-113715784.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "NVDA"
             },
             {
               "symbol": "AMZN"
@@ -1850,286 +2195,13 @@
               "symbol": "META"
             },
             {
-              "symbol": "GOOGN"
+              "symbol": "AMD"
             },
             {
-              "symbol": "MSFT"
+              "symbol": "MU"
             },
             {
-              "symbol": "IBM"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "43fdfbbe-5281-3236-b83a-450d78f16341",
-      "content": {
-        "id": "43fdfbbe-5281-3236-b83a-450d78f16341",
-        "contentType": "STORY",
-        "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
-        "description": null,
-        "summary": "Google's custom chips are becoming a business in their own right.",
-        "pubDate": "2026-12-24T17:38:44Z",
-        "displayTime": "2026-12-24T17:38:44Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": null,
-        "provider": {
-          "displayName": "GuruFocus.com",
-          "url": "http://www.gurufocus.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-sees-38-upside-173844265.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-sees-38-upside-173844265.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "GOOGN"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "AAPL"
-            },
-            {
-              "symbol": "ANT"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "b1a62c74-1452-337d-872e-b52a56b890a2",
-      "content": {
-        "id": "b1a62c74-1452-337d-872e-b52a56b890a2",
-        "contentType": "STORY",
-        "title": "Dan Ives' Bold Google Stock Forecast Hinges on Two Bets",
-        "description": null,
-        "summary": "Google's custom AI chips are becoming a business themselves.",
-        "pubDate": "2026-12-24T17:38:28Z",
-        "displayTime": "2026-12-24T17:38:28Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": null,
-        "provider": {
-          "displayName": "GuruFocus.com",
-          "url": "http://www.gurufocus.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-bold-google-stock-173828266.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/dan-ives-bold-google-stock-173828266.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "GOOGN"
-            },
-            {
-              "symbol": "AAPL"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "ANT"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "18952db8-66a8-303d-89b6-f5523b1c5161",
-      "content": {
-        "id": "18952db8-66a8-303d-89b6-f5523b1c5161",
-        "contentType": "STORY",
-        "title": "Worrying News For Meta Stock Fans",
-        "description": null,
-        "summary": "A Dutch court has dealt Meta a sharp blow by ordering smart glasses sales halted over covert filming risks",
-        "pubDate": "2026-12-24T17:37:40Z",
-        "displayTime": "2026-12-24T17:37:40Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": null,
-        "provider": {
-          "displayName": "GuruFocus.com",
-          "url": "http://www.gurufocus.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/worrying-news-meta-stock-fans-173740537.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/worrying-news-meta-stock-fans-173740537.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "META"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "432f43e3-f138-3bff-a950-20aeb22f4600",
-      "content": {
-        "id": "432f43e3-f138-3bff-a950-20aeb22f4600",
-        "contentType": "STORY",
-        "title": "Sector Update: Tech Stocks Mixed Thursday Afternoon",
-        "description": null,
-        "summary": "Tech stocks were higher Thursday afternoon, with the State Street Technology Select Sector SPDR ETF",
-        "pubDate": "2026-12-24T16:58:42Z",
-        "displayTime": "2026-12-24T16:58:42Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": null,
-        "provider": {
-          "displayName": "MT Newswires",
-          "url": "https://www.mtnewswires.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-mixed-thursday-165842504.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-mixed-thursday-165842504.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": true
-          },
-          "stockTickers": [
-            {
-              "symbol": "ANT"
-            },
-            {
-              "symbol": "XLK"
-            },
-            {
-              "symbol": "XSD"
-            },
-            {
-              "symbol": "META"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "5f24bc82-5d63-3a88-9b91-2e72e5d5e952",
-      "content": {
-        "id": "5f24bc82-5d63-3a88-9b91-2e72e5d5e952",
-        "contentType": "STORY",
-        "title": "When Do I Have to Start Taking IRA Withdrawals?",
-        "description": null,
-        "summary": "If you're in your late fifties to early seventies and much of your savings sits in a traditional IRA, the tax rules will one day make you take some out each year. That day is close for some of you and years off for others. Unless you have already started, this December is for planning when your withdrawals begin, what a missed one costs and how you could take them.",
-        "pubDate": "2026-12-24T16:55:24Z",
-        "displayTime": "2026-12-24T16:55:24Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/trefis_142/2036436d2d14741aeb8920ffb9607f31.jpg",
-          "originalWidth": 2560,
-          "originalHeight": 1708,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/trefis_142/2036436d2d14741aeb8920ffb9607f31.jpg",
-              "width": 2560,
-              "height": 1708,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/0ce9740a1467cd96c2a942315bc267807558d4269eb51a37ef09002638f71e8e/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2F2036436d2d14741aeb8920ffb9607f31.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Trefis",
-          "url": "https://www.trefis.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.trefis.com/stock/spy/articles/638383/when-do-i-have-to-start-taking-ira-withdrawals/2026-12-24"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/currencies/articles/start-taking-ira-withdrawals-165524642.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "SPY"
-            },
-            {
-              "symbol": "BRK-B"
-            },
-            {
-              "symbol": "META"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "7abe6fe5-394a-3346-85b8-c64e502763de",
-      "content": {
-        "id": "7abe6fe5-394a-3346-85b8-c64e502763de",
-        "contentType": "STORY",
-        "title": "Top Midday Stories: Singapore to Charge Firm in Nvidia Chip Probe; SpaceX Lifts Starlink Speed Cap in Ukraine",
-        "description": null,
-        "summary": "All three major US stock indexes rose in late-morning trading Thursday ahead of the long holiday wee",
-        "pubDate": "2026-12-24T16:54:12Z",
-        "displayTime": "2026-12-24T16:54:12Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": null,
-        "provider": {
-          "displayName": "MT Newswires",
-          "url": "https://www.mtnewswires.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-singapore-charge-165412742.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-singapore-charge-165412742.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": true
-          },
-          "stockTickers": [
-            {
-              "symbol": "SPCX"
-            },
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "ARES"
-            },
-            {
-              "symbol": "XIFR"
+              "symbol": "AVGO"
             }
           ]
         }
