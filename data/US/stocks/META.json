@@ -1,7 +1,7 @@
 {
   "metadata": {
     "ticker": "META",
-    "ts": "2026-12-26T01:57:43.492771",
+    "ts": "2026-12-27T01:07:49.549716",
     "ver": "V10-Final-Union"
   },
   "fundamental_summary": {
@@ -150,7 +150,7 @@
     "payoutRatio": 0.0716,
     "beta": 1.258,
     "trailingPE": 25.14125,
-    "forwardPE": 20.72362,
+    "forwardPE": 20.723978,
     "volume": 5385109,
     "regularMarketVolume": 5385109,
     "averageVolume": 18258431,
@@ -179,15 +179,15 @@
     "profitMargins": 0.31145,
     "floatShares": 2211225371,
     "sharesOutstanding": 2214472367,
-    "sharesShort": 59306095,
-    "sharesShortPriorMonth": 75483549,
-    "sharesShortPreviousMonthDate": 1793318400,
-    "dateShortInterest": 1795996800,
-    "sharesPercentSharesOut": 0.0232,
+    "sharesShort": 56445257,
+    "sharesShortPriorMonth": 59889736,
+    "sharesShortPreviousMonthDate": 1794528000,
+    "dateShortInterest": 1797292800,
+    "sharesPercentSharesOut": 0.0221,
     "heldPercentInsiders": 0.00166,
-    "heldPercentInstitutions": 0.78791,
-    "shortRatio": 3.41,
-    "shortPercentOfFloat": 0.026800001,
+    "heldPercentInstitutions": 0.7878,
+    "shortRatio": 3.72,
+    "shortPercentOfFloat": 0.0255,
     "impliedSharesOutstanding": 2556241253,
     "bookValue": 106.567,
     "priceToBook": 6.914805,
@@ -197,12 +197,12 @@
     "earningsQuarterlyGrowth": 2.64,
     "netIncomeToCommon": 75249000448,
     "trailingEps": 29.31,
-    "forwardEps": 35.55798,
+    "forwardEps": 35.55736,
     "pegRatio": 1.58,
     "enterpriseToRevenue": 7.931,
     "enterpriseToEbitda": 16.491,
-    "52WeekChange": 0.11096203,
-    "SandP52WeekChange": 0.07229352,
+    "52WeekChange": 0.11872053,
+    "SandP52WeekChange": 0.076051235,
     "lastDividendValue": 0.525,
     "lastDividendDate": 1797206400,
     "quoteType": "EQUITY",
@@ -241,18 +241,47 @@
     "quoteSourceName": "Nasdaq Real Time Price",
     "triggerable": true,
     "customPriceAlertConfidence": "HIGH",
+    "hasPrePostMarketData": true,
+    "firstTradeDateMilliseconds": 1337347800000,
     "exchange": "NMS",
+    "postMarketChangePercent": -0.08685348,
+    "postMarketPrice": 736.25,
+    "postMarketChange": -0.64001465,
+    "regularMarketChange": 6.67004,
+    "regularMarketChangePercent": 0.913429,
+    "regularMarketPrice": 736.89,
+    "regularMarketDayRange": "729.51 - 744.64",
+    "marketState": "CLOSED",
+    "shortName": "Meta Platforms, Inc.",
+    "longName": "Meta Platforms, Inc.",
     "corporateActions": [],
     "postMarketTime": 1798149585,
     "regularMarketTime": 1798135201,
-    "shortName": "Meta Platforms, Inc.",
-    "longName": "Meta Platforms, Inc.",
     "messageBoardId": "finmb_20765463",
     "exchangeTimezoneName": "America/New_York",
     "exchangeTimezoneShortName": "EST",
     "gmtOffSetMilliseconds": -18000000,
     "market": "us_market",
     "esgPopulated": false,
+    "fullExchangeName": "NasdaqGS",
+    "averageDailyVolume3Month": 18258431,
+    "fiftyTwoWeekLowChange": 216.63,
+    "fiftyTwoWeekLowChangePercent": 0.41638798,
+    "fiftyTwoWeekRange": "520.26 - 779.82",
+    "fiftyTwoWeekHighChange": -42.929993,
+    "fiftyTwoWeekHighChangePercent": -0.055051155,
+    "fiftyTwoWeekChangePercent": 11.872053,
+    "dividendDate": 1797897600,
+    "earningsTimestamp": 1792612800,
+    "earningsTimestampStart": 1801083600,
+    "earningsTimestampEnd": 1801083600,
+    "earningsCallTimestampStart": 1792612800,
+    "earningsCallTimestampEnd": 1792612800,
+    "isEarningsDateEstimate": true,
+    "epsTrailingTwelveMonths": 29.31,
+    "epsForward": 35.55736,
+    "epsCurrentYear": 29.35775,
+    "priceEpsCurrentYear": 25.100357,
     "fiftyDayAverageChange": 87.99042,
     "fiftyDayAverageChangePercent": 0.13559943,
     "twoHundredDayAverageChange": 107.22412,
@@ -264,35 +293,6 @@
     "nameChangeDate": "2026-12-26",
     "averageAnalystRating": "1.4 - Strong Buy",
     "cryptoTradeable": false,
-    "marketState": "CLOSED",
-    "postMarketChangePercent": -0.08685348,
-    "postMarketPrice": 736.25,
-    "postMarketChange": -0.64001465,
-    "regularMarketChange": 6.67004,
-    "regularMarketChangePercent": 0.913429,
-    "regularMarketPrice": 736.89,
-    "regularMarketDayRange": "729.51 - 744.64",
-    "fullExchangeName": "NasdaqGS",
-    "hasPrePostMarketData": true,
-    "firstTradeDateMilliseconds": 1337347800000,
-    "averageDailyVolume3Month": 18258431,
-    "fiftyTwoWeekLowChange": 216.63,
-    "fiftyTwoWeekLowChangePercent": 0.41638798,
-    "fiftyTwoWeekRange": "520.26 - 779.82",
-    "fiftyTwoWeekHighChange": -42.929993,
-    "fiftyTwoWeekHighChangePercent": -0.055051155,
-    "fiftyTwoWeekChangePercent": 11.096203,
-    "dividendDate": 1797897600,
-    "earningsTimestamp": 1792612800,
-    "earningsTimestampStart": 1801083600,
-    "earningsTimestampEnd": 1801083600,
-    "earningsCallTimestampStart": 1792612800,
-    "earningsCallTimestampEnd": 1792612800,
-    "isEarningsDateEstimate": true,
-    "epsTrailingTwelveMonths": 29.31,
-    "epsForward": 35.55798,
-    "epsCurrentYear": 29.35775,
-    "priceEpsCurrentYear": 25.100357,
     "displayName": "Meta Platforms",
     "isCMEFuture": false,
     "trailingPegRatio": null
@@ -1597,30 +1597,30 @@
   },
   "news": [
     {
-      "id": "287dcbd0-5b3d-3804-9429-df2937e686cf",
+      "id": "8c419f46-2ef0-34ea-8918-c8221fcd4d9f",
       "content": {
-        "id": "287dcbd0-5b3d-3804-9429-df2937e686cf",
+        "id": "8c419f46-2ef0-34ea-8918-c8221fcd4d9f",
         "contentType": "STORY",
-        "title": "Billionaire George Soros’ Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
+        "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
         "description": null,
-        "summary": "Soros Fund Management quietly rebalanced two giants of the AI trade last quarter, loading up on one and trimming the other. The numbers behind the shift reveal a growth-versus-price bet, and a catch that every follower should weigh.",
-        "pubDate": "2026-12-25T21:48:35Z",
-        "displayTime": "2026-12-25T21:48:35Z",
+        "summary": "This Vanguard ETF has obliterated the S&P 500 since it was established in 2007.",
+        "pubDate": "2026-12-26T22:35:02Z",
+        "displayTime": "2026-12-26T22:35:02Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/666e7ea8b31a320595c5d54701297fec.jpg",
-          "originalWidth": 1366,
-          "originalHeight": 767,
+          "originalUrl": "https://media.zenfs.com/en/motleyfool.com/ccde7266be5fc5aa371b8d40d82aa2f6.jpg",
+          "originalWidth": 1400,
+          "originalHeight": 787,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/24_7_wall_st__718/666e7ea8b31a320595c5d54701297fec.jpg",
-              "width": 1366,
-              "height": 767,
+              "url": "https://media.zenfs.com/en/motleyfool.com/ccde7266be5fc5aa371b8d40d82aa2f6.jpg",
+              "width": 1400,
+              "height": 787,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/cde596e7ba4575978742fab2c39cc05a5850e731ea3ce14f0e73618c70786168/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F666e7ea8b31a320595c5d54701297fec.jpg",
+              "url": "https://s.yimg.com/lo/mysterio/api/6d99429c4d34b9d85dcc224972cb41fc7255605e168d93d0103a87d0bafb6b4f/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fccde7266be5fc5aa371b8d40d82aa2f6.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -1628,14 +1628,14 @@
           ]
         },
         "provider": {
-          "displayName": "24/7 Wall St.",
-          "url": "https://247wallst.com/"
+          "displayName": "Motley Fool",
+          "url": "http://www.fool.com/"
         },
         "canonicalUrl": {
-          "url": "https://247wallst.com/investing/2026/12/25/billionaire-george-soros-fund-increased-its-stake-in-one-magnificent-seven-stock-by-596-while-cutting-another-by-26/"
+          "url": "https://www.fool.com/investing/2026/12/26/meet-unstoppable-vanguard-etf-with-56-9-portfolio-parked-magnificent-seven-stocks/"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-george-soros-fund-increased-214835727.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/meet-unstoppable-vanguard-etf-56-223502783.html"
         },
         "finance": {
           "premiumFinance": {
@@ -1643,7 +1643,22 @@
           },
           "stockTickers": [
             {
+              "symbol": "GOOGN"
+            },
+            {
+              "symbol": "TSLA"
+            },
+            {
+              "symbol": "NVDA"
+            },
+            {
               "symbol": "AAPL"
+            },
+            {
+              "symbol": "MSFT"
+            },
+            {
+              "symbol": "AMZN"
             },
             {
               "symbol": "META"
@@ -1653,30 +1668,30 @@
       }
     },
     {
-      "id": "760f1b7b-acbd-3a17-999d-1ce45f3d45be",
+      "id": "d8bb9268-e336-31cc-b63d-59a13835785a",
       "content": {
-        "id": "760f1b7b-acbd-3a17-999d-1ce45f3d45be",
+        "id": "d8bb9268-e336-31cc-b63d-59a13835785a",
         "contentType": "STORY",
-        "title": "Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More",
+        "title": "Oracle's tempting stock price hides $5 billion question",
         "description": null,
-        "summary": "AMD's data center business is booming, yet a unanimous House vote and a Commerce Secretary's warning put its China revenue in the crosshairs. Three specific milestones could decide whether this volatile stock earns a bigger position or a hard second look.",
-        "pubDate": "2026-12-25T17:47:51Z",
-        "displayTime": "2026-12-25T17:47:51Z",
+        "summary": "Oracle has $638 billion in signed contracts, but one cash target over the next six months could decide what its stock is worth.",
+        "pubDate": "2026-12-26T19:09:13Z",
+        "displayTime": "2026-12-26T19:09:13Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/31906370a742b7a1e1868a772e6df33e.jpg",
-          "originalWidth": 1366,
-          "originalHeight": 768,
+          "originalUrl": "https://media.zenfs.com/en/thestreet_881/1ad09fb8084960115b33494fb09d4561.jpg",
+          "originalWidth": 3840,
+          "originalHeight": 2560,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/24_7_wall_st__718/31906370a742b7a1e1868a772e6df33e.jpg",
-              "width": 1366,
-              "height": 768,
+              "url": "https://media.zenfs.com/en/thestreet_881/1ad09fb8084960115b33494fb09d4561.jpg",
+              "width": 3840,
+              "height": 2560,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/c20a07bffb6b3bf98bf861c7a2fc2126f4f09213d76fb37d3eeef9afd22c4fc1/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F31906370a742b7a1e1868a772e6df33e.jpg",
+              "url": "https://s.yimg.com/lo/mysterio/api/3a241f72e114f3a96ed466cd837bcd3ab85de0c6269343bd1aed0c18fd108025/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F1ad09fb8084960115b33494fb09d4561.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -1684,14 +1699,14 @@
           ]
         },
         "provider": {
-          "displayName": "24/7 Wall St.",
-          "url": "https://247wallst.com/"
+          "displayName": "TheStreet",
+          "url": "https://www.thestreet.com/"
         },
         "canonicalUrl": {
-          "url": "https://247wallst.com/investing/2026/12/25/hold-amd-near-480-export-headlines-keep-volatility-high-heres-what-i-need-to-see-to-add-more/"
+          "url": "https://www.thestreet.com/investing/stocks/oracles-tempting-stock-price-hides-5-billion-question"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/hold-amd-near-480-export-174751086.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/oracles-tempting-stock-price-hides-190913034.html"
         },
         "finance": {
           "premiumFinance": {
@@ -1699,49 +1714,46 @@
           },
           "stockTickers": [
             {
-              "symbol": "AMD"
+              "symbol": "ORCL"
             },
             {
-              "symbol": "META"
+              "symbol": "^GSPC"
             },
             {
               "symbol": "OPAI.PVT"
             },
             {
-              "symbol": "ORCL"
-            },
-            {
-              "symbol": "MSFT"
+              "symbol": "META"
             }
           ]
         }
       }
     },
     {
-      "id": "390c97db-1240-3710-8ba3-6409b3cf81bb",
+      "id": "ed19554a-745b-306f-a449-be793f0d0fbd",
       "content": {
-        "id": "390c97db-1240-3710-8ba3-6409b3cf81bb",
+        "id": "ed19554a-745b-306f-a449-be793f0d0fbd",
         "contentType": "STORY",
-        "title": "Prediction: This Stock Could Double by the End of 2027",
+        "title": "He Swears He’ll Never Give an AI Company a Dime. His $900,000 401(k) Just Bought One Without Asking Him, and the Wrong Way Out Comes With a $120,600 Tax Bill",
         "description": null,
-        "summary": "Oracle's cloud business is growing at triple digits, yet the stock has lost more than a third of its value this year. The gap between the two raises one question: what would have to go right for investors to change their minds?",
-        "pubDate": "2026-12-25T17:04:15Z",
-        "displayTime": "2026-12-25T17:04:15Z",
+        "summary": "One rule guided his retirement investing, and an index fund broke it without a single click from him. Before he cashes out in protest, the tax and Medicare consequences of the obvious escape route deserve a hard look.",
+        "pubDate": "2026-12-26T19:03:41Z",
+        "displayTime": "2026-12-26T19:03:41Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/04674bdd2c709b8833b418a00de59b65.jpg",
-          "originalWidth": 1920,
-          "originalHeight": 1080,
+          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/9ea6c2c742556f02e4a28f3366cbc121.jpg",
+          "originalWidth": 1500,
+          "originalHeight": 1000,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/24_7_wall_st__718/04674bdd2c709b8833b418a00de59b65.jpg",
-              "width": 1920,
-              "height": 1080,
+              "url": "https://media.zenfs.com/en/24_7_wall_st__718/9ea6c2c742556f02e4a28f3366cbc121.jpg",
+              "width": 1500,
+              "height": 1000,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/af1d445f92935ce42b1a657874a1d5a61961b0feb29e584370272e3c1e927e22/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F04674bdd2c709b8833b418a00de59b65.jpg",
+              "url": "https://s.yimg.com/lo/mysterio/api/9c37f16050c57589d49df6d47b3728cf0b7304fe486db619a93e75581513d15a/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F9ea6c2c742556f02e4a28f3366cbc121.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -1753,10 +1765,10 @@
           "url": "https://247wallst.com/"
         },
         "canonicalUrl": {
-          "url": "https://247wallst.com/investing/2026/12/25/prediction-this-stock-could-double-by-the-end-of-2027/"
+          "url": "https://247wallst.com/personal-finance/2026/12/26/he-swears-hell-never-give-an-ai-company-a-dime-his-900000-401k-just-bought-one-without-asking-him/"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-stock-could-double-end-170415515.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/swears-ll-never-ai-company-190341685.html"
         },
         "finance": {
           "premiumFinance": {
@@ -1764,46 +1776,49 @@
           },
           "stockTickers": [
             {
-              "symbol": "ORCL"
+              "symbol": "ANT"
             },
             {
-              "symbol": "^GSPC"
+              "symbol": "MSFT"
+            },
+            {
+              "symbol": "META"
             },
             {
               "symbol": "GOOGN"
             },
             {
-              "symbol": "META"
+              "symbol": "QQQ"
             }
           ]
         }
       }
     },
     {
-      "id": "9c378776-ab88-3dc5-bece-e31f7d466ae8",
+      "id": "890876a9-9e45-330e-b0f4-c9d6d90952de",
       "content": {
-        "id": "9c378776-ab88-3dc5-bece-e31f7d466ae8",
+        "id": "890876a9-9e45-330e-b0f4-c9d6d90952de",
         "contentType": "STORY",
-        "title": "Dad Is 74 and Keeps $600,000 in CDs at the Bank Down the Street for Less Than 2%. A 10-Year Treasury Pays About 5%, or $19,000 More a Year. He Says He Sleeps Fine. Is He Wrong?",
+        "title": "The Calculator Company Is Beating Every Magnificent Seven Stock in 2026",
         "description": null,
-        "summary": "Dad has a few good reasons for sticking with his bank, and one of them is a tax trap that could cost him on Social Security. But a bigger risk may be hiding in the account he calls safe, and a simple fix exists.",
-        "pubDate": "2026-12-25T15:10:24Z",
-        "displayTime": "2026-12-25T15:10:24Z",
+        "summary": "The chip maker you remember from math class is quietly outrunning the biggest names in tech, while an AI giant that doubled its sales has little to show for it. So why does one look pricey and the other look cheap?",
+        "pubDate": "2026-12-26T16:27:35Z",
+        "displayTime": "2026-12-26T16:27:35Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/07da15fd33b5bdbd535862cc5e9a46c3.jpg",
-          "originalWidth": 2560,
-          "originalHeight": 1707,
+          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/00aa46ce071f4ddffdc6a18e42a2a78b.png",
+          "originalWidth": 1366,
+          "originalHeight": 768,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/24_7_wall_st__718/07da15fd33b5bdbd535862cc5e9a46c3.jpg",
-              "width": 2560,
-              "height": 1707,
+              "url": "https://media.zenfs.com/en/24_7_wall_st__718/00aa46ce071f4ddffdc6a18e42a2a78b.png",
+              "width": 1366,
+              "height": 768,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/f486252c1e1d8250234c459943b0a0ced8b2f52ba35065316a18a9a166937629/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F07da15fd33b5bdbd535862cc5e9a46c3.jpg",
+              "url": "https://s.yimg.com/lo/mysterio/api/fa0d2e666baa3bb184472e18567cb2f58b69785609a905a5b0161aafe16b70c2/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F00aa46ce071f4ddffdc6a18e42a2a78b.png",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -1815,10 +1830,10 @@
           "url": "https://247wallst.com/"
         },
         "canonicalUrl": {
-          "url": "https://247wallst.com/personal-finance/2026/12/25/dad-is-74-and-keeps-600000-in-cds-at-the-bank-down-the-street-for-less-than-2-a-10-year-treasury-pays-about-5-or-19000-more-a-year-he-says-he-sleeps-fine-is-he-wrong/"
+          "url": "https://247wallst.com/investing/2026/12/26/the-calculator-company-is-beating-every-magnificent-seven-stock-in-2026/"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/currencies/articles/dad-74-keeps-600-000-151024456.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/calculator-company-beating-every-magnificent-162735494.html"
         },
         "finance": {
           "premiumFinance": {
@@ -1826,99 +1841,61 @@
           },
           "stockTickers": [
             {
-              "symbol": "META"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "ae399cca-b7f5-3c1c-8bc1-b151d9c7063f",
-      "content": {
-        "id": "ae399cca-b7f5-3c1c-8bc1-b151d9c7063f",
-        "contentType": "STORY",
-        "title": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.",
-        "description": null,
-        "summary": "From billion-dollar personal stakes to overwhelming voting power, new research explores how executive ownership, corporate control and unexpected leadership changes could shape investors' fortunes.",
-        "pubDate": "2026-12-25T14:34:01Z",
-        "displayTime": "2026-12-25T14:34:01Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/international_business_times_990/a924824081a482afe95c3085a251c4ce.jpg",
-          "originalWidth": 2500,
-          "originalHeight": 1667,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/international_business_times_990/a924824081a482afe95c3085a251c4ce.jpg",
-              "width": 2500,
-              "height": 1667,
-              "tag": "original"
+              "symbol": "TXN"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/aef33e371806555e865d4e5ebae99611b684ec6cdbb19a9737ac16cf4ee3b0a8/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finternational_business_times_990%2Fa924824081a482afe95c3085a251c4ce.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "International Business Times",
-          "url": "https://www.ibtimes.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.ibtimes.com/ceo-departure-market-value-risk-study-3811076"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-tops-list-ceos-143401615.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "SPCX"
+              "symbol": "NVDA"
             },
             {
               "symbol": "AAPL"
             },
             {
-              "symbol": "ANT"
+              "symbol": "AMZN"
+            },
+            {
+              "symbol": "GOOG"
             },
             {
               "symbol": "META"
+            },
+            {
+              "symbol": "MSFT"
+            },
+            {
+              "symbol": "SLAB"
+            },
+            {
+              "symbol": "TSLA"
             }
           ]
         }
       }
     },
     {
-      "id": "5ed3f4ff-dc29-30cd-83bb-07617501d1e2",
+      "id": "a984c47f-baef-3006-9ba1-cc4e81836b0c",
       "content": {
-        "id": "5ed3f4ff-dc29-30cd-83bb-07617501d1e2",
+        "id": "a984c47f-baef-3006-9ba1-cc4e81836b0c",
         "contentType": "STORY",
-        "title": "Anthropic Is Now Worth More Than Meta With 15% of Its Revenue",
+        "title": "Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined",
         "description": null,
-        "summary": "Anthropic has passed Meta in market value, yet one number says the two companies are nowhere near equals. Before the first earnings report lands, a paper loss, a compute bill, and an ad empire's cash flow show which valuation has firmer footing.",
-        "pubDate": "2026-12-25T14:03:47Z",
-        "displayTime": "2026-12-25T14:03:47Z",
+        "summary": "Four tech giants are pouring hundreds of billions into AI data centers while one rival spends almost nothing and watches its cash pile grow. Investors now face a puzzling question about which strategy the market is actually rewarding.",
+        "pubDate": "2026-12-26T15:38:40Z",
+        "displayTime": "2026-12-26T15:38:40Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/34675f3648fa52b96c1cfc8430366e9c",
-          "originalWidth": 2560,
-          "originalHeight": 1440,
+          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/68038e54c16fe3674f05b274fe2e6b42.jpg",
+          "originalWidth": 1366,
+          "originalHeight": 768,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/24_7_wall_st__718/34675f3648fa52b96c1cfc8430366e9c",
-              "width": 2560,
-              "height": 1440,
+              "url": "https://media.zenfs.com/en/24_7_wall_st__718/68038e54c16fe3674f05b274fe2e6b42.jpg",
+              "width": 1366,
+              "height": 768,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/47845d46e4f6d76e2ef2775e7fa142ae18161ef5d49292e2ee6be049fa10dca5/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F34675f3648fa52b96c1cfc8430366e9c",
+              "url": "https://s.yimg.com/lo/mysterio/api/c2eeafc4b0b509f4b400d27ea91f9287b6fc2bfdc916d7b28885020f92923060/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F68038e54c16fe3674f05b274fe2e6b42.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -1930,10 +1907,81 @@
           "url": "https://247wallst.com/"
         },
         "canonicalUrl": {
-          "url": "https://247wallst.com/investing/2026/12/25/anthropic-is-now-worth-more-than-meta-with-15-of-its-revenue/"
+          "url": "https://247wallst.com/investing/2026/12/26/apple-made-twice-as-much-free-cash-flow-as-microsoft-meta-alphabet-and-amazon-combined/"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-now-worth-more-meta-140347178.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/apple-made-twice-much-free-153840980.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "AAPL"
+            },
+            {
+              "symbol": "AMZN"
+            },
+            {
+              "symbol": "GOOG"
+            },
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "MSFT"
+            },
+            {
+              "symbol": "NVDA"
+            },
+            {
+              "symbol": "ORCL"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "d0ed1257-c98a-3ce9-a718-4441efe0c102",
+      "content": {
+        "id": "d0ed1257-c98a-3ce9-a718-4441efe0c102",
+        "contentType": "STORY",
+        "title": "19% of Anthropic’s Float Is Sold Short, Six Times SpaceX’s",
+        "description": null,
+        "summary": "Shorts are piling into Anthropic just as the stock hits record highs, and the bill for being wrong keeps growing. But a closer look at the float, the lockup calendar, and one famous skeptic shows why the scary number may mislead.",
+        "pubDate": "2026-12-26T15:23:31Z",
+        "displayTime": "2026-12-26T15:23:31Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/9071a6ebe1034a586ad8cc3f44dc37fc",
+          "originalWidth": 2560,
+          "originalHeight": 1440,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/24_7_wall_st__718/9071a6ebe1034a586ad8cc3f44dc37fc",
+              "width": 2560,
+              "height": 1440,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/ff83645ee2b55311f9e6e0392efc6984bf9dd12504c46e5699d095cc37bf01a3/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F9071a6ebe1034a586ad8cc3f44dc37fc",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "24/7 Wall St.",
+          "url": "https://247wallst.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://247wallst.com/investing/2026/12/26/19-of-anthropics-float-is-sold-short-six-times-spacexs/"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/19-anthropic-float-sold-short-152331074.html"
         },
         "finance": {
           "premiumFinance": {
@@ -1944,37 +1992,46 @@
               "symbol": "ANT"
             },
             {
+              "symbol": "SPCX"
+            },
+            {
+              "symbol": "JPM"
+            },
+            {
               "symbol": "META"
+            },
+            {
+              "symbol": "NVDA"
             }
           ]
         }
       }
     },
     {
-      "id": "29619ea7-5a4f-3082-8458-0a0970cb5437",
+      "id": "0759c7de-b06f-3079-96f1-ebf7325fd398",
       "content": {
-        "id": "29619ea7-5a4f-3082-8458-0a0970cb5437",
+        "id": "0759c7de-b06f-3079-96f1-ebf7325fd398",
         "contentType": "STORY",
-        "title": "Opinion: AI Debt Issuance Has “Finished With the First Period” of Three. Expect Far More Bonds From Meta and Oracle",
+        "title": "Meta’s Muse Network Is “Running Its FB Moat Playbook” on AI Agents. That’s Great News for Meta’s Ad Business",
         "description": null,
-        "summary": "Key TakeawaysJPMorgan Asset Management’s Kelsey Berro expects about $1. 5 trillion of AI-related debt over the next few years, and she says about a third of it has been issued.",
-        "pubDate": "2026-12-25T12:36:21Z",
-        "displayTime": "2026-12-25T12:36:21Z",
+        "summary": "Key TakeawaysMeta began rolling out Muse Network this week, letting users connect their Muse agents with friends and family. Tying Muse to Meta’s social graph gives users a reason to stay, even if a rival builds a better model.",
+        "pubDate": "2026-12-26T15:20:25Z",
+        "displayTime": "2026-12-26T15:20:25Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/b8ab0ab5e66ce98a6bd5051f35687776",
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/9dabcea8ed578ea4ba8a38c08fadc518",
           "originalWidth": 1280,
           "originalHeight": 720,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/tikr_258/b8ab0ab5e66ce98a6bd5051f35687776",
+              "url": "https://media.zenfs.com/en/tikr_258/9dabcea8ed578ea4ba8a38c08fadc518",
               "width": 1280,
               "height": 720,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/50ffcaedfb4147a1414b7801de8246d58d668bcf179aaf2e79f46118341fc04f/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fb8ab0ab5e66ce98a6bd5051f35687776",
+              "url": "https://s.yimg.com/lo/mysterio/api/add3d5686bd0f120a1cd88fbf0525a86a9acd9fe740e124bd8eca00a037e0a0a/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F9dabcea8ed578ea4ba8a38c08fadc518",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -1986,10 +2043,10 @@
           "url": "https://www.tikr.com/"
         },
         "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/opinion-ai-debt-issuance-has-finished-with-the-first-period-of-three-expect-far-more-bonds-from-meta-and-oracle?ref=yahoofinance&tlnk=yf-261225-wxr4x8w5"
+          "url": "https://www.tikr.com/blog/metas-muse-network-is-running-its-fb-moat-playbook-on-ai-agents-thats-great-news-for-metas-ad-business?ref=yahoofinance&tlnk=yf-261226-453wm25f"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-ai-debt-issuance-finished-123621263.html"
+          "url": "https://finance.yahoo.com/media-advertising/articles/meta-muse-network-running-fb-152025544.html"
         },
         "finance": {
           "premiumFinance": {
@@ -2000,40 +2057,40 @@
               "symbol": "META"
             },
             {
-              "symbol": "ORCL"
+              "symbol": "SNAP"
             },
             {
-              "symbol": "AMZN"
+              "symbol": "GOOGN"
             }
           ]
         }
       }
     },
     {
-      "id": "bd66eef3-e6ff-3fcf-aa8e-d23553dd0ccd",
+      "id": "d253d329-a28a-36d9-8fe6-e76776ff926e",
       "content": {
-        "id": "bd66eef3-e6ff-3fcf-aa8e-d23553dd0ccd",
+        "id": "d253d329-a28a-36d9-8fe6-e76776ff926e",
         "contentType": "STORY",
-        "title": "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?",
+        "title": "Apple “Will Get Consumer AI Right,” per Josh Brown. Mark Gurman Says It Can’t Catch Up. Who’s Right?",
         "description": null,
-        "summary": "An IBT analysis of Amazon, Alphabet, Microsoft and Meta examines whether record infrastructure investments are translating into sustainable business returns.",
-        "pubDate": "2026-12-25T12:32:01Z",
-        "displayTime": "2026-12-25T12:32:01Z",
+        "summary": "Key TakeawaysJosh Brown, CEO of Ritholtz Wealth Management, made Apple his final trade of 2026. He said an improved Siri and an AI agent could take the stock to $400 if buyers get half as excited as they did about Meta’s Muse.",
+        "pubDate": "2026-12-26T15:20:22Z",
+        "displayTime": "2026-12-26T15:20:22Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/international_business_times_990/3cf02dc7066e005c65a9cdc262cf3ae0.jpg",
-          "originalWidth": 2500,
-          "originalHeight": 1663,
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/23e4de717b628435cb9f0fb66245321a",
+          "originalWidth": 1280,
+          "originalHeight": 720,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/international_business_times_990/3cf02dc7066e005c65a9cdc262cf3ae0.jpg",
-              "width": 2500,
-              "height": 1663,
+              "url": "https://media.zenfs.com/en/tikr_258/23e4de717b628435cb9f0fb66245321a",
+              "width": 1280,
+              "height": 720,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/5da1ac7a6bfe4db02ec1f8aee607d3482727d540171bc2bba2b6be1e0f46d2ce/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finternational_business_times_990%2F3cf02dc7066e005c65a9cdc262cf3ae0.jpg",
+              "url": "https://s.yimg.com/lo/mysterio/api/a64726797ea37a15c1a8d9a3dd22de055ef699de7147f454aad4a9ddcd483415/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F23e4de717b628435cb9f0fb66245321a",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -2041,14 +2098,126 @@
           ]
         },
         "provider": {
-          "displayName": "International Business Times",
-          "url": "https://www.ibtimes.com/"
+          "displayName": "TIKR",
+          "url": "https://www.tikr.com/"
         },
         "canonicalUrl": {
-          "url": "https://www.ibtimes.com/big-tech-ai-spending-free-cash-flow-decline-3811203"
+          "url": "https://www.tikr.com/blog/apple-will-get-consumer-ai-right-per-josh-brown-mark-gurman-says-it-cant-catch-up-whos-right?ref=yahoofinance&tlnk=yf-261226-3wrxp6x8"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/big-tech-nearly-doubled-capital-123201813.html"
+          "url": "https://finance.yahoo.com/technology/ai/articles/apple-consumer-ai-per-josh-152022822.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "AAPL"
+            },
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "edc3d38a-e033-3f5b-b89e-3a00a1f6b5b4",
+      "content": {
+        "id": "edc3d38a-e033-3f5b-b89e-3a00a1f6b5b4",
+        "contentType": "STORY",
+        "title": "Meta Platforms Is Up by 23% in 1 Month. Is It Still a Buy?",
+        "description": null,
+        "summary": "Market sentiment toward the social media giant has suddenly shifted, and its year-to-date gains are now outpacing the S&P 500.",
+        "pubDate": "2026-12-26T15:14:01Z",
+        "displayTime": "2026-12-26T15:14:01Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/motleyfool.com/839b894d6933e4fcfa3221d8b9fc868b.jpg",
+          "originalWidth": 1290,
+          "originalHeight": 860,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/motleyfool.com/839b894d6933e4fcfa3221d8b9fc868b.jpg",
+              "width": 1290,
+              "height": 860,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/fb70030d5243aa93ccf2eeb00b062b326d61509f3e9be8c57a8751b29ba4fe61/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F839b894d6933e4fcfa3221d8b9fc868b.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Motley Fool",
+          "url": "http://www.fool.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.fool.com/investing/2026/12/26/meta-platforms-is-up-by-23-in-one-month-is-it-still-a-buy/"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-23-1-month-151401428.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "e615f758-f4fe-3ad8-82c2-6306d2ae9044",
+      "content": {
+        "id": "e615f758-f4fe-3ad8-82c2-6306d2ae9044",
+        "contentType": "STORY",
+        "title": "Opinion: US Hyperscalers to Spend “Around $1.7 Trillion” in 2027, per Morgan Stanley’s Serena Tang. So Who Collects the Most?",
+        "description": null,
+        "summary": "Key TakeawaysMorgan Stanley’s Serena Tang put US hyperscalers’ 2027 capital spending at about $1. 7 trillion, counting both cash and leases.",
+        "pubDate": "2026-12-26T14:50:30Z",
+        "displayTime": "2026-12-26T14:50:30Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/5c30c3726395b26c7900d39e70df7829",
+          "originalWidth": 1280,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/tikr_258/5c30c3726395b26c7900d39e70df7829",
+              "width": 1280,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/d6b6a7183e0f62682d7b8d7c2a6245ed09cc5bf570739fc11e4af079ecf6b5db/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F5c30c3726395b26c7900d39e70df7829",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "TIKR",
+          "url": "https://www.tikr.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.tikr.com/blog/opinion-us-hyperscalers-to-spend-around-1-7-trillion-in-2027-per-morgan-stanleys-serena-tang-so-who-collects-the-most?ref=yahoofinance&tlnk=yf-261226-j549cr8m"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/articles/opinion-us-hyperscalers-spend-around-145030908.html"
         },
         "finance": {
           "premiumFinance": {
@@ -2059,149 +2228,16 @@
               "symbol": "MSFT"
             },
             {
+              "symbol": "AMZN"
+            },
+            {
               "symbol": "META"
-            },
-            {
-              "symbol": "AMZN"
-            },
-            {
-              "symbol": "GOOGN"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "0736ab82-3b33-34d7-baba-5a9eec32a6ed",
-      "content": {
-        "id": "0736ab82-3b33-34d7-baba-5a9eec32a6ed",
-        "contentType": "STORY",
-        "title": "AI’s Build-Out Reaches “at Least 60% of the S&P 500,” per Steve Eisman. Index Holders Own the AI Trade Regardless",
-        "description": null,
-        "summary": "Key TakeawaysSteve Eisman counts at least 60% of the S&P 500 as tied to AI once power, industrial and financial companies join tech giants like Alphabet, Meta and Amazon. An S&P 500 fund can’t diversify away from that, so its holders own the AI trade whether they chose it or not.",
-        "pubDate": "2026-12-25T12:06:23Z",
-        "displayTime": "2026-12-25T12:06:23Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/75c101f50dc5683bf2eee417105778a5",
-          "originalWidth": 1280,
-          "originalHeight": 720,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/tikr_258/75c101f50dc5683bf2eee417105778a5",
-              "width": 1280,
-              "height": 720,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/0b5b9fe5ee8c9ae8ed3f552432ed433986e33bae986e652151961c9529c3746e/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F75c101f50dc5683bf2eee417105778a5",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "TIKR",
-          "url": "https://www.tikr.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/ais-build-out-reaches-at-least-60-of-the-sp-500-per-steve-eisman-index-holders-own-the-ai-trade-regardless?ref=yahoofinance&tlnk=yf-261225-wj398vc8"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ai-build-reaches-least-60-120623773.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "^GSPC"
-            },
-            {
-              "symbol": "AMZN"
             },
             {
               "symbol": "GOOGN"
             },
             {
-              "symbol": "META"
-            },
-            {
               "symbol": "NVDA"
-            },
-            {
-              "symbol": "GEV"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "9a8fde8d-1597-3faa-8abe-994de498cb58",
-      "content": {
-        "id": "9a8fde8d-1597-3faa-8abe-994de498cb58",
-        "contentType": "STORY",
-        "title": "AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny",
-        "description": null,
-        "summary": "Recent developments in the AI chip market have seen significant changes in financial practices among major players, with Nvidia reportedly offering extended payment terms to key clients like Amazon and Meta for their high-end AI chips. These terms have granted up to 364 days for payments from Amazon and 90 days from Meta, diverging from Nvidia's typical payment requirements. This move appears amid heightened scrutiny and pending legal action concerning Nvidia's financial reporting and...",
-        "pubDate": "2026-12-25T11:37:15Z",
-        "displayTime": "2026-12-25T11:37:15Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/simply_wall_st__316/e6251d5b66a3d9915d9c3c1b9b27c900.jpg",
-          "originalWidth": 1600,
-          "originalHeight": 900,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/simply_wall_st__316/e6251d5b66a3d9915d9c3c1b9b27c900.jpg",
-              "width": 1600,
-              "height": 900,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/fa5dfc290cc5b9863ba1a1e203e278aaff7a132035f2dbd88b207e4ddb87a4bc/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Fe6251d5b66a3d9915d9c3c1b9b27c900.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Simply Wall St.",
-          "url": "https://simplywall.st/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-nvidia-shifts-113715784.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-nvidia-shifts-113715784.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "AMZN"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "AMD"
-            },
-            {
-              "symbol": "MU"
-            },
-            {
-              "symbol": "AVGO"
             }
           ]
         }
