@@ -1,7 +1,7 @@
 {
   "metadata": {
     "ticker": "META",
-    "ts": "2026-12-29T04:05:34.220262",
+    "ts": "2026-12-30T02:21:21.699245",
     "ver": "V10-Final-Union"
   },
   "fundamental_summary": {
@@ -136,46 +136,46 @@
     "executiveTeam": [],
     "maxAge": 86400,
     "priceHint": 2,
-    "previousClose": 736.89,
-    "open": 726.67,
-    "dayLow": 722.0,
-    "dayHigh": 733.0,
-    "regularMarketPreviousClose": 736.89,
-    "regularMarketOpen": 726.67,
-    "regularMarketDayLow": 722.0,
-    "regularMarketDayHigh": 733.0,
+    "previousClose": 729.11,
+    "open": 726.22,
+    "dayLow": 719.6052,
+    "dayHigh": 728.4499,
+    "regularMarketPreviousClose": 729.11,
+    "regularMarketOpen": 726.22,
+    "regularMarketDayLow": 719.6052,
+    "regularMarketDayHigh": 728.4499,
     "dividendRate": 2.1,
     "dividendYield": 0.29,
     "exDividendDate": 1797206400,
     "payoutRatio": 0.0716,
     "beta": 1.258,
-    "trailingPE": 24.87581,
-    "forwardPE": 20.50482,
-    "volume": 8686036,
-    "regularMarketVolume": 8686036,
-    "averageVolume": 18102227,
-    "averageVolume10days": 14019070,
-    "averageDailyVolume10Day": 14019070,
+    "trailingPE": 24.63562,
+    "forwardPE": 20.306835,
+    "volume": 7680668,
+    "regularMarketVolume": 7680668,
+    "averageVolume": 17862216,
+    "averageVolume10days": 12661130,
+    "averageDailyVolume10Day": 12661130,
     "bid": 734.43,
-    "ask": 757.0,
+    "ask": 750.0,
     "bidSize": 1,
-    "askSize": 2,
-    "marketCap": 1863780925440,
+    "askSize": 1,
+    "marketCap": 1845785001984,
     "fiftyTwoWeekLow": 520.26,
     "fiftyTwoWeekHigh": 779.82,
     "allTimeHigh": 796.25,
     "allTimeLow": 17.55,
-    "fulldayPrice": 729.11,
-    "fulldayChange": 6.0300293,
-    "fulldayChangePercent": 0.8257826,
-    "priceToSalesTrailing12Months": 7.714165,
-    "fiftyDayAverage": 648.8996,
-    "twoHundredDayAverage": 629.6659,
+    "fulldayPrice": 722.07,
+    "fulldayChange": -7.6499634,
+    "fulldayChangePercent": -1.0492194,
+    "priceToSalesTrailing12Months": 7.6396804,
+    "fiftyDayAverage": 648.7474,
+    "twoHundredDayAverage": 630.12054,
     "trailingAnnualDividendRate": 2.1,
-    "trailingAnnualDividendYield": 0.0028498145,
+    "trailingAnnualDividendYield": 0.0028802238,
     "currency": "USD",
     "tradeable": false,
-    "enterpriseValue": 1896174059520,
+    "enterpriseValue": 1878178136064,
     "profitMargins": 0.31145,
     "floatShares": 2211225371,
     "sharesOutstanding": 2214472367,
@@ -185,12 +185,12 @@
     "dateShortInterest": 1797292800,
     "sharesPercentSharesOut": 0.0221,
     "heldPercentInsiders": 0.00166,
-    "heldPercentInstitutions": 0.7878,
+    "heldPercentInstitutions": 0.78779,
     "shortRatio": 3.72,
     "shortPercentOfFloat": 0.0255,
     "impliedSharesOutstanding": 2556241253,
     "bookValue": 106.567,
-    "priceToBook": 6.841799,
+    "priceToBook": 6.7757373,
     "lastFiscalYearEnd": 1767139200,
     "nextFiscalYearEnd": 1798675200,
     "mostRecentQuarter": 1790726400,
@@ -198,15 +198,15 @@
     "netIncomeToCommon": 75249000448,
     "trailingEps": 29.31,
     "forwardEps": 35.55798,
-    "pegRatio": 1.58,
-    "enterpriseToRevenue": 7.848,
-    "enterpriseToEbitda": 16.32,
-    "52WeekChange": 0.11872053,
-    "SandP52WeekChange": 0.076051235,
+    "pegRatio": 1.56,
+    "enterpriseToRevenue": 7.774,
+    "enterpriseToEbitda": 16.165,
+    "52WeekChange": 0.09484196,
+    "SandP52WeekChange": 0.07579923,
     "lastDividendValue": 0.525,
     "lastDividendDate": 1797206400,
     "quoteType": "EQUITY",
-    "currentPrice": 729.11,
+    "currentPrice": 722.07,
     "targetHighPrice": 1050.0,
     "targetLowPrice": 685.0,
     "targetMeanPrice": 840.88336,
@@ -242,23 +242,24 @@
     "triggerable": true,
     "customPriceAlertConfidence": "HIGH",
     "exchange": "NMS",
+    "corporateActions": [],
+    "postMarketTime": 1798592348,
+    "regularMarketTime": 1798578001,
+    "messageBoardId": "finmb_20765463",
+    "exchangeTimezoneName": "America/New_York",
+    "exchangeTimezoneShortName": "EST",
+    "gmtOffSetMilliseconds": -18000000,
+    "market": "us_market",
+    "esgPopulated": false,
     "hasPrePostMarketData": true,
     "firstTradeDateMilliseconds": 1337347800000,
-    "postMarketChangePercent": -0.19612853,
-    "postMarketPrice": 727.68,
-    "postMarketChange": -1.4299927,
-    "regularMarketChange": -7.78003,
-    "regularMarketChangePercent": -1.05579,
-    "regularMarketPrice": 729.11,
-    "regularMarketDayRange": "722.0 - 733.0",
-    "fullExchangeName": "NasdaqGS",
-    "averageDailyVolume3Month": 18102227,
-    "fiftyTwoWeekLowChange": 208.84998,
-    "fiftyTwoWeekLowChangePercent": 0.40143386,
-    "fiftyTwoWeekRange": "520.26 - 779.82",
-    "fiftyTwoWeekHighChange": -50.710022,
-    "fiftyTwoWeekHighChangePercent": -0.065027855,
-    "fiftyTwoWeekChangePercent": 11.872053,
+    "postMarketChangePercent": -0.16200642,
+    "postMarketPrice": 720.9002,
+    "postMarketChange": -1.1697998,
+    "regularMarketChange": -7.03998,
+    "regularMarketChangePercent": -0.965558,
+    "regularMarketPrice": 722.07,
+    "fiftyTwoWeekChangePercent": 9.484196,
     "dividendDate": 1797897600,
     "earningsTimestamp": 1792612800,
     "earningsTimestampStart": 1801083600,
@@ -269,30 +270,29 @@
     "epsTrailingTwelveMonths": 29.31,
     "epsForward": 35.55798,
     "epsCurrentYear": 29.35775,
-    "priceEpsCurrentYear": 24.83535,
-    "fiftyDayAverageChange": 80.21039,
-    "fiftyDayAverageChangePercent": 0.12360986,
-    "twoHundredDayAverageChange": 99.44409,
-    "twoHundredDayAverageChangePercent": 0.15793152,
+    "priceEpsCurrentYear": 24.59555,
+    "fiftyDayAverageChange": 73.32263,
+    "fiftyDayAverageChangePercent": 0.11302186,
+    "twoHundredDayAverageChange": 91.94946,
+    "twoHundredDayAverageChangePercent": 0.14592361,
     "sourceInterval": 15,
     "exchangeDataDelayedBy": 15,
     "ipoExpectedDate": "2022-06-09",
     "prevName": "Facebook, Inc.",
-    "nameChangeDate": "2026-12-28",
+    "nameChangeDate": "2026-12-29",
     "averageAnalystRating": "1.4 - Strong Buy",
-    "cryptoTradeable": false,
-    "marketState": "POSTPOST",
     "shortName": "Meta Platforms, Inc.",
     "longName": "Meta Platforms, Inc.",
-    "corporateActions": [],
-    "postMarketTime": 1798505864,
-    "regularMarketTime": 1798491601,
-    "messageBoardId": "finmb_20765463",
-    "exchangeTimezoneName": "America/New_York",
-    "exchangeTimezoneShortName": "EST",
-    "gmtOffSetMilliseconds": -18000000,
-    "market": "us_market",
-    "esgPopulated": false,
+    "cryptoTradeable": false,
+    "marketState": "POSTPOST",
+    "regularMarketDayRange": "719.6052 - 728.4499",
+    "fullExchangeName": "NasdaqGS",
+    "averageDailyVolume3Month": 17862216,
+    "fiftyTwoWeekLowChange": 201.81,
+    "fiftyTwoWeekLowChangePercent": 0.3879022,
+    "fiftyTwoWeekRange": "520.26 - 779.82",
+    "fiftyTwoWeekHighChange": -57.75,
+    "fiftyTwoWeekHighChangePercent": -0.07405555,
     "displayName": "Meta Platforms",
     "isCMEFuture": false,
     "trailingPegRatio": null
@@ -1597,30 +1597,30 @@
   },
   "news": [
     {
-      "id": "1582baf2-94f3-47f7-a2db-f300b4861319",
+      "id": "0376fa95-30bc-4812-9e32-d5d6238d3147",
       "content": {
-        "id": "1582baf2-94f3-47f7-a2db-f300b4861319",
+        "id": "0376fa95-30bc-4812-9e32-d5d6238d3147",
         "contentType": "STORY",
-        "title": "In 2027, we'll become bot bosses",
+        "title": "The AI trade has swallowed the stock market. Investors are barely noticing — yet.",
         "description": null,
-        "summary": "AI agents will become more ubiquitous in 2027.",
-        "pubDate": "2026-12-28T13:40:35Z",
-        "displayTime": "2026-12-28T13:40:35Z",
+        "summary": "A lot of market risk is still being tied up in one area.",
+        "pubDate": "2026-12-29T19:00:00Z",
+        "displayTime": "2026-12-29T19:00:00Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/2026-12/0872efc3-0659-4014-abb6-8f1763703925",
-          "originalWidth": 3889,
-          "originalHeight": 2593,
+          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/2026-12/7157700c-7b8c-41e7-939b-8b9eef06157a",
+          "originalWidth": 5244,
+          "originalHeight": 3493,
           "resolutions": [
             {
-              "url": "https://d29szjachogqwa.cloudfront.net/images/2026-12/0872efc3-0659-4014-abb6-8f1763703925",
-              "width": 3889,
-              "height": 2593,
+              "url": "https://d29szjachogqwa.cloudfront.net/images/2026-12/7157700c-7b8c-41e7-939b-8b9eef06157a",
+              "width": 5244,
+              "height": 3493,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/ebb64ab3785db14098240ca2010d9779649b1be70d5677afe49ad7ff1ebf4b9d/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F0872efc3-0659-4014-abb6-8f1763703925",
+              "url": "https://s.yimg.com/lo/mysterio/api/5be5e7dd559bd6ad75657110ed7219861e1d57dc51dfe003cb28479eb1de2feb/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F7157700c-7b8c-41e7-939b-8b9eef06157a",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -1632,10 +1632,10 @@
           "url": "https://finance.yahoo.com/"
         },
         "canonicalUrl": {
-          "url": "https://finance.yahoo.com/technology/article/in-2027-well-become-bot-bosses-134035945.html"
+          "url": "https://finance.yahoo.com/markets/article/the-ai-trade-has-swallowed-the-stock-market-investors-are-barely-noticing--yet-190000167.html"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/article/in-2027-well-become-bot-bosses-134035945.html"
+          "url": "https://finance.yahoo.com/markets/article/the-ai-trade-has-swallowed-the-stock-market-investors-are-barely-noticing--yet-190000167.html"
         },
         "finance": {
           "premiumFinance": {
@@ -1643,55 +1643,410 @@
           },
           "stockTickers": [
             {
-              "symbol": "OPAI.PVT"
+              "symbol": "AMZN"
             },
             {
               "symbol": "META"
             },
             {
-              "symbol": "GOOGN"
-            },
-            {
-              "symbol": "MSFT"
-            },
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "AAPL"
-            },
-            {
-              "symbol": "ANT"
+              "symbol": "SPCX"
             }
           ]
         }
       }
     },
     {
-      "id": "288ac485-3777-358a-bf0b-4c4f973ffbdd",
+      "id": "bc2369ba-fdc8-36e5-9254-011116b7fcdd",
       "content": {
-        "id": "288ac485-3777-358a-bf0b-4c4f973ffbdd",
+        "id": "bc2369ba-fdc8-36e5-9254-011116b7fcdd",
         "contentType": "STORY",
-        "title": "What Could Amazon.com (AMZN) Lose If AI Shopping Agents Reshape Its Marketplace?",
+        "title": "Polygon Tops $1 Trillion in Stablecoin Transfers in Record 2026",
         "description": null,
-        "summary": "Amazon.com (NasdaqGS:AMZN) is in talks with Meta and OpenAI to connect AI shopping agents to its marketplace. The discussions focus on a \"fair fee\" model that could apply when external AI agents drive purchases on Amazon. Negotiators are weighing how AI-driven product recommendations might affect Amazon's sponsored listings and related advertising income. Amazon is also debating data access and revenue sharing terms with Meta and OpenAI that could shape future AI retail partnerships. These...",
-        "pubDate": "2026-12-28T23:11:47Z",
-        "displayTime": "2026-12-28T23:11:47Z",
+        "summary": "Polygon, the blockchain network behind the POL (CRYPTO: $POL) token, moved more than $1 trillion in stablecoins in ...",
+        "pubDate": "2026-12-29T22:28:00Z",
+        "displayTime": "2026-12-29T22:28:00Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/simply_wall_st__316/2292b802eaf1e7d4ac12a1e00159451c.jpg",
+          "originalUrl": "https://media.zenfs.com/en/cryptoprowl_304/67e464db0a26c1de3587e659ebd272d9.jpg_up.jpg",
+          "originalWidth": 1280,
+          "originalHeight": 768,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/cryptoprowl_304/67e464db0a26c1de3587e659ebd272d9.jpg_up.jpg",
+              "width": 1280,
+              "height": 768,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/dcd2570299b75ecba7b467e21f07cafe1e9d8c35ac1a9254219bd71fbcf27fc6/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcryptoprowl_304%2F67e464db0a26c1de3587e659ebd272d9.jpg_up.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "CryptoProwl",
+          "url": "https://www.cryptoprowl.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.cryptoprowl.com/releases/polygon-tops-1-trillion-in-stablecoin-transfers-in-record-2026-8564"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/crypto/articles/polygon-tops-1-trillion-stablecoin-222800981.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "POL28321-USD"
+            },
+            {
+              "symbol": "ETH-USD"
+            },
+            {
+              "symbol": "SOL-USD"
+            },
+            {
+              "symbol": "TRX-USD"
+            },
+            {
+              "symbol": "POL"
+            },
+            {
+              "symbol": "PYPL"
+            },
+            {
+              "symbol": "SOFI"
+            },
+            {
+              "symbol": "V"
+            },
+            {
+              "symbol": "MA"
+            },
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "XYZ"
+            },
+            {
+              "symbol": "SOL"
+            },
+            {
+              "symbol": "TRX"
+            },
+            {
+              "symbol": "ETH"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "f447e4b0-9d4b-4c8c-8870-cacba104a71d",
+      "content": {
+        "id": "f447e4b0-9d4b-4c8c-8870-cacba104a71d",
+        "contentType": "VIDEO",
+        "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
+        "description": "<p>Google (<a target=\"_blank\" rel=\"\" class=\"link\" href=\"https://finance.yahoo.com/quote/GOOG/\" data-i13n=\"cpos:1;pos:1\">GOOG</a>) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (<a target=\"_blank\" rel=\"\" class=\"link\" href=\"https://finance.yahoo.com/quote/GOOG/\" data-i13n=\"cpos:2;pos:1\">GOOG</a>), every company guarding frontier models is at risk, a scenario Anthropic (<a target=\"_blank\" rel=\"\" class=\"link\" href=\"https://finance.yahoo.com/quote/ANT/\" data-i13n=\"cpos:3;pos:1\">ANT</a>) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights & Strategy, joins to discuss.</p>",
+        "summary": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights &amp; Strategy, joins to discuss.",
+        "pubDate": "2026-12-29T22:14:31Z",
+        "displayTime": "2026-12-29T22:14:31Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/dbl-episode-thumb-template-122926_2963.png",
+          "originalWidth": 1920,
+          "originalHeight": 1080,
+          "resolutions": [
+            {
+              "url": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/dbl-episode-thumb-template-122926_2963.png",
+              "width": 1920,
+              "height": 1080,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/4e44b9390ad4ab5bdf4e03d00ba008f26764ad266778f8bb823efa400ebc217d/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fdbl-episode-thumb-template-122926_2963.png",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Yahoo Finance Video",
+          "url": "https://finance.yahoo.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "GOOGN"
+            },
+            {
+              "symbol": "NVDA"
+            },
+            {
+              "symbol": "ANT"
+            },
+            {
+              "symbol": "AMD"
+            },
+            {
+              "symbol": "CRWD"
+            },
+            {
+              "symbol": "CSCO"
+            },
+            {
+              "symbol": "OPAI.PVT"
+            },
+            {
+              "symbol": "MSFT"
+            },
+            {
+              "symbol": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "5c7b0f82-0cbf-313a-aa6c-e864b42908b4",
+      "content": {
+        "id": "5c7b0f82-0cbf-313a-aa6c-e864b42908b4",
+        "contentType": "STORY",
+        "title": "Meta Platforms (META) Registers a Bigger Fall Than the Market: Important Facts to Note",
+        "description": null,
+        "summary": "In the latest trading session, Meta Platforms (META) closed at $720.93, marking a -1.12% move from the previous day.",
+        "pubDate": "2026-12-29T21:45:04Z",
+        "displayTime": "2026-12-29T21:45:04Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/zacks.com/4f1a8d86cead9f96536efb147945dcc9.jpg_up.jpg",
+          "originalWidth": 1280,
+          "originalHeight": 804,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/zacks.com/4f1a8d86cead9f96536efb147945dcc9.jpg_up.jpg",
+              "width": 1280,
+              "height": 804,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/9189facea0016074018d55fde3f5453268bed56755a253d867212c9bab44f3e0/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2F4f1a8d86cead9f96536efb147945dcc9.jpg_up.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Zacks",
+          "url": "http://www.zacks.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-registers-bigger-214504524.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-registers-bigger-214504524.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "^GSPC"
+            },
+            {
+              "symbol": "^DJI"
+            },
+            {
+              "symbol": "^IXIC"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "46eba8d3-5412-3467-8518-1b9d1cc25c23",
+      "content": {
+        "id": "46eba8d3-5412-3467-8518-1b9d1cc25c23",
+        "contentType": "STORY",
+        "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
+        "description": null,
+        "summary": "Mizuho Makes a Bold 2027 Call on Bloom Energy as Nvidia and Micron Land on Its Caution List",
+        "pubDate": "2026-12-29T21:39:00Z",
+        "displayTime": "2026-12-29T21:39:00Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": null,
+        "provider": {
+          "displayName": "GuruFocus.com",
+          "url": "http://www.gurufocus.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "BE"
+            },
+            {
+              "symbol": "NVDA"
+            },
+            {
+              "symbol": "MU"
+            },
+            {
+              "symbol": "AAPL"
+            },
+            {
+              "symbol": "INTC"
+            },
+            {
+              "symbol": "UBER"
+            },
+            {
+              "symbol": "SMTC"
+            },
+            {
+              "symbol": "TSEM"
+            },
+            {
+              "symbol": "AVGO"
+            },
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "AMD"
+            },
+            {
+              "symbol": "ORCL"
+            },
+            {
+              "symbol": "CRM"
+            },
+            {
+              "symbol": "ADBE"
+            },
+            {
+              "symbol": "STX"
+            },
+            {
+              "symbol": "SPCX"
+            },
+            {
+              "symbol": "AMZN"
+            },
+            {
+              "symbol": "META"
+            },
+            {
+              "symbol": "TTWO"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "c2013d37-0756-348d-a582-dcb054859ec4",
+      "content": {
+        "id": "c2013d37-0756-348d-a582-dcb054859ec4",
+        "contentType": "STORY",
+        "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
+        "description": null,
+        "summary": "Investing.com -- NVIDIA Corporation (NASDAQ:NVDA) is confronting a notable shift in its competitive landscape as major cloud and artificial intelligence customers increasingly weigh rival processors following a month of executive upheaval and political scrutiny in Washington. According to a Reuters report citing interviews with a dozen industry executives and political strategists, buyers who previously hesitated to explore alternatives out of fear of jeopardizing their chip allocations are now",
+        "pubDate": "2026-12-29T21:30:03Z",
+        "displayTime": "2026-12-29T21:30:03Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": null,
+        "provider": {
+          "displayName": "Investing.com",
+          "url": "https://www.investing.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "NVDA"
+            },
+            {
+              "symbol": "GOOGN"
+            },
+            {
+              "symbol": "AMD"
+            },
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ee3c4efb-3ff9-3421-bd4a-ead64e0d9182",
+      "content": {
+        "id": "ee3c4efb-3ff9-3421-bd4a-ead64e0d9182",
+        "contentType": "STORY",
+        "title": "Vertiv Holdings Co (VRT) Could Be 58% Undervalued On Its AI Data Center Narrative",
+        "description": null,
+        "summary": "SemiAnalysis is flagging a sharp shift toward modular, factory-built data centers, with Meta and Amazon leaning into faster construction timelines that could pull Vertiv Holdings Co (VRT) deeper into AI infrastructure spending. Vertiv Holdings Co has ridden a powerful AI infrastructure story, yet the share price tells a more mixed recent tale, with a 1 day share price return of 1.09% and a 30 day share price gain of 4.96% sitting against a 90 day share price decline of 24.47% at a last close...",
+        "pubDate": "2026-12-29T21:07:38Z",
+        "displayTime": "2026-12-29T21:07:38Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/simply_wall_st__316/2a489b4f3787f1eee9296440a2af0aed.jpg",
           "originalWidth": 1600,
           "originalHeight": 900,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/simply_wall_st__316/2292b802eaf1e7d4ac12a1e00159451c.jpg",
+              "url": "https://media.zenfs.com/en/simply_wall_st__316/2a489b4f3787f1eee9296440a2af0aed.jpg",
               "width": 1600,
               "height": 900,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/7e9246db71e20b668bf1672def7a88e48b2dbe67a03987bcc8deb5d3ff7f0b65/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F2292b802eaf1e7d4ac12a1e00159451c.jpg",
+              "url": "https://s.yimg.com/lo/mysterio/api/d9800e89b25c973fa3c0a8d2bcb7e6280eb71a59d41c80e985b56bd2f851a603/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F2a489b4f3787f1eee9296440a2af0aed.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -1703,10 +2058,10 @@
           "url": "https://simplywall.st/"
         },
         "canonicalUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/could-amazon-com-amzn-lose-231147245.html"
+          "url": "https://finance.yahoo.com/technology/ai/articles/vertiv-holdings-co-vrt-could-210738746.html"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/could-amazon-com-amzn-lose-231147245.html"
+          "url": "https://finance.yahoo.com/technology/ai/articles/vertiv-holdings-co-vrt-could-210738746.html"
         },
         "finance": {
           "premiumFinance": {
@@ -1714,7 +2069,60 @@
           },
           "stockTickers": [
             {
+              "symbol": "VRT"
+            },
+            {
               "symbol": "AMZN"
+            },
+            {
+              "symbol": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "9b18f766-1b73-3f4f-8c53-d615b7318913",
+      "content": {
+        "id": "9b18f766-1b73-3f4f-8c53-d615b7318913",
+        "contentType": "STORY",
+        "title": "Sector Update: Tech Stocks Fall Late Afternoon",
+        "description": null,
+        "summary": "Tech stocks were lower late Tuesday afternoon, with the State Street Technology Select Sector SPDR E",
+        "pubDate": "2026-12-29T20:56:53Z",
+        "displayTime": "2026-12-29T20:56:53Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": null,
+        "provider": {
+          "displayName": "MT Newswires",
+          "url": "https://www.mtnewswires.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-afternoon-205653723.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-afternoon-205653723.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": true
+          },
+          "stockTickers": [
+            {
+              "symbol": "GOOGN"
+            },
+            {
+              "symbol": "XLK"
+            },
+            {
+              "symbol": "XSD"
+            },
+            {
+              "symbol": "SPCX"
+            },
+            {
+              "symbol": "ANT"
             },
             {
               "symbol": "META"
@@ -1727,57 +2135,33 @@
       }
     },
     {
-      "id": "5f3b2ef4-16ad-3ca8-ac73-eb1ae1a5e848",
+      "id": "837de34b-baee-3fdd-a668-d932b02b1dc8",
       "content": {
-        "id": "5f3b2ef4-16ad-3ca8-ac73-eb1ae1a5e848",
+        "id": "837de34b-baee-3fdd-a668-d932b02b1dc8",
         "contentType": "STORY",
-        "title": "Is Trade Desk's Cash Worth Buying While Sales Stall?",
+        "title": "Meta Stock Faces a $45.8 Billion Legal Tally, 2.3 Times Its Reserve",
         "description": null,
-        "summary": "Trade Desk stock closed on Thursday, December 24, about 62% below its highest close of the past year, yet the business still produces a lot of cash for that price. Its free cash flow over the past year came to about 12% of its market value, against about 4% for the median S&P 500 company. A yield that high marks either a good business on sale or one heading for smaller sales. So why does the price pay so little for Trade Desk's cash, and which kind of business is it.",
-        "pubDate": "2026-12-28T22:46:28Z",
-        "displayTime": "2026-12-28T22:46:28Z",
+        "summary": "Shares edge 0.19% lower as a count of 2026 penalties and settlements exceeds the money Meta has set aside.",
+        "pubDate": "2026-12-29T20:06:16Z",
+        "displayTime": "2026-12-29T20:06:16Z",
         "isHosted": true,
         "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/trefis_142/21308cf4f60b8d810037cca35cb99172.jpg",
-          "originalWidth": 1280,
-          "originalHeight": 800,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/trefis_142/21308cf4f60b8d810037cca35cb99172.jpg",
-              "width": 1280,
-              "height": 800,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/ffc5ba1ff3ebd0cdff1c086a48b134a91d41833839e4a7f6245fb1b44ea3f7bb/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2F21308cf4f60b8d810037cca35cb99172.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
+        "thumbnail": null,
         "provider": {
-          "displayName": "Trefis",
-          "url": "https://www.trefis.com/"
+          "displayName": "GuruFocus.com",
+          "url": "http://www.gurufocus.com/"
         },
         "canonicalUrl": {
-          "url": "https://www.trefis.com/stock/ttd/articles/638955/is-trade-desk-s-cash-worth-buying-while-sales-stall/2026-12-28"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-faces-45-8-200616056.html"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/trade-desks-cash-worth-buying-224628024.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-faces-45-8-200616056.html"
         },
         "finance": {
           "premiumFinance": {
             "isPremiumNews": false
           },
           "stockTickers": [
-            {
-              "symbol": "TTD"
-            },
-            {
-              "symbol": "GOOG"
-            },
             {
               "symbol": "META"
             }
@@ -1786,89 +2170,30 @@
       }
     },
     {
-      "id": "39e9a49c-3fe9-32e2-b408-9ed66b4af973",
+      "id": "15aa4e75-56fb-3b3e-b6b4-5294093b9a4e",
       "content": {
-        "id": "39e9a49c-3fe9-32e2-b408-9ed66b4af973",
-        "contentType": "STORY",
-        "title": "Is Booking Stock About To Rebound Again?",
-        "description": null,
-        "summary": "Booking Holdings shares have lost about 29% over the past year, counting dividends, and if you own them or are thinking about buying, the worry is how much further they can slide. The stock closed at about $153 on Thursday, December 24, back at a price where it has turned up before. Can it bounce from here again, and what would that be worth on your money.",
-        "pubDate": "2026-12-28T21:17:24Z",
-        "displayTime": "2026-12-28T21:17:24Z",
+        "id": "15aa4e75-56fb-3b3e-b6b4-5294093b9a4e",
+        "contentType": "VIDEO",
+        "title": "Starcom’s Jacques Du Preez: In the AI Age, Media Buyers Become Orchestrators",
+        "description": "LONDON — AI’s first big effect on programmatic buying came in the chores around a campaign. Jacques Du Preez, head of programmatic at Starcom, says that is only the opening step. “The most immediate change we’re seeing is more operational function. So taxonomy, booking things into finance systems, trafficking, tagging, those kinds of elements,” Du Preez told Beet.TV’s Robert Andrews at Beet.TV’s Media 2027 event. “We’ve already transformed those completely, which has really made a significant shift in the speed",
+        "summary": "LONDON — AI’s first big effect on programmatic buying came in the chores around a campaign. Jacques Du Preez, head of programmatic at Starcom, says that is only the opening step. “The most immediate change we’re seeing is more operational function. So taxonomy, booking things into finance systems, trafficking, tagging, those kinds of elements,” Du Preez told Beet.TV’s Robert Andrews at Beet.TV’s Media 2027 event. “We’ve already transformed those completely, which has really made a significant shift in the speed",
+        "pubDate": "2026-12-29T20:03:19Z",
+        "displayTime": "2026-12-29T20:03:19Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/trefis_142/eb3f02f45b9d2f78bb7fa293d70ebcdf.jpg",
-          "originalWidth": 1280,
-          "originalHeight": 853,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/trefis_142/eb3f02f45b9d2f78bb7fa293d70ebcdf.jpg",
-              "width": 1280,
-              "height": 853,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/1bcec3b47aa505cf86ca09f6b62a9a871daf8612e0906a1a1bf87ce07a5bfd37/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2Feb3f02f45b9d2f78bb7fa293d70ebcdf.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Trefis",
-          "url": "https://www.trefis.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.trefis.com/stock/bkng/articles/638942/is-booking-stock-about-to-rebound-again/2026-12-28"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/booking-stock-rebound-again-211724107.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "BKNG"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "ABNB"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "9a2fa408-9764-3b20-ac39-fe3bd4eca26e",
-      "content": {
-        "id": "9a2fa408-9764-3b20-ac39-fe3bd4eca26e",
-        "contentType": "STORY",
-        "title": "“They Need the Money”: OpenAI’s Reported Q4 Miss Tests AMD’s Up-to-6-Gigawatt Deal",
-        "description": null,
-        "summary": "Key TakeawaysOpenAI’s fourth-quarter results reportedly fell short of its own internal targets, and Oracle, CoreWeave and Nebius fell before the open. AMD slipped with other chip stocks, a move tied mainly to a China export bill, but its deal for OpenAI to deploy up to 6 gigawatts of its GPUs makes OpenAI a key part of its 2027 growth.",
-        "pubDate": "2026-12-28T20:50:20Z",
-        "displayTime": "2026-12-28T20:50:20Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/2fbd3ba6ea3fdf5949a8c995df36ec05",
+          "originalUrl": "https://media.zenfs.com/en/beet_tv_803/1c6cbca2c9ac9509ca1178113696765a.jpg",
           "originalWidth": 1280,
           "originalHeight": 720,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/tikr_258/2fbd3ba6ea3fdf5949a8c995df36ec05",
+              "url": "https://media.zenfs.com/en/beet_tv_803/1c6cbca2c9ac9509ca1178113696765a.jpg",
               "width": 1280,
               "height": 720,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/73ab23c794f2540ce82e70e5d5a10099a580df989891b559f35487e5bac8a0ef/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F2fbd3ba6ea3fdf5949a8c995df36ec05",
+              "url": "https://s.yimg.com/lo/mysterio/api/dc58a5b7bc183ba7eaf3014ac972298bdb0e6fa2abc29f8a1bb332eca9469936/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeet_tv_803%2F1c6cbca2c9ac9509ca1178113696765a.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -1876,348 +2201,20 @@
           ]
         },
         "provider": {
-          "displayName": "TIKR",
-          "url": "https://www.tikr.com/"
+          "displayName": "Beet.TV",
+          "url": "https://www.beet.tv/"
         },
         "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/they-need-the-money-openais-reported-q4-miss-tests-amds-up-to-6-gigawatt-deal?ref=yahoofinance&tlnk=yf-261228-2jvqqq87"
+          "url": "https://www.beet.tv/2026/12/starcoms-jacques-du-preez-in-the-ai-age-media-buyers-become-orchestrators.html"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/money-openai-reported-q4-miss-205020182.html"
+          "url": "https://finance.yahoo.com/video/starcom-jacques-du-preez-ai-200319166.html"
         },
         "finance": {
           "premiumFinance": {
             "isPremiumNews": false
           },
           "stockTickers": [
-            {
-              "symbol": "OPAI.PVT"
-            },
-            {
-              "symbol": "AMD"
-            },
-            {
-              "symbol": "ORCL"
-            },
-            {
-              "symbol": "CRWV"
-            },
-            {
-              "symbol": "NBIS"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "ANT"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "d76fc6fb-8898-3271-a691-96a63cf3b886",
-      "content": {
-        "id": "d76fc6fb-8898-3271-a691-96a63cf3b886",
-        "contentType": "STORY",
-        "title": "Apple Stock (AAPL): A Premium Business Worth a Premium Price",
-        "description": null,
-        "summary": "If you asked me whether Apple (AAPL) is a premium business worth a premium price, I would say yes without hesitation. However, if you asked me whether I would buy the stock at its Christmas Eve closing price of $345.67, I might need a little more time to think about it. I have always admired the iPhone maker’s ability to remain relevant in an industry where technological advancements can render even the most successful products obsolete. What I find even more impressive is how the company has ma",
-        "pubDate": "2026-12-28T20:49:00Z",
-        "displayTime": "2026-12-28T20:49:00Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tipranks_452/59cd1f162bd29702d9080f9a78696f70.png_up.jpg",
-          "originalWidth": 1404,
-          "originalHeight": 721,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/tipranks_452/59cd1f162bd29702d9080f9a78696f70.png_up.jpg",
-              "width": 1404,
-              "height": 721,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/4bb99fcb5dac1ad037e5f98ec64ded007df2bbefa832f296db0861988a57534d/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftipranks_452%2F59cd1f162bd29702d9080f9a78696f70.png_up.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "TipRanks",
-          "url": "https://www.tipranks.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-aapl-premium-business-204900254.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-aapl-premium-business-204900254.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "AAPL"
-            },
-            {
-              "symbol": "AMZN"
-            },
-            {
-              "symbol": "GOOG"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "MSFT"
-            },
-            {
-              "symbol": "MSF"
-            },
-            {
-              "symbol": "4338"
-            },
-            {
-              "symbol": "MU"
-            },
-            {
-              "symbol": "ORCL"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "fc058367-8068-3758-88e5-066fea20aec1",
-      "content": {
-        "id": "fc058367-8068-3758-88e5-066fea20aec1",
-        "contentType": "STORY",
-        "title": "Meta Stock Has Gained About 30% Since Nov. 20. Here's the 1 Number That Could Change My Mind About It.",
-        "description": null,
-        "summary": "The social media giant's next earnings report could give investors a good idea of how much of next year's revenue growth will translate to profit growth.",
-        "pubDate": "2026-12-28T20:39:02Z",
-        "displayTime": "2026-12-28T20:39:02Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/motleyfool.com/382907a3ec54087e77b0b7db7da2b5d1.jpg",
-          "originalWidth": 1280,
-          "originalHeight": 853,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/motleyfool.com/382907a3ec54087e77b0b7db7da2b5d1.jpg",
-              "width": 1280,
-              "height": 853,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/9b5484b68d88c3db12f8237037f4dc9711de774d092c0066aa144c813204b24a/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F382907a3ec54087e77b0b7db7da2b5d1.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Motley Fool",
-          "url": "http://www.fool.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.fool.com/investing/2026/12/28/meta-stock-has-gained-31-since-nov-20-here-s-the-1-number-that-could-change-my-mind-about-it/"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-gained-30-since-203902761.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "META"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "dbbcb34f-7d2d-37ec-89a9-89a5a1c75c9d",
-      "content": {
-        "id": "dbbcb34f-7d2d-37ec-89a9-89a5a1c75c9d",
-        "contentType": "STORY",
-        "title": "You can ask an outside AI bot to shop on Amazon now, but it still can’t hit “buy”",
-        "description": null,
-        "summary": "Within weeks of letting the first AI, Amazon is already in talks with Meta and OpenAI to help users commit shopping with their own terms.",
-        "pubDate": "2026-12-28T20:26:19Z",
-        "displayTime": "2026-12-28T20:26:19Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/digital_trends_973/d6de1f0cabb8f5d9315ca3d2bf14370e.jpg",
-          "originalWidth": 1920,
-          "originalHeight": 1080,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/digital_trends_973/d6de1f0cabb8f5d9315ca3d2bf14370e.jpg",
-              "width": 1920,
-              "height": 1080,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/a882659b94bf73701829c0da279850b2ce8486334445e0c50f56a97473daf43f/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdigital_trends_973%2Fd6de1f0cabb8f5d9315ca3d2bf14370e.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Digital Trends",
-          "url": "https://www.digitaltrends.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.digitaltrends.com/computing/amazon-allows-ai-assistants-to-shop-on-its-platform/"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/ask-outside-ai-bot-shop-202619573.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "AMZN"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "OPAI.PVT"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "c79be206-27a9-3b82-bb5c-d006ca20e412",
-      "content": {
-        "id": "c79be206-27a9-3b82-bb5c-d006ca20e412",
-        "contentType": "STORY",
-        "title": "Amazon-Backed Anthropic's Lock-Up Is A Calendar, Not A Cliff",
-        "description": null,
-        "summary": "If you're thinking about buying Anthropic, the usual rule of thumb for a new stock is easy to find. When the lock-up ends, the early holders sell, and the price falls. Anthropic's lock-up doesn't end on one day, though. It loosens in small slices, and on the day the first slice came free, Tuesday, Dec 15, the stock closed up about 5%. We think that makes the lock-up a calendar you can plan around rather than a cliff, and the longest lock-up on its early stockholders ends no later than Nov 18, 20",
-        "pubDate": "2026-12-28T19:30:03Z",
-        "displayTime": "2026-12-28T19:30:03Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/trefis_142/b4a42a94fdf3ea0af2a46ef88782122e.jpg",
-          "originalWidth": 2560,
-          "originalHeight": 1707,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/trefis_142/b4a42a94fdf3ea0af2a46ef88782122e.jpg",
-              "width": 2560,
-              "height": 1707,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/f3d740bef151f76b4f4015c7674ee1135c7f47dcc657b3f0b8662574a1beed4f/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2Fb4a42a94fdf3ea0af2a46ef88782122e.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Trefis",
-          "url": "https://www.trefis.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.trefis.com/stock/amzn/articles/638961/amazon-backed-anthropic-s-lock-up-is-a-calendar-not-a-cliff/2026-12-28"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-backed-anthropics-lock-calendar-193003946.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "ANT"
-            },
-            {
-              "symbol": "AMZN"
-            },
-            {
-              "symbol": "META"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "67a03443-eaf7-3a3b-a838-8e83515fc6a4",
-      "content": {
-        "id": "67a03443-eaf7-3a3b-a838-8e83515fc6a4",
-        "contentType": "STORY",
-        "title": "Roblox Stock's Run Was Hiding In Plain Sight",
-        "description": null,
-        "summary": "When a stock jumps the way Roblox has, most people assume something sudden set it off. The shares rose about 63% from June 26 to Thursday's close, against about 2% for the S&P 500, taking them from about $48 to about $78. Yet its own filings had shown for months that it was losing less on each dollar of sales while the stock fell. We think the run was readable before June, even if its timing was not.",
-        "pubDate": "2026-12-28T19:22:09Z",
-        "displayTime": "2026-12-28T19:22:09Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/trefis_142/671f4f81443d71c7e0c9e44b8355c68a.jpg",
-          "originalWidth": 2560,
-          "originalHeight": 1707,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/trefis_142/671f4f81443d71c7e0c9e44b8355c68a.jpg",
-              "width": 2560,
-              "height": 1707,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/d2e839202addaa1c9d5405906bee7f1e3e4801d16d68a842fa52a8399dd832c8/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2F671f4f81443d71c7e0c9e44b8355c68a.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Trefis",
-          "url": "https://www.trefis.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.trefis.com/stock/rblx/articles/639135/roblox-stock-s-run-was-hiding-in-plain-sight/2026-12-28"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/roblox-stocks-run-hiding-plain-192209540.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "RBLX"
-            },
-            {
-              "symbol": "^GSPC"
-            },
-            {
-              "symbol": "TTWO"
-            },
             {
               "symbol": "META"
             }
