@@ -2,7 +2,7 @@
   "metadata": {
     "ticker": "2330",
     "market": "TW",
-    "ts": "2026-12-31T02:04:56.125505"
+    "ts": "2027-01-01T02:20:28.507592"
   },
   "financials": {
     "annual": {
@@ -27792,12 +27792,543 @@
         "buy": 9941626,
         "name": "Foreign_Investor",
         "sell": 9814510
+      },
+      {
+        "date": "2026-12-31",
+        "stock_id": "2330",
+        "buy": 0,
+        "name": "Foreign_Dealer_Self",
+        "sell": 0
+      },
+      {
+        "date": "2026-12-31",
+        "stock_id": "2330",
+        "buy": 106900,
+        "name": "Dealer_self",
+        "sell": 104200
+      },
+      {
+        "date": "2026-12-31",
+        "stock_id": "2330",
+        "buy": 54572,
+        "name": "Dealer_Hedging",
+        "sell": 53428
+      },
+      {
+        "date": "2026-12-31",
+        "stock_id": "2330",
+        "buy": 9218161,
+        "name": "Foreign_Investor",
+        "sell": 12835123
+      },
+      {
+        "date": "2026-12-31",
+        "stock_id": "2330",
+        "buy": 886292,
+        "name": "Investment_Trust",
+        "sell": 316045
       }
     ],
     "margin_trading": [],
     "cb_transaction": []
   },
   "news": [
+    {
+      "id": "00111f4f-4aa6-351f-9aa7-9992d5c19fc2",
+      "content": {
+        "id": "00111f4f-4aa6-351f-9aa7-9992d5c19fc2",
+        "contentType": "STORY",
+        "title": "Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips",
+        "description": null,
+        "summary": "Broadcom (NasdaqGS: AVGO) and Marvell are facing severe supply constraints for AI data center chips produced by TSMC. Customers are reportedly being quoted delivery lead times of up to two years for certain Broadcom and Marvell AI accelerators. The bottleneck is linked to limited high end capacity at TSMC and slower than expected expansion of advanced manufacturing facilities. The extended Broadcom AI chip wait times matter, but investors should weigh them alongside the rest of the...",
+        "pubDate": "2026-12-31T21:07:56Z",
+        "displayTime": "2026-12-31T21:07:56Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/simply_wall_st__316/43ef39adaa15b6235cdf06c81bbbe758.jpg",
+          "originalWidth": 1600,
+          "originalHeight": 900,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/simply_wall_st__316/43ef39adaa15b6235cdf06c81bbbe758.jpg",
+              "width": 1600,
+              "height": 900,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/86a7f4aad2eb98375b1d2a20a556e06104729f829a69fe0f697e152561fa084a/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F43ef39adaa15b6235cdf06c81bbbe758.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Simply Wall St.",
+          "url": "https://simplywall.st/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-customers-face-two-210756010.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-customers-face-two-210756010.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "AVGO"
+            },
+            {
+              "symbol": "MRVL"
+            },
+            {
+              "symbol": "TSM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "e92142be-bfb3-3ac2-8078-02bc2f6ed5e1",
+      "content": {
+        "id": "e92142be-bfb3-3ac2-8078-02bc2f6ed5e1",
+        "contentType": "STORY",
+        "title": "Montaka Exited Taiwan Semiconductor Manufacturing Company Limited (TSM) Following Strong Gain",
+        "description": null,
+        "summary": "Montaka Global Investments, an investment management company, released its third-quarter 2026 investor letter. The letter can be downloaded here. In its third-quarter 2026 update, Montaka Global Investments reports strong Q3 outperformance driven by Microsoft, Salesforce, ServiceNow, and Meta Platforms (boosted by its agentic AI, Muse), while Floor & Decor and LVMH lagged due to higher […]",
+        "pubDate": "2026-12-31T16:22:31Z",
+        "displayTime": "2026-12-31T16:22:31Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/insidermonkey.com/e2c8d56407982664d50eefa8b37cecd9.jpg",
+          "originalWidth": 4032,
+          "originalHeight": 3024,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/insidermonkey.com/e2c8d56407982664d50eefa8b37cecd9.jpg",
+              "width": 4032,
+              "height": 3024,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/6d409c6694bd982cc4a714e630a0700c57cbfe0e5afb3c97b1954f52b06add41/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2Fe2c8d56407982664d50eefa8b37cecd9.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Insider Monkey",
+          "url": "http://www.insidermonkey.com"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/montaka-exited-taiwan-semiconductor-manufacturing-162231937.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/montaka-exited-taiwan-semiconductor-manufacturing-162231937.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "MSFT"
+            },
+            {
+              "symbol": "CRM"
+            },
+            {
+              "symbol": "NOW"
+            },
+            {
+              "symbol": "MC.PA"
+            },
+            {
+              "symbol": "TSM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "6b23bc79-157d-3961-b7b8-83bee0aa0d8c",
+      "content": {
+        "id": "6b23bc79-157d-3961-b7b8-83bee0aa0d8c",
+        "contentType": "STORY",
+        "title": "Broadcom, Marvell Can’t Keep Up With Demand for Key AI Chips, Leaving Some Buyers Waiting Up to 2 Years",
+        "description": null,
+        "summary": "Some companies that order a key AI data center chip today may not get it until the end of 2028, according to research firm TrendForce.The chips clean up the signals AI servers send each other over fiber-optic cable. Only Broadcom...",
+        "pubDate": "2026-12-31T15:45:06Z",
+        "displayTime": "2026-12-31T15:45:06Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/benzinga_prediction_markets_613/230c3782dda2ce02f5b9d1c6aee1e7b8.jpg",
+          "originalWidth": 1920,
+          "originalHeight": 1080,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/benzinga_prediction_markets_613/230c3782dda2ce02f5b9d1c6aee1e7b8.jpg",
+              "width": 1920,
+              "height": 1080,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/be80a3e0c79eadab0cd945862f495190292171ccdc9f3a8f844c28685cceb943/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_prediction_markets_613%2F230c3782dda2ce02f5b9d1c6aee1e7b8.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Benzinga Prediction Markets",
+          "url": "https://www.benzinga.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64531345/broadcom-marvell-ai-chip-shortage?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-t-keep-demand-154506116.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "AVGO"
+            },
+            {
+              "symbol": "MRVL"
+            },
+            {
+              "symbol": "AAOI"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "3788b962-329f-3698-8d0b-dcbfcb31a933",
+      "content": {
+        "id": "3788b962-329f-3698-8d0b-dcbfcb31a933",
+        "contentType": "STORY",
+        "title": "Lam Research Is Up 3% in 2026 and ASML 41%: Which Is the Better Buy?",
+        "description": null,
+        "summary": "Key TakeawaysLam Research is up 3% in 2026 and ASML is up 41%, after both fell from their June 30 peaks on AI spending worries and a China export bill. Analysts see Lam’s revenue growing 53% in its fiscal year ending June 2027, yet it trades at 18x forward earnings, below its five-year average of 24x.",
+        "pubDate": "2026-12-31T14:09:52Z",
+        "displayTime": "2026-12-31T14:09:52Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/b744a8dbd5908f33a98b3422744c81ec",
+          "originalWidth": 1280,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/tikr_258/b744a8dbd5908f33a98b3422744c81ec",
+              "width": 1280,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/7bf10b423a12e63daebec3df075ed5efc23cb404a796ab2d23fdd441f6ee1de9/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fb744a8dbd5908f33a98b3422744c81ec",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "TIKR",
+          "url": "https://www.tikr.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.tikr.com/blog/lam-research-is-up-3-in-2026-and-asml-41-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261231-6r92q5qp"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-3-2026-asml-140952499.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "ASML"
+            },
+            {
+              "symbol": "LRCX"
+            },
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "AMAT"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "200bafe8-f394-3c76-9d09-4d801075eafa",
+      "content": {
+        "id": "200bafe8-f394-3c76-9d09-4d801075eafa",
+        "contentType": "STORY",
+        "title": "Astera Labs and Intel Are Down 55%+ From Their Highs: Which Is the Better Buy?",
+        "description": null,
+        "summary": "Key TakeawaysAstera Labs and Intel both sit about 60% below their June 30 highs, though both are still up for 2026. Analysts expect Astera’s revenue to grow 138% in 2026, against 17% for Intel, whose server sales are rising along with AMD’s.",
+        "pubDate": "2026-12-31T12:37:08Z",
+        "displayTime": "2026-12-31T12:37:08Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/20e29151bf6b693d8693ff7983226004",
+          "originalWidth": 1280,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/tikr_258/20e29151bf6b693d8693ff7983226004",
+              "width": 1280,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/4e5f53ecf5d89e0d03867b6e7799370542bd991cf17d6d9761c2a7b4291f26a4/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F20e29151bf6b693d8693ff7983226004",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "TIKR",
+          "url": "https://www.tikr.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.tikr.com/blog/astera-labs-and-intel-are-down-55-from-their-highs-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261231-7338ppc6"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-intel-down-55-123708162.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "ALAB"
+            },
+            {
+              "symbol": "INTC"
+            },
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "AMD"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2720df46-2d6c-31b2-9023-87ae9034bdca",
+      "content": {
+        "id": "2720df46-2d6c-31b2-9023-87ae9034bdca",
+        "contentType": "STORY",
+        "title": "Advanced Micro Devices vs. Taiwan Semiconductor Manufacturing: Which Stock Is a Better Buy for 2027?",
+        "description": null,
+        "summary": "Advanced Micro Devices grew revenue 41.9% over its latest 12 months, while Taiwan Semi turned about 51.1% of its revenue into net income.",
+        "pubDate": "2026-12-31T12:34:02Z",
+        "displayTime": "2026-12-31T12:34:02Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/motleyfool.com/2691d4ffd8748eae3b81390bec1dc827.png_up.jpg",
+          "originalWidth": 1280,
+          "originalHeight": 841,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/motleyfool.com/2691d4ffd8748eae3b81390bec1dc827.png_up.jpg",
+              "width": 1280,
+              "height": 841,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/7d2ca8fbfc326ed5c8daced88a3f70501bdd45493a72cfcb7e228d93a62cfcae/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F2691d4ffd8748eae3b81390bec1dc827.png_up.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Motley Fool",
+          "url": "http://www.fool.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.fool.com/coverage/better-buy/2026/12/31/advanced-micro-devices-vs-taiwan-semiconductor-manufacturing-which-stock-is-a-better-buy-for-2027/"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-vs-taiwan-123402474.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "AMD"
+            },
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "MSFT"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "33b278dd-4eed-3e3f-9cfd-16489222adeb",
+      "content": {
+        "id": "33b278dd-4eed-3e3f-9cfd-16489222adeb",
+        "contentType": "STORY",
+        "title": "China’s Yttrium Could “Grind Much of the Semiconductor Supply Chain Down to a Halt.” Lam Research and TSMC Are Exposed",
+        "description": null,
+        "summary": "Key TakeawaysChina has required licenses to export yttrium, which coats the inside of chip etch tools, since April 2025, and SemiAnalysis says renewals come due in January. SemiAnalysis calls that a lever that could halt much of the chip supply chain, a risk that reaches Lam Research, Applied Materials and Taiwan Semiconductor Manufacturing (TSMC).",
+        "pubDate": "2026-12-31T08:03:37Z",
+        "displayTime": "2026-12-31T08:03:37Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/a4011fe83f4ddc78faa76bb163d44831",
+          "originalWidth": 1280,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/tikr_258/a4011fe83f4ddc78faa76bb163d44831",
+              "width": 1280,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/8892ecb7f10badae605f3c60bc91db33d23b68a62bdb836b7a5597e62601f0b8/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fa4011fe83f4ddc78faa76bb163d44831",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "TIKR",
+          "url": "https://www.tikr.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.tikr.com/blog/chinas-yttrium-could-grind-much-of-the-semiconductor-supply-chain-down-to-a-halt-lam-research-and-tsmc-are-exposed?ref=yahoofinance&tlnk=yf-261231-hc7x8rrr"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/articles/china-yttrium-could-grind-much-080337331.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "LRCX"
+            },
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "AMAT"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "551412a8-2103-3bd9-9a5c-88d4f11c07bd",
+      "content": {
+        "id": "551412a8-2103-3bd9-9a5c-88d4f11c07bd",
+        "contentType": "STORY",
+        "title": "The Zacks Analyst Blog Highlights Sanmina, Taiwan, Adobe and Applied Materials",
+        "description": null,
+        "summary": "Sanmina, Taiwan, Adobe and Applied Materials are included in this Analyst Blog.",
+        "pubDate": "2026-12-31T06:45:00Z",
+        "displayTime": "2026-12-31T06:45:00Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/zacks.com/c148afeaf671cd9b76653364f8737563.jpg_up.jpg",
+          "originalWidth": 1280,
+          "originalHeight": 807,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/zacks.com/c148afeaf671cd9b76653364f8737563.jpg_up.jpg",
+              "width": 1280,
+              "height": 807,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/80e5a64d102131eaa59709e425fdf3e56763bceebd5a3823128a0890a48c4234/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fzacks.com%2Fc148afeaf671cd9b76653364f8737563.jpg_up.jpg",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Zacks",
+          "url": "http://www.zacks.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-sanmina-064500557.html"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-sanmina-064500557.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "SANM"
+            },
+            {
+              "symbol": "ADBE"
+            },
+            {
+              "symbol": "AMAT"
+            },
+            {
+              "symbol": "TSM"
+            },
+            {
+              "symbol": "TSM"
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "79aea620-66d5-3a5d-8827-5272fa875107",
       "content": {
@@ -27896,499 +28427,6 @@
             },
             {
               "symbol": "COST"
-            },
-            {
-              "symbol": "TSM"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "f5e379a5-f532-4d7e-9444-cfe5571f866f",
-      "content": {
-        "id": "f5e379a5-f532-4d7e-9444-cfe5571f866f",
-        "contentType": "VIDEO",
-        "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
-        "description": "<p>Hydra Host co-founder Aaron Ginn joins Yahoo Finance's Deirdre Bosa to discuss Oracle's (<a target=\"_blank\" rel=\"\" class=\"link\" href=\"https://finance.yahoo.com/quote/ORCL/\" data-i13n=\"cpos:1;pos:1\">ORCL</a>) $15.7 billion borrowing from Broadcom (<a target=\"_blank\" rel=\"\" class=\"link\" href=\"https://finance.yahoo.com/quote/AVGO/\" data-i13n=\"cpos:2;pos:1\">AVGO</a>), OpenAI's (<a target=\"_blank\" rel=\"\" class=\"link\" href=\"https://finance.yahoo.com/quote/OPAI.PVT/\" data-i13n=\"cpos:3;pos:1\">OPAI.PVT</a>) custom chips, GPU pricing, and the chip export controls bill.</p>",
-        "summary": "Hydra Host co-founder Aaron Ginn joins Yahoo Finance's Deirdre Bosa to discuss Oracle's (ORCL) $15.7 billion borrowing from Broadcom (AVGO), OpenAI's (OPAI.PVT) custom chips, GPU pricing, and the chip export controls bill.",
-        "pubDate": "2026-12-30T22:05:00Z",
-        "displayTime": "2026-12-30T22:05:00Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/d4415935-3fa7-4380-813f-3de225798659_2763.jpeg",
-          "originalWidth": 1920,
-          "originalHeight": 1080,
-          "resolutions": [
-            {
-              "url": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/d4415935-3fa7-4380-813f-3de225798659_2763.jpeg",
-              "width": 1920,
-              "height": 1080,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/bd5ab41166b9dbbfae2720cd479d25cb7093ac7adf91f13a0f59580c7dfaec8b/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fd4415935-3fa7-4380-813f-3de225798659_2763.jpeg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Yahoo Finance Video",
-          "url": "https://finance.yahoo.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "ORCL"
-            },
-            {
-              "symbol": "AVGO"
-            },
-            {
-              "symbol": "OPAI.PVT"
-            },
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "GOOGN"
-            },
-            {
-              "symbol": "TSM"
-            },
-            {
-              "symbol": "DELL"
-            },
-            {
-              "symbol": "HPE"
-            },
-            {
-              "symbol": "ANT"
-            },
-            {
-              "symbol": "005380.KS"
-            },
-            {
-              "symbol": "AMD"
-            },
-            {
-              "symbol": "P911.DE"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "061b1f75-528e-33c2-a7cc-68c9c00d4a21",
-      "content": {
-        "id": "061b1f75-528e-33c2-a7cc-68c9c00d4a21",
-        "contentType": "STORY",
-        "title": "Cathie Wood's ARK Raises TSMC Stake 29% While Halving Nvidia",
-        "description": null,
-        "summary": "ARK's flagship fund held 195,518 TSMC shares on December 28, up from 151,881 two weeks earlier.",
-        "pubDate": "2026-12-30T21:59:02Z",
-        "displayTime": "2026-12-30T21:59:02Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": null,
-        "provider": {
-          "displayName": "GuruFocus.com",
-          "url": "http://www.gurufocus.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-woods-ark-raises-tsmc-215902193.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-woods-ark-raises-tsmc-215902193.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "TSM"
-            },
-            {
-              "symbol": "NVDA"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "2deb9ac9-911c-3530-ae21-f65b6cfd9aa6",
-      "content": {
-        "id": "2deb9ac9-911c-3530-ae21-f65b6cfd9aa6",
-        "contentType": "STORY",
-        "title": "Musk: SpaceX’s Smaller Grok Is “Insanely Fast.” Anthropic’s Cheaper Sonnet Is the Obvious Target",
-        "description": null,
-        "summary": "Key TakeawaysElon Musk called SpaceX’s smaller, 500-billion-parameter Grok very fast on Dec. 27, after an X user asked him to release it against Anthropic’s Sonnet.",
-        "pubDate": "2026-12-30T20:20:30Z",
-        "displayTime": "2026-12-30T20:20:30Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/70d7473305fac84fcd51d30dd9f9c5a8",
-          "originalWidth": 1280,
-          "originalHeight": 720,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/tikr_258/70d7473305fac84fcd51d30dd9f9c5a8",
-              "width": 1280,
-              "height": 720,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/2c60c3436f0d65dee9580ba95556f87ae11fb28ee0743ca5dfc88e3430379efe/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F70d7473305fac84fcd51d30dd9f9c5a8",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "TIKR",
-          "url": "https://www.tikr.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/musk-spacexs-smaller-grok-is-insanely-fast-anthropics-cheaper-sonnet-is-the-obvious-target?ref=yahoofinance&tlnk=yf-261230-3j7229x4"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/musk-spacex-smaller-grok-insanely-202030854.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "SPCX"
-            },
-            {
-              "symbol": "ANT"
-            },
-            {
-              "symbol": "TSM"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "ce3c7081-6e4d-3b01-aa5a-95594b89551c",
-      "content": {
-        "id": "ce3c7081-6e4d-3b01-aa5a-95594b89551c",
-        "contentType": "STORY",
-        "title": "What Is Taiwan Semiconductor Manufacturing (TSM) Signaling With $80 Billion Capex And Higher Chip Prices?",
-        "description": null,
-        "summary": "Taiwan Semiconductor Manufacturing (NYSE:TSM) has outlined a record US$80b capital expenditure plan targeted for 2027. The company is preparing a 5% to 10% price increase for advanced chips in 2027, aimed at AI driven orders. Management is aligning this larger investment and pricing move with expectations for sustained demand from AI centric workloads. TSMC's 2027 US$80b capex and advanced chip price hike should be weighed alongside other risks and fundamentals. Find out what the 2 warning...",
-        "pubDate": "2026-12-30T20:07:30Z",
-        "displayTime": "2026-12-30T20:07:30Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/simply_wall_st__316/0f9606c11fab5873fe681760ed38df34.jpg",
-          "originalWidth": 1600,
-          "originalHeight": 900,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/simply_wall_st__316/0f9606c11fab5873fe681760ed38df34.jpg",
-              "width": 1600,
-              "height": 900,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/30108562c75c8bc200994a2a1cb92710b6cc1b82997155fd47c7252c73a1be46/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F0f9606c11fab5873fe681760ed38df34.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Simply Wall St.",
-          "url": "https://simplywall.st/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-tsm-signaling-200730492.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/articles/taiwan-semiconductor-manufacturing-tsm-signaling-200730492.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "TSM"
-            },
-            {
-              "symbol": "TSM"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "69eb5705-4da3-3c74-9830-6ea511e53ff3",
-      "content": {
-        "id": "69eb5705-4da3-3c74-9830-6ea511e53ff3",
-        "contentType": "STORY",
-        "title": "The China Bill “Stops Almost Any Export of Any Advanced Microchip.” Nvidia Holders Should Model China at Zero",
-        "description": null,
-        "summary": "Key TakeawaysA chip export bill becomes law on Jan. 1 without President Trump’s signature, and author Stephen Witt says it stops almost any advanced chip from reaching China.",
-        "pubDate": "2026-12-30T18:24:35Z",
-        "displayTime": "2026-12-30T18:24:35Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/f45a2dec2524fe2a3037eb5de6ae62cd",
-          "originalWidth": 1280,
-          "originalHeight": 720,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/tikr_258/f45a2dec2524fe2a3037eb5de6ae62cd",
-              "width": 1280,
-              "height": 720,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/a32b2a22054d89e693e72fa51e4c15d481aee990263bf355226ce79e3abcef8f/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Ff45a2dec2524fe2a3037eb5de6ae62cd",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "TIKR",
-          "url": "https://www.tikr.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/the-china-bill-stops-almost-any-export-of-any-advanced-microchip-nvidia-holders-should-model-china-at-zero?ref=yahoofinance&tlnk=yf-261230-8m8pp424"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/china-bill-stops-almost-export-182435075.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "BABA"
-            },
-            {
-              "symbol": "TSM"
-            },
-            {
-              "symbol": "AMD"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "547207a1-9e3a-3147-93c9-0e77c91348de",
-      "content": {
-        "id": "547207a1-9e3a-3147-93c9-0e77c91348de",
-        "contentType": "STORY",
-        "title": "Hold Intel at $57: Even Warren Buffett Would Demand One Specific Cash-Flow Signal Before Turning This Turnaround Into a Core Position",
-        "description": null,
-        "summary": "Intel's revenue is surging and its stock has rallied hard, yet the CFO just warned about a cash problem that no growth story can paper over. One number on the cash flow statement will decide whether this comeback is real.",
-        "pubDate": "2026-12-30T17:55:02Z",
-        "displayTime": "2026-12-30T17:55:02Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/30464318532e32bca5c688d156d32c48",
-          "originalWidth": 2560,
-          "originalHeight": 1440,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/24_7_wall_st__718/30464318532e32bca5c688d156d32c48",
-              "width": 2560,
-              "height": 1440,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/cd917e4211491d0ae37691f0b07487862da4d226621a2cc23593eb5653eae3b7/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F30464318532e32bca5c688d156d32c48",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "24/7 Wall St.",
-          "url": "https://247wallst.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://247wallst.com/investing/2026/12/30/hold-intel-at-57-even-warren-buffett-would-demand-one-specific-cash-flow-signal-before-turning-this-turnaround-into-a-core-position/"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/hold-intel-57-even-warren-175502222.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "INTC"
-            },
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "TSM"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "e152baba-c751-3003-ab15-9e4fc166dcf2",
-      "content": {
-        "id": "e152baba-c751-3003-ab15-9e4fc166dcf2",
-        "contentType": "STORY",
-        "title": "‘We Now Have Over 1.2M Blackwells, of Which 1M Are GB300s, Operational,’ Says Elon Musk. NVIDIA Is Down 26% This Year. Here’s What It Means for a 62-Year-Old With $200,000 in NVIDIA",
-        "description": null,
-        "summary": "Elon Musk's AI unit is running more than a million of NVIDIA's top chips, yet the stock keeps sliding. For investors close to retirement with a huge position, the gap between booming demand and a falling share price raises a hard question.",
-        "pubDate": "2026-12-30T17:52:32Z",
-        "displayTime": "2026-12-30T17:52:32Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/6044fa0dc1a2da094f6f84733ff8e18d.jpg",
-          "originalWidth": 2560,
-          "originalHeight": 1439,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/24_7_wall_st__718/6044fa0dc1a2da094f6f84733ff8e18d.jpg",
-              "width": 2560,
-              "height": 1439,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/a4d0380fc7a459e89e210ee6275b327f53e08bd46ff8a117be4fefeb3512f5f9/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F6044fa0dc1a2da094f6f84733ff8e18d.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "24/7 Wall St.",
-          "url": "https://247wallst.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://247wallst.com/investing/2026/12/30/we-now-have-over-1-2m-blackwells-of-which-1m-are-gb300s-operational-says-elon-musk-nvidia-is-down-26-this-year-heres-what-it-means-for-a-62-year-old-with-200000-in-nvidia/"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/now-over-1-2m-blackwells-175232346.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "AMD"
-            },
-            {
-              "symbol": "AVGO"
-            },
-            {
-              "symbol": "TSM"
-            },
-            {
-              "symbol": "SPCX"
-            },
-            {
-              "symbol": "TSM"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "f9594bbb-0f07-398b-9875-685d8a830a2b",
-      "content": {
-        "id": "f9594bbb-0f07-398b-9875-685d8a830a2b",
-        "contentType": "STORY",
-        "title": "Intel Is Trapped at $57 With China Orders Piling Up—Why 2027 Breaks the Lock",
-        "description": null,
-        "summary": "Intel has surged this year, yet the stock has gone nowhere for a month while Chinese tech giants line up billions in chip orders. One regulatory date and a supply bottleneck could decide whether the next leg is a breakout or a stall.",
-        "pubDate": "2026-12-30T15:47:20Z",
-        "displayTime": "2026-12-30T15:47:20Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/42c586a82a19a2e1486b850d753df65b.jpg",
-          "originalWidth": 1366,
-          "originalHeight": 767,
-          "resolutions": [
-            {
-              "url": "https://media.zenfs.com/en/24_7_wall_st__718/42c586a82a19a2e1486b850d753df65b.jpg",
-              "width": 1366,
-              "height": 767,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/14829055d326c4ec5958097a54bf84f72bead334ab6c19c6d4081444cf42d361/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F42c586a82a19a2e1486b850d753df65b.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "24/7 Wall St.",
-          "url": "https://247wallst.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://247wallst.com/investing/2026/12/30/intel-is-trapped-at-57-with-china-orders-piling-up-why-2027-breaks-the-lock/"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/intel-trapped-57-china-orders-154720251.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "INTC"
-            },
-            {
-              "symbol": "BABA"
-            },
-            {
-              "symbol": "0700.HK"
-            },
-            {
-              "symbol": "MSFT"
             },
             {
               "symbol": "TSM"
@@ -28507,70 +28545,70 @@
     "previousClose": 2175.0,
     "open": 2140.0,
     "dayLow": 2135.0,
-    "dayHigh": 2155.0,
+    "dayHigh": 2165.0,
     "regularMarketPreviousClose": 2175.0,
     "regularMarketOpen": 2140.0,
     "regularMarketDayLow": 2135.0,
-    "regularMarketDayHigh": 2155.0,
+    "regularMarketDayHigh": 2165.0,
     "dividendRate": 26.0,
-    "dividendYield": 1.21,
+    "dividendYield": 1.2,
     "exDividendDate": 1804723200,
     "payoutRatio": 0.24620001,
     "fiveYearAvgDividendYield": 1.49,
     "beta": 1.236,
-    "trailingPE": 21.653543,
-    "forwardPE": 14.303903,
-    "volume": 4106470,
-    "regularMarketVolume": 4106470,
-    "averageVolume": 32342960,
-    "averageVolume10days": 24994360,
-    "averageDailyVolume10Day": 24994360,
-    "bid": 2140.0,
-    "ask": 2145.0,
+    "trailingPE": 22.314478,
+    "forwardPE": 14.337245,
+    "volume": 17680777,
+    "regularMarketVolume": 17680777,
+    "averageVolume": 32101137,
+    "averageVolume10days": 23088468,
+    "averageDailyVolume10Day": 23088468,
+    "bid": 2145.0,
+    "ask": 2150.0,
     "bidSize": 0,
     "askSize": 0,
-    "marketCap": 55624926756864,
-    "fiftyTwoWeekLow": 1515.0,
+    "marketCap": 55754585276416,
+    "fiftyTwoWeekLow": 1545.0,
     "fiftyTwoWeekHigh": 2590.0,
     "allTimeHigh": 2590.0,
     "allTimeLow": 26.918774,
-    "fulldayPrice": 2145.0,
-    "fulldayChange": -30.0,
-    "fulldayChangePercent": -1.3793104,
-    "priceToSalesTrailing12Months": 11.249136,
-    "fiftyDayAverage": 2212.9,
-    "twoHundredDayAverage": 2281.325,
+    "fulldayPrice": 2150.0,
+    "fulldayChange": -25.0,
+    "fulldayChangePercent": -1.1494253,
+    "priceToSalesTrailing12Months": 11.275357,
+    "fiftyDayAverage": 2207.5,
+    "twoHundredDayAverage": 2282.55,
     "trailingAnnualDividendRate": 28.0,
     "trailingAnnualDividendYield": 0.012873563,
     "currency": "TWD",
     "tradeable": false,
-    "enterpriseValue": 53500994125824,
+    "enterpriseValue": 52852684750848,
     "profitMargins": 0.51116,
     "floatShares": 23651872822,
     "sharesOutstanding": 25932364970,
     "heldPercentInsiders": 0.0005,
-    "heldPercentInstitutions": 0.43381,
+    "heldPercentInstitutions": 0.43383,
     "impliedSharesOutstanding": 25932364970,
     "bookValue": 269.852,
-    "priceToBook": 7.948802,
+    "priceToBook": 7.9673305,
     "lastFiscalYearEnd": 1767139200,
     "nextFiscalYearEnd": 1798675200,
     "mostRecentQuarter": 1790726400,
     "earningsQuarterlyGrowth": 0.687,
     "netIncomeToCommon": 2527571476480,
-    "trailingEps": 99.06,
+    "trailingEps": 96.35,
     "forwardEps": 149.95908,
-    "pegRatio": 0.63,
+    "pegRatio": 0.64,
     "lastSplitFactor": "1.005:1",
     "lastSplitDate": 1247616000,
-    "enterpriseToRevenue": 10.82,
-    "enterpriseToEbitda": 14.86,
-    "52WeekChange": 0.40322578,
-    "SandP52WeekChange": 0.08003795,
+    "enterpriseToRevenue": 10.689,
+    "enterpriseToEbitda": 14.68,
+    "52WeekChange": 0.3564669,
+    "SandP52WeekChange": 0.0689615,
     "lastDividendValue": 9.0,
     "lastDividendDate": 1804723200,
     "quoteType": "EQUITY",
-    "currentPrice": 2145.0,
+    "currentPrice": 2150.0,
     "targetHighPrice": 5000.0,
     "targetLowPrice": 2700.0,
     "targetMeanPrice": 3422.7144,
@@ -28606,49 +28644,49 @@
     "triggerable": false,
     "customPriceAlertConfidence": "LOW",
     "exchange": "TAI",
-    "cryptoTradeable": false,
-    "fiftyTwoWeekRange": "1515.0 - 2590.0",
-    "fiftyTwoWeekHighChange": -445.0,
-    "fiftyTwoWeekHighChangePercent": -0.17181467,
-    "fiftyTwoWeekChangePercent": 40.32258,
-    "earningsTimestamp": 1799920800,
-    "earningsTimestampStart": 1799920800,
-    "earningsTimestampEnd": 1799920800,
-    "earningsCallTimestampStart": 1799906400,
-    "earningsCallTimestampEnd": 1799906400,
-    "isEarningsDateEstimate": false,
-    "epsTrailingTwelveMonths": 99.06,
-    "epsForward": 149.95908,
-    "epsCurrentYear": 110.70286,
-    "priceEpsCurrentYear": 19.376194,
-    "fiftyDayAverageChange": -67.8999,
-    "fiftyDayAverageChangePercent": -0.030683676,
-    "twoHundredDayAverageChange": -136.32495,
-    "twoHundredDayAverageChangePercent": -0.05975692,
+    "shortName": "TAIWAN SEMICONDUCTOR MANUFACTUR",
+    "longName": "Taiwan Semiconductor Manufacturing Company Limited",
+    "priceEpsCurrentYear": 19.42136,
+    "fiftyDayAverageChange": -57.5,
+    "fiftyDayAverageChangePercent": -0.026047565,
+    "twoHundredDayAverageChange": -132.55005,
+    "twoHundredDayAverageChangePercent": -0.058071036,
     "sourceInterval": 20,
     "exchangeDataDelayedBy": 20,
-    "averageAnalystRating": "1.3 - Strong Buy",
-    "corporateActions": [],
-    "regularMarketTime": 1798681490,
-    "marketState": "REGULAR",
-    "hasPrePostMarketData": false,
-    "firstTradeDateMilliseconds": 946947600000,
-    "regularMarketChange": -30.0,
-    "regularMarketChangePercent": -1.3793104,
-    "regularMarketPrice": 2145.0,
-    "regularMarketDayRange": "2135.0 - 2155.0",
-    "fullExchangeName": "Taiwan",
-    "averageDailyVolume3Month": 32342960,
-    "fiftyTwoWeekLowChange": 630.0,
-    "fiftyTwoWeekLowChangePercent": 0.41584158,
     "messageBoardId": "finmb_380075",
     "exchangeTimezoneName": "Asia/Taipei",
     "exchangeTimezoneShortName": "CST",
     "gmtOffSetMilliseconds": 28800000,
     "market": "tw_market",
     "esgPopulated": false,
-    "shortName": "TAIWAN SEMICONDUCTOR MANUFACTUR",
-    "longName": "Taiwan Semiconductor Manufacturing Company Limited",
+    "marketState": "CLOSED",
+    "corporateActions": [],
+    "regularMarketTime": 1798695006,
+    "averageAnalystRating": "1.3 - Strong Buy",
+    "cryptoTradeable": false,
+    "fiftyTwoWeekRange": "1545.0 - 2590.0",
+    "fiftyTwoWeekHighChange": -440.0,
+    "fiftyTwoWeekHighChangePercent": -0.16988418,
+    "fiftyTwoWeekChangePercent": 35.64669,
+    "earningsTimestamp": 1799920800,
+    "earningsTimestampStart": 1799920800,
+    "earningsTimestampEnd": 1799920800,
+    "earningsCallTimestampStart": 1799906400,
+    "earningsCallTimestampEnd": 1799906400,
+    "isEarningsDateEstimate": false,
+    "epsTrailingTwelveMonths": 96.35,
+    "epsForward": 149.95908,
+    "epsCurrentYear": 110.70286,
+    "hasPrePostMarketData": false,
+    "firstTradeDateMilliseconds": 946947600000,
+    "regularMarketChange": -25.0,
+    "regularMarketChangePercent": -1.1494253,
+    "regularMarketPrice": 2150.0,
+    "regularMarketDayRange": "2135.0 - 2165.0",
+    "fullExchangeName": "Taiwan",
+    "averageDailyVolume3Month": 32101137,
+    "fiftyTwoWeekLowChange": 605.0,
+    "fiftyTwoWeekLowChangePercent": 0.39158577,
     "isCMEFuture": false,
     "trailingPegRatio": null
   }
