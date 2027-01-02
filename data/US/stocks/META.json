@@ -1,7 +1,7 @@
 {
   "metadata": {
     "ticker": "META",
-    "ts": "2027-01-01T02:20:33.331557",
+    "ts": "2027-01-02T02:21:27.392149",
     "ver": "V10-Final-Union"
   },
   "fundamental_summary": {
@@ -131,7 +131,7 @@
     "compensationRisk": 10,
     "shareHolderRightsRisk": 10,
     "overallRisk": 10,
-    "governanceEpochDate": 1796083200,
+    "governanceEpochDate": 1798761600,
     "compensationAsOfEpochDate": 1767139200,
     "executiveTeam": [],
     "maxAge": 86400,
@@ -150,12 +150,12 @@
     "payoutRatio": 0.0716,
     "beta": 1.258,
     "trailingPE": 23.989424,
-    "forwardPE": 19.774527,
+    "forwardPE": 19.774183,
     "volume": 14042412,
     "regularMarketVolume": 14042412,
-    "averageVolume": 17579511,
-    "averageVolume10days": 11763410,
-    "averageDailyVolume10Day": 11763410,
+    "averageVolume": 17605595,
+    "averageVolume10days": 11840280,
+    "averageDailyVolume10Day": 11840280,
     "bid": 734.43,
     "ask": 750.0,
     "bidSize": 1,
@@ -169,8 +169,8 @@
     "fulldayChange": -3.414795,
     "fulldayChangePercent": -0.48423758,
     "priceToSalesTrailing12Months": 7.439291,
-    "fiftyDayAverage": 648.9972,
-    "twoHundredDayAverage": 631.051,
+    "fiftyDayAverage": 649.1748,
+    "twoHundredDayAverage": 631.4534,
     "trailingAnnualDividendRate": 2.1,
     "trailingAnnualDividendYield": 0.0029779207,
     "currency": "USD",
@@ -185,7 +185,7 @@
     "dateShortInterest": 1797292800,
     "sharesPercentSharesOut": 0.0221,
     "heldPercentInsiders": 0.00166,
-    "heldPercentInstitutions": 0.78785,
+    "heldPercentInstitutions": 0.78752,
     "shortRatio": 3.72,
     "shortPercentOfFloat": 0.0255,
     "impliedSharesOutstanding": 2556241253,
@@ -197,12 +197,12 @@
     "earningsQuarterlyGrowth": 2.64,
     "netIncomeToCommon": 75249000448,
     "trailingEps": 29.31,
-    "forwardEps": 35.55736,
-    "pegRatio": 1.51,
+    "forwardEps": 35.55798,
+    "pegRatio": 1.5,
     "enterpriseToRevenue": 7.573,
     "enterpriseToEbitda": 15.748,
-    "52WeekChange": 0.08422375,
-    "SandP52WeekChange": 0.0689615,
+    "52WeekChange": 0.081056595,
+    "SandP52WeekChange": 0.059363127,
     "lastDividendValue": 0.525,
     "lastDividendDate": 1797206400,
     "quoteType": "EQUITY",
@@ -242,20 +242,13 @@
     "triggerable": true,
     "customPriceAlertConfidence": "HIGH",
     "exchange": "NMS",
-    "postMarketPrice": 701.7752,
-    "postMarketChange": -1.3547974,
-    "regularMarketChange": -2.06,
-    "regularMarketChangePercent": -0.29212,
-    "regularMarketPrice": 703.13,
-    "regularMarketDayRange": "693.2501 - 705.0",
-    "fullExchangeName": "NasdaqGS",
-    "averageDailyVolume3Month": 17579511,
+    "averageDailyVolume3Month": 17605595,
     "fiftyTwoWeekLowChange": 182.87,
     "fiftyTwoWeekLowChangePercent": 0.35149732,
     "fiftyTwoWeekRange": "520.26 - 779.82",
     "fiftyTwoWeekHighChange": -76.69,
     "fiftyTwoWeekHighChangePercent": -0.09834321,
-    "fiftyTwoWeekChangePercent": 8.422375,
+    "fiftyTwoWeekChangePercent": 8.1056595,
     "dividendDate": 1797897600,
     "earningsTimestamp": 1792612800,
     "earningsTimestampStart": 1801083600,
@@ -264,35 +257,42 @@
     "earningsCallTimestampEnd": 1792612800,
     "isEarningsDateEstimate": true,
     "epsTrailingTwelveMonths": 29.31,
-    "epsForward": 35.55736,
+    "epsForward": 35.55798,
     "epsCurrentYear": 29.35775,
     "priceEpsCurrentYear": 23.950405,
-    "fiftyDayAverageChange": 54.132812,
-    "fiftyDayAverageChangePercent": 0.083409935,
-    "twoHundredDayAverageChange": 72.07898,
-    "twoHundredDayAverageChangePercent": 0.11422052,
+    "fiftyDayAverageChange": 53.9552,
+    "fiftyDayAverageChangePercent": 0.083113514,
+    "twoHundredDayAverageChange": 71.676575,
+    "twoHundredDayAverageChangePercent": 0.11351047,
     "sourceInterval": 15,
-    "exchangeDataDelayedBy": 15,
-    "ipoExpectedDate": "2022-06-09",
-    "prevName": "Facebook, Inc.",
-    "nameChangeDate": "2026-12-31",
-    "averageAnalystRating": "1.4 - Strong Buy",
-    "cryptoTradeable": false,
-    "marketState": "POSTPOST",
+    "marketState": "CLOSED",
     "messageBoardId": "finmb_20765463",
     "exchangeTimezoneName": "America/New_York",
     "exchangeTimezoneShortName": "EST",
     "gmtOffSetMilliseconds": -18000000,
     "market": "us_market",
     "esgPopulated": false,
+    "longName": "Meta Platforms, Inc.",
+    "shortName": "Meta Platforms, Inc.",
     "corporateActions": [],
     "postMarketTime": 1798765194,
     "regularMarketTime": 1798750801,
-    "shortName": "Meta Platforms, Inc.",
-    "longName": "Meta Platforms, Inc.",
+    "exchangeDataDelayedBy": 15,
+    "ipoExpectedDate": "2022-06-09",
+    "prevName": "Facebook, Inc.",
+    "nameChangeDate": "2027-01-01",
+    "averageAnalystRating": "1.4 - Strong Buy",
+    "cryptoTradeable": false,
+    "postMarketChangePercent": -0.19268093,
+    "postMarketPrice": 701.7752,
+    "postMarketChange": -1.3547974,
+    "regularMarketChange": -2.06,
+    "regularMarketChangePercent": -0.29212,
+    "regularMarketPrice": 703.13,
+    "regularMarketDayRange": "693.2501 - 705.0",
+    "fullExchangeName": "NasdaqGS",
     "hasPrePostMarketData": true,
     "firstTradeDateMilliseconds": 1337347800000,
-    "postMarketChangePercent": -0.19268093,
     "displayName": "Meta Platforms",
     "isCMEFuture": false,
     "trailingPegRatio": null
@@ -1543,30 +1543,30 @@
   },
   "news": [
     {
-      "id": "3a730969-3a0f-4a14-a4b4-a2e1f3ac4175",
+      "id": "76325202-d12d-30e4-8a42-d6888b8fa5f4",
       "content": {
-        "id": "3a730969-3a0f-4a14-a4b4-a2e1f3ac4175",
-        "contentType": "VIDEO",
-        "title": "The 2027 AI trade: Buy intelligence, question infrastructure",
-        "description": "<p>Octahedron Capital Founder & CIO Ram Parameswaran joins Deirdre Bosa Live to break down his AI investing playbook for 2027, where he sees the biggest opportunities and why he's favoring AI intelligence while questioning the infrastructure trade.</p>",
-        "summary": "Octahedron Capital Founder &amp; CIO Ram Parameswaran joins Deirdre Bosa Live to break down his AI investing playbook for 2027, where he sees the biggest opportunities and why he's favoring AI intelligence while questioning the infrastructure trade.",
-        "pubDate": "2026-12-31T21:28:12Z",
-        "displayTime": "2026-12-31T21:28:12Z",
+        "id": "76325202-d12d-30e4-8a42-d6888b8fa5f4",
+        "contentType": "STORY",
+        "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+        "description": null,
+        "summary": "Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX are on New York’s new AI registry. Their individual incident reports won’t be made public.",
+        "pubDate": "2027-01-01T22:37:00Z",
+        "displayTime": "2027-01-01T22:37:00Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/e49e8917-fd4f-4153-a1d3-b46676bfe7c6_fe5a5c23be324faefb0152071e4c07636bc20ca7e54f415d11bcdf84d040f62b.jpg_dca09fc4f2cdedd72a08aa5db2ed2c587b006b2915604231361ccf3a6130f89e.jpg_60d8578a221e37db7a000b4c5e10456ec5b005d0f9eca57f8dac6c52bb60e0fd.jpg",
-          "originalWidth": 8000,
-          "originalHeight": 4500,
+          "originalUrl": "https://media.zenfs.com/en/fortune_175/d73ad439df47dcea8a3485b8fc1cc0e8.jpg",
+          "originalWidth": 2048,
+          "originalHeight": 1365,
           "resolutions": [
             {
-              "url": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/e49e8917-fd4f-4153-a1d3-b46676bfe7c6_fe5a5c23be324faefb0152071e4c07636bc20ca7e54f415d11bcdf84d040f62b.jpg_dca09fc4f2cdedd72a08aa5db2ed2c587b006b2915604231361ccf3a6130f89e.jpg_60d8578a221e37db7a000b4c5e10456ec5b005d0f9eca57f8dac6c52bb60e0fd.jpg",
-              "width": 8000,
-              "height": 4500,
+              "url": "https://media.zenfs.com/en/fortune_175/d73ad439df47dcea8a3485b8fc1cc0e8.jpg",
+              "width": 2048,
+              "height": 1365,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/b6f8f2c52eff1ce5021ac95994b91647d348f5d83742f854a628f3ea14c60328/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fe49e8917-fd4f-4153-a1d3-b46676bfe7c6_fe5a5c23be324faefb0152071e4c07636bc20ca7e54f415d11bcdf84d040f62b.jpg_dca09fc4f2cdedd72a08aa5db2ed2c587b006b2915604231361ccf3a6130f89e.jpg_60d8578a221e37db7a000b4c5e10456ec5b005d0f9eca57f8dac6c52bb60e0fd.jpg",
+              "url": "https://s.yimg.com/lo/mysterio/api/3f877362322e67e319bebad91456659f409c719296073c9951a69bc1e54fc756/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffortune_175%2Fd73ad439df47dcea8a3485b8fc1cc0e8.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -1574,230 +1574,67 @@
           ]
         },
         "provider": {
-          "displayName": "Yahoo Finance Video",
-          "url": "https://finance.yahoo.com/"
+          "displayName": "Fortune",
+          "url": "http://fortune.com/"
         },
         "canonicalUrl": {
-          "url": "https://finance.yahoo.com/video/the-2027-ai-trade-buy-intelligence-question-infrastructure-212812917.html"
+          "url": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/video/the-2027-ai-trade-buy-intelligence-question-infrastructure-212812917.html"
+          "url": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html"
         },
         "finance": {
           "premiumFinance": {
             "isPremiumNews": false
           },
           "stockTickers": [
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "ANT"
-            },
             {
               "symbol": "OPAI.PVT"
             },
             {
               "symbol": "GOOGN"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "f9130c9e-f152-421f-9600-921dd047f718",
-      "content": {
-        "id": "f9130c9e-f152-421f-9600-921dd047f718",
-        "contentType": "VIDEO",
-        "title": "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
-        "description": "<p>Yahoo Finance Executive Editor Brian Sozzi looks back on the floundering restaurant industry after a year full of franchise closures and bankruptcies for various fast food brands.</p>\n<p>Slatestone Wealth Partner and Chief Market Strategist, Kace Capital Advisors Founder and CEO Kenny Polcari, joins Sozzi for a 1-on-1 to discuss the past year in the markets, a look ahead to 2027, and what investing resolutions you can make for the future. </p>",
-        "summary": "Yahoo Finance Executive Editor Brian Sozzi looks back on the floundering restaurant industry after a year full of franchise closures and bankruptcies for various fast food brands.\n\nSlatestone Wealth Partner and Chief Market Strategist, Kace Capital Advisors Founder and CEO Kenny Polcari, joins Sozzi for a 1-on-1 to discuss the past year in the markets, a look ahead to 2027, and what investing resolutions you can make for the future. ",
-        "pubDate": "2026-12-31T15:05:21Z",
-        "displayTime": "2026-12-31T15:05:21Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/video-frame-1798729442276_5295.jpg_d875288e9461d2e892c883918838dfdffcd1e3b3b4656081bd79282248210cab.jpg",
-          "originalWidth": 1390,
-          "originalHeight": 782,
-          "resolutions": [
-            {
-              "url": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/video-frame-1798729442276_5295.jpg_d875288e9461d2e892c883918838dfdffcd1e3b3b4656081bd79282248210cab.jpg",
-              "width": 1390,
-              "height": 782,
-              "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/463be076069735eb0cf1e783b31c13eb210f4ac7d8e67add7f2fbe6004f8c4fa/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1798729442276_5295.jpg_d875288e9461d2e892c883918838dfdffcd1e3b3b4656081bd79282248210cab.jpg",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Yahoo Finance Video",
-          "url": "https://finance.yahoo.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/video/markets-wrap-up-trading-year-restaurant-bankruptcies-surge-in-2026-150521008.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/video/markets-wrap-up-trading-year-restaurant-bankruptcies-surge-in-2026-150521008.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "AMZN"
+              "symbol": "SPCX"
             },
             {
-              "symbol": "^GSPC"
+              "symbol": "ANT"
             },
             {
               "symbol": "META"
             },
             {
-              "symbol": "ORCL"
-            },
-            {
-              "symbol": "NVDA"
-            },
-            {
-              "symbol": "^NDX"
-            },
-            {
-              "symbol": "DX-Y.NYB"
-            },
-            {
-              "symbol": "AVGO"
-            },
-            {
-              "symbol": "TGT"
-            },
-            {
-              "symbol": "F"
-            },
-            {
-              "symbol": "BTC-USD"
-            },
-            {
               "symbol": "MSFT"
-            },
-            {
-              "symbol": "WEN"
-            },
-            {
-              "symbol": "GC=F"
-            },
-            {
-              "symbol": "GOOGN"
-            },
-            {
-              "symbol": "MU"
             }
           ]
         }
       }
     },
     {
-      "id": "9fc500de-d123-4424-9010-12bcb5930c4b",
+      "id": "0f9ea1ba-aaa6-375c-939d-c8f58baddc79",
       "content": {
-        "id": "9fc500de-d123-4424-9010-12bcb5930c4b",
+        "id": "0f9ea1ba-aaa6-375c-939d-c8f58baddc79",
         "contentType": "STORY",
-        "title": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
+        "title": "Meta (META) Stock Looks Like A Bargain On Earnings",
         "description": null,
-        "summary": "Amazon has had quite the year despite being under the radar.",
-        "pubDate": "2026-12-31T13:37:26Z",
-        "displayTime": "2026-12-31T13:37:26Z",
+        "summary": "Meta Platforms has delivered a strong multi year run while staying at the center of the AI build out and regulatory spotlight, which raises a simple question for you as an investor. Is the current share price mainly reflecting its earnings power or is it leaning more on hope about what those profits could become. Over the past 5 years Meta Platforms has returned 113.7%, putting real weight on whether that share price now lines up with what the business actually earns. Heavy AI and data...",
+        "pubDate": "2027-01-01T21:07:55Z",
+        "displayTime": "2027-01-01T21:07:55Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/2026-12/e165920a-6f98-4f08-ba73-7d648c2e5cf3",
-          "originalWidth": 6048,
-          "originalHeight": 4032,
-          "resolutions": [
-            {
-              "url": "https://d29szjachogqwa.cloudfront.net/images/2026-12/e165920a-6f98-4f08-ba73-7d648c2e5cf3",
-              "width": 6048,
-              "height": 4032,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/395124431aeba192d9b16ce2b37f71984edd556d0be36b05455607439b2c3939/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fe165920a-6f98-4f08-ba73-7d648c2e5cf3",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/article/amazon-stock-crushes-microsoft-alphabet-meta-and-oracle-in-2026-as-aws-fuels-its-ai-comeback-133726387.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/article/amazon-stock-crushes-microsoft-alphabet-meta-and-oracle-in-2026-as-aws-fuels-its-ai-comeback-133726387.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "AMZN"
-            },
-            {
-              "symbol": "MSFT"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "GOOGN"
-            },
-            {
-              "symbol": "ORCL"
-            },
-            {
-              "symbol": "^NDX"
-            },
-            {
-              "symbol": "NVDA"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "566b28c6-0bdf-3f3b-9f24-0f31ba39f6dc",
-      "content": {
-        "id": "566b28c6-0bdf-3f3b-9f24-0f31ba39f6dc",
-        "contentType": "STORY",
-        "title": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?",
-        "description": null,
-        "summary": "AI data center deals reshape the story for Corning Corning (GLW) is back in focus after securing multi year optical connectivity agreements with Meta Platforms and Amazon, each estimated at US$6b, tied to AI driven data center build outs. Those long term commitments point to sizable demand visibility for Corning’s optical communications segment, and they arrive as the stock has already moved sharply higher in 2026 on AI infrastructure spending themes. Corning’s share price has cooled in the...",
-        "pubDate": "2026-12-31T23:13:31Z",
-        "displayTime": "2026-12-31T23:13:31Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/simply_wall_st__316/1be9f76f003675746bbcdc9e37ba93c7.jpg",
+          "originalUrl": "https://media.zenfs.com/en/simply_wall_st__316/e70faf69adb58a11417039c474d60f34.jpg",
           "originalWidth": 1600,
           "originalHeight": 900,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/simply_wall_st__316/1be9f76f003675746bbcdc9e37ba93c7.jpg",
+              "url": "https://media.zenfs.com/en/simply_wall_st__316/e70faf69adb58a11417039c474d60f34.jpg",
               "width": 1600,
               "height": 900,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/9518f093cf65997f6d7093d05c745cea3b9e6a51879e84d0cc61c5de951eeef5/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F1be9f76f003675746bbcdc9e37ba93c7.jpg",
+              "url": "https://s.yimg.com/lo/mysterio/api/231dfbf51d1cca0096bec1fec1610e257bbb84b1ec2ebe37a48385f638efd902/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Fe70faf69adb58a11417039c474d60f34.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -1809,10 +1646,10 @@
           "url": "https://simplywall.st/"
         },
         "canonicalUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/corning-glw-undervalued-ai-data-231331540.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-meta-stock-looks-bargain-210755065.html"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/corning-glw-undervalued-ai-data-231331540.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-meta-stock-looks-bargain-210755065.html"
         },
         "finance": {
           "premiumFinance": {
@@ -1820,120 +1657,37 @@
           },
           "stockTickers": [
             {
-              "symbol": "GLW"
-            },
-            {
               "symbol": "META"
-            },
-            {
-              "symbol": "AMZN"
             }
           ]
         }
       }
     },
     {
-      "id": "411eca03-614c-4bef-b9cd-e17c7e2abac8",
+      "id": "a67a146f-4664-3306-a515-1ffd3690de74",
       "content": {
-        "id": "411eca03-614c-4bef-b9cd-e17c7e2abac8",
-        "contentType": "VIDEO",
-        "title": "Anthropic's privacy problem just hit Wall Street",
-        "description": "<p>Anthropic (<a target=\"_blank\" rel=\"\" class=\"link\" href=\"https://finance.yahoo.com/quote/ANT/\" data-i13n=\"cpos:1;pos:1\">ANT</a>) shares are sinking on the last trading day of 2026 as claims that Claude's desktop app sent private chat titles to a third-party tracker spill from X onto Wall Street. It's awkward timing for the \"safety-first\" lab, just hours after CEO Dario Amodei pledged to make security a top priority in 2027. Deirdre Bosa argues that public-company life means privacy blunders now hit the tape, but Anthropic (<a target=\"_blank\" rel=\"\" class=\"link\" href=\"https://finance.yahoo.com/quote/ANT/\" data-i13n=\"cpos:2;pos:1\">ANT</a>) still ends the year as the company everyone else is chasing.</p>",
-        "summary": "Anthropic (ANT) shares are sinking on the last trading day of 2026 as claims that Claude's desktop app sent private chat titles to a third-party tracker spill from X onto Wall Street. It's awkward timing for the \"safety-first\" lab, just hours after CEO Dario Amodei pledged to make security a top priority in 2027. Deirdre Bosa argues that public-company life means privacy blunders now hit the tape, but Anthropic (ANT) still ends the year as the company everyone else is chasing.",
-        "pubDate": "2026-12-31T22:07:29Z",
-        "displayTime": "2026-12-31T22:07:29Z",
-        "isHosted": true,
-        "previewUrl": null,
-        "thumbnail": {
-          "originalUrl": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/dbl-episode-thumb-template-123126_2927.png",
-          "originalWidth": 1920,
-          "originalHeight": 1080,
-          "resolutions": [
-            {
-              "url": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/dbl-episode-thumb-template-123126_2927.png",
-              "width": 1920,
-              "height": 1080,
-              "tag": "original"
-            },
-            {
-              "url": "https://s.yimg.com/lo/mysterio/api/f78a7a17550f651dee1f94a025f488059de8cdff3bd78a58e5f1e50e4c2831d9/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fdbl-episode-thumb-template-123126_2927.png",
-              "width": 170,
-              "height": 128,
-              "tag": "170x128"
-            }
-          ]
-        },
-        "provider": {
-          "displayName": "Yahoo Finance Video",
-          "url": "https://finance.yahoo.com/"
-        },
-        "canonicalUrl": {
-          "url": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html"
-        },
-        "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html"
-        },
-        "finance": {
-          "premiumFinance": {
-            "isPremiumNews": false
-          },
-          "stockTickers": [
-            {
-              "symbol": "ANT"
-            },
-            {
-              "symbol": "OPAI.PVT"
-            },
-            {
-              "symbol": "META"
-            },
-            {
-              "symbol": "AMZN"
-            },
-            {
-              "symbol": "CRM"
-            },
-            {
-              "symbol": "ADBE"
-            },
-            {
-              "symbol": "^NDX"
-            },
-            {
-              "symbol": "GOOGN"
-            },
-            {
-              "symbol": "NVDA"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "582a98fb-fd6f-324b-b734-2ac7ba375b6a",
-      "content": {
-        "id": "582a98fb-fd6f-324b-b734-2ac7ba375b6a",
+        "id": "a67a146f-4664-3306-a515-1ffd3690de74",
         "contentType": "STORY",
-        "title": "Bad Timing for Meta: Its AI Chief Says AI Will Beat Humans “at Building Businesses” Before Zuckerberg Testifies",
+        "title": "Opinion: “Meta Could Benefit From an AI Bust,” per Dan Niles. Here Are His Other 2027 Picks",
         "description": null,
-        "summary": "Key TakeawaysMeta Platforms (META) Chief AI Officer Alexandr Wang apologized for his language after remarks predicting AI would outperform humans in business became public on December 29. CEO Mark Zuckerberg is scheduled to testify before Congress on February 9, 2027.",
-        "pubDate": "2026-12-31T21:20:27Z",
-        "displayTime": "2026-12-31T21:20:27Z",
+        "summary": "Key TakeawaysDan Niles named Meta Platforms (META), Alphabet (GOOGL), Apple (AAPL), Amazon (AMZN), and three-month Treasury bills as his top picks for 2027. Niles believes Meta could benefit from lower AI infrastructure costs while AI agents continue to strengthen its advertising business.",
+        "pubDate": "2027-01-01T21:05:01Z",
+        "displayTime": "2027-01-01T21:05:01Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/tikr_258/c645d6024df2baaabfa0fbf6ab9def9b",
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/a314b2fee9819e4d24d9ac15c7014d19",
           "originalWidth": 1280,
           "originalHeight": 720,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/tikr_258/c645d6024df2baaabfa0fbf6ab9def9b",
+              "url": "https://media.zenfs.com/en/tikr_258/a314b2fee9819e4d24d9ac15c7014d19",
               "width": 1280,
               "height": 720,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/2ef928ddcc91cfc7e11c0dc66c146b0001dc5f97dde9dcc23e6f554ed1d05f98/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fc645d6024df2baaabfa0fbf6ab9def9b",
+              "url": "https://s.yimg.com/lo/mysterio/api/549345f88034bf37b9553b110572ee776d48658051ee93504c7cb7ff601fba8d/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2Fa314b2fee9819e4d24d9ac15c7014d19",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -1945,10 +1699,10 @@
           "url": "https://www.tikr.com/"
         },
         "canonicalUrl": {
-          "url": "https://www.tikr.com/blog/bad-timing-for-meta-its-ai-chief-says-ai-will-beat-humans-at-building-businesses-before-zuckerberg-testifies?ref=yahoofinance&tlnk=yf-261231-m9cxr2m4"
+          "url": "https://www.tikr.com/blog/opinion-meta-could-benefit-from-an-ai-bust-per-dan-niles-here-are-his-other-2027-picks?ref=yahoofinance&tlnk=yf-270101-3f772mxp"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/bad-timing-meta-ai-chief-212027146.html"
+          "url": "https://finance.yahoo.com/technology/ai/articles/opinion-meta-could-benefit-ai-210501612.html"
         },
         "finance": {
           "premiumFinance": {
@@ -1957,42 +1711,36 @@
           "stockTickers": [
             {
               "symbol": "META"
-            },
-            {
-              "symbol": "ANET"
-            },
-            {
-              "symbol": "AMD"
             }
           ]
         }
       }
     },
     {
-      "id": "3a13f462-f01b-3116-aefa-84da94e0485a",
+      "id": "fa0c404c-807e-3654-a6d9-273f8bd40b97",
       "content": {
-        "id": "3a13f462-f01b-3116-aefa-84da94e0485a",
+        "id": "fa0c404c-807e-3654-a6d9-273f8bd40b97",
         "contentType": "STORY",
-        "title": "Netflix Stock At Half Off Was Never The Bottom",
+        "title": "What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?",
         "description": null,
-        "summary": "When a famous stock loses half its value, buying it can look easy, because great companies come back. Netflix's own record mostly backs that up: it has fallen by half five times since 2002 and climbed back to its old high every time. What the record does not back is buying the moment the price first looks like half off. In all five falls the stock kept dropping after that point, and in three of them it lost more than half of what was left. Netflix now sits about 53% below its June 2025 record hi",
-        "pubDate": "2026-12-31T19:10:02Z",
-        "displayTime": "2026-12-31T19:10:02Z",
+        "summary": "Meta Platforms (NasdaqGS:META) is facing a major California lawsuit that a state court has allowed to move forward. The case alleges Meta knowingly facilitated and profited from billions of scam adverts run across its social platforms. Plaintiffs claim Meta's algorithms and AI tools targeted fraudulent ads at vulnerable groups, including seniors, to maximise engagement and revenue. The court's decision to open discovery into Meta's internal ad and enforcement practices on alleged scam...",
+        "pubDate": "2027-01-01T20:07:01Z",
+        "displayTime": "2027-01-01T20:07:01Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/trefis_142/a9fbe6d9120decf997e339ce82df8aba.jpg",
-          "originalWidth": 2560,
-          "originalHeight": 1514,
+          "originalUrl": "https://media.zenfs.com/en/simply_wall_st__316/e70faf69adb58a11417039c474d60f34.jpg",
+          "originalWidth": 1600,
+          "originalHeight": 900,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/trefis_142/a9fbe6d9120decf997e339ce82df8aba.jpg",
-              "width": 2560,
-              "height": 1514,
+              "url": "https://media.zenfs.com/en/simply_wall_st__316/e70faf69adb58a11417039c474d60f34.jpg",
+              "width": 1600,
+              "height": 900,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/12308358613930d04b1268af14c7e5aff27c198c9e82de73b90b8679326384d2/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftrefis_142%2Fa9fbe6d9120decf997e339ce82df8aba.jpg",
+              "url": "https://s.yimg.com/lo/mysterio/api/231dfbf51d1cca0096bec1fec1610e257bbb84b1ec2ebe37a48385f638efd902/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Fe70faf69adb58a11417039c474d60f34.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -2000,26 +1748,20 @@
           ]
         },
         "provider": {
-          "displayName": "Trefis",
-          "url": "https://www.trefis.com/"
+          "displayName": "Simply Wall St.",
+          "url": "https://simplywall.st/"
         },
         "canonicalUrl": {
-          "url": "https://www.trefis.com/stock/nflx/articles/640788/netflix-stock-at-half-off-was-never-the-bottom/2026-12-31"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/could-meta-platforms-meta-discovery-200701647.html"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-stock-half-off-never-191002290.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/could-meta-platforms-meta-discovery-200701647.html"
         },
         "finance": {
           "premiumFinance": {
             "isPremiumNews": false
           },
           "stockTickers": [
-            {
-              "symbol": "NFLX"
-            },
-            {
-              "symbol": "AMZN"
-            },
             {
               "symbol": "META"
             }
@@ -2028,30 +1770,30 @@
       }
     },
     {
-      "id": "52239cbf-3c00-3d3b-8021-f04f3f206f04",
+      "id": "c9610477-77c8-3dde-99b3-d885a5800571",
       "content": {
-        "id": "52239cbf-3c00-3d3b-8021-f04f3f206f04",
+        "id": "c9610477-77c8-3dde-99b3-d885a5800571",
         "contentType": "STORY",
-        "title": "Big Tech’s $1.2 Trillion Spending Bill for 2027 Beats the Rest of the S&P 500 Put Together",
+        "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
         "description": null,
-        "summary": "Five giants are racing to build AI data centers faster than their cash can follow, and the biggest spender trades at the cheapest multiple of the group. One earnings report in February could show whether investors still trust the payoff.",
-        "pubDate": "2026-12-31T19:02:05Z",
-        "displayTime": "2026-12-31T19:02:05Z",
+        "summary": "Nvidia struggled in the final quarter of 2026, but a comeback could be on the horizon.",
+        "pubDate": "2027-01-01T19:15:01Z",
+        "displayTime": "2027-01-01T19:15:01Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/af6fef9e796dcf2c65d9906cbaf26895",
-          "originalWidth": 2560,
-          "originalHeight": 1440,
+          "originalUrl": "https://media.zenfs.com/en/motleyfool.com/dfd1306c41cd7a9875a0f0fb8b73189a.jpg",
+          "originalWidth": 1301,
+          "originalHeight": 867,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/24_7_wall_st__718/af6fef9e796dcf2c65d9906cbaf26895",
-              "width": 2560,
-              "height": 1440,
+              "url": "https://media.zenfs.com/en/motleyfool.com/dfd1306c41cd7a9875a0f0fb8b73189a.jpg",
+              "width": 1301,
+              "height": 867,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/82a6761d133e2daddcfa6447f4ff983536b1195c68da2d7e2dd88520116585fc/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Faf6fef9e796dcf2c65d9906cbaf26895",
+              "url": "https://s.yimg.com/lo/mysterio/api/72d33d31920ee218909bee896995015218737a683ea4091544c6454b226592fa/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fdfd1306c41cd7a9875a0f0fb8b73189a.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -2059,31 +1801,167 @@
           ]
         },
         "provider": {
-          "displayName": "24/7 Wall St.",
-          "url": "https://247wallst.com/"
+          "displayName": "Motley Fool",
+          "url": "http://www.fool.com/"
         },
         "canonicalUrl": {
-          "url": "https://247wallst.com/investing/2026/12/31/big-techs-1-2-trillion-spending-bill-for-2027-beats-the-rest-of-the-sp-500-put-together/"
+          "url": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/big-tech-1-2-trillion-190205684.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/worst-performing-magnificent-seven-stock-191501465.html"
         },
         "finance": {
           "premiumFinance": {
             "isPremiumNews": false
           },
           "stockTickers": [
+            {
+              "symbol": "NVDA"
+            },
             {
               "symbol": "GOOGN"
             },
             {
-              "symbol": "^GSPC"
+              "symbol": "AAPL"
+            },
+            {
+              "symbol": "MSFT"
             },
             {
               "symbol": "AMZN"
             },
             {
-              "symbol": "MSFT"
+              "symbol": "META"
+            },
+            {
+              "symbol": "TSLA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "6b0b33c6-e437-38bc-b3da-f163315b213f",
+      "content": {
+        "id": "6b0b33c6-e437-38bc-b3da-f163315b213f",
+        "contentType": "STORY",
+        "title": "AppLovin vs. Reddit: A Look at Which Growth Stock Is a Better Buy for 2027",
+        "description": null,
+        "summary": "AppLovin's revenue grew nearly 47% in the trailing 12 months, while Reddit's rose over 62% during the same period.",
+        "pubDate": "2027-01-01T18:40:33Z",
+        "displayTime": "2027-01-01T18:40:33Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/motleyfool.com/12145d88c9a386257d490910756ed2d9.png",
+          "originalWidth": 2800,
+          "originalHeight": 1576,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/motleyfool.com/12145d88c9a386257d490910756ed2d9.png",
+              "width": 2800,
+              "height": 1576,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/900c1374e1511d47d4c36ff323b9c7a5496526fb7131924073087290e8ba43f1/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F12145d88c9a386257d490910756ed2d9.png",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "Motley Fool",
+          "url": "http://www.fool.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.fool.com/coverage/better-buy/2027/01/01/applovin-vs-reddit-a-look-at-which-growth-stock-is-a-better-buy-for-2027/"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-vs-reddit-look-growth-184033007.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "APP"
+            },
+            {
+              "symbol": "RDDT"
+            },
+            {
+              "symbol": "U"
+            },
+            {
+              "symbol": "GOOGN"
+            },
+            {
+              "symbol": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "1391c5d9-7354-3bdd-a463-52eb131455f0",
+      "content": {
+        "id": "1391c5d9-7354-3bdd-a463-52eb131455f0",
+        "contentType": "STORY",
+        "title": "AI Compute Is “Really a Race of Two,” Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?",
+        "description": null,
+        "summary": "Key TakeawaysBroadcom has reportedly agreed to lend Oracle up to $15. 7 billion for OpenAI’s custom chips, and Gil Luria says only Nvidia and Broadcom can keep up in financing customers.",
+        "pubDate": "2027-01-01T17:07:15Z",
+        "displayTime": "2027-01-01T17:07:15Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/4308cdd64df290c06e99c6e84fabccc5",
+          "originalWidth": 1280,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/tikr_258/4308cdd64df290c06e99c6e84fabccc5",
+              "width": 1280,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/a63a278fa3ef27d53431e1a2c0d71233433698553d00ba421ae2a8ac4c006779/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F4308cdd64df290c06e99c6e84fabccc5",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "TIKR",
+          "url": "https://www.tikr.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.tikr.com/blog/ai-compute-is-really-a-race-of-two-nvidia-and-broadcom-per-gil-luria-so-where-does-that-leave-amd?ref=yahoofinance&tlnk=yf-270101-jqqv52pr"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/ai-compute-really-race-two-170715816.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "AVGO"
+            },
+            {
+              "symbol": "AMD"
+            },
+            {
+              "symbol": "NVDA"
+            },
+            {
+              "symbol": "OPAI.PVT"
             },
             {
               "symbol": "ORCL"
@@ -2096,30 +1974,86 @@
       }
     },
     {
-      "id": "021a829f-5f18-30d0-b79f-e7afae5dfd27",
+      "id": "5980b00d-3870-3451-a742-4079478e4119",
       "content": {
-        "id": "021a829f-5f18-30d0-b79f-e7afae5dfd27",
+        "id": "5980b00d-3870-3451-a742-4079478e4119",
         "contentType": "STORY",
-        "title": "Trump Media Is Up 4% Today but Still Down 87% in 2026 After the Nuclear Fusion Pivot. What Will It Take to Get DJT Stock Back to $2?",
+        "title": "Schumer Calls AI Guardrails “a Top Priority” for the New Democratic Majority. That’s a Big Risk for Alphabet and Meta",
         "description": null,
-        "summary": "Trump Media shares have cratered since the fusion pivot, and a doubled share count looms. Three levers could decide whether DJT ever reclaims its December footing, and one of them hinges on how TAE's ambitions get paid for.",
-        "pubDate": "2026-12-31T18:55:30Z",
-        "displayTime": "2026-12-31T18:55:30Z",
+        "summary": "Key TakeawaysAlphabet (GOOG) and Meta Platforms (META) closed at $277. 68 and $703.",
+        "pubDate": "2027-01-01T15:36:44Z",
+        "displayTime": "2027-01-01T15:36:44Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/2b608dc56d73948182625af06c47032d.jpg",
+          "originalUrl": "https://media.zenfs.com/en/tikr_258/0c429580351dfdc97be537ec6666c98d",
+          "originalWidth": 1280,
+          "originalHeight": 720,
+          "resolutions": [
+            {
+              "url": "https://media.zenfs.com/en/tikr_258/0c429580351dfdc97be537ec6666c98d",
+              "width": 1280,
+              "height": 720,
+              "tag": "original"
+            },
+            {
+              "url": "https://s.yimg.com/lo/mysterio/api/1e13dfd8e36645d5c2e15a8d7c1c01170a0b9785abd5002a1ae94c26357f1289/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F0c429580351dfdc97be537ec6666c98d",
+              "width": 170,
+              "height": 128,
+              "tag": "170x128"
+            }
+          ]
+        },
+        "provider": {
+          "displayName": "TIKR",
+          "url": "https://www.tikr.com/"
+        },
+        "canonicalUrl": {
+          "url": "https://www.tikr.com/blog/schumer-calls-ai-guardrails-a-top-priority-for-the-new-democratic-majority-thats-a-big-risk-for-alphabet-and-meta?ref=yahoofinance&tlnk=yf-270101-fr5qw4qm"
+        },
+        "clickThroughUrl": {
+          "url": "https://finance.yahoo.com/technology/ai/articles/schumer-calls-ai-guardrails-top-153644873.html"
+        },
+        "finance": {
+          "premiumFinance": {
+            "isPremiumNews": false
+          },
+          "stockTickers": [
+            {
+              "symbol": "GOOGN"
+            },
+            {
+              "symbol": "META"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "b586a9d2-719c-3f08-9b1f-ccdac975b314",
+      "content": {
+        "id": "b586a9d2-719c-3f08-9b1f-ccdac975b314",
+        "contentType": "STORY",
+        "title": "Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026",
+        "description": null,
+        "summary": "Four giants poured billions into AI data centers, and only one kept investors smiling. A late-year reversal, a hidden Anthropic windfall, and the deepest cash burn of the group all shaped the outcome. Is the rally built to last?",
+        "pubDate": "2027-01-01T14:12:37Z",
+        "displayTime": "2027-01-01T14:12:37Z",
+        "isHosted": true,
+        "previewUrl": null,
+        "thumbnail": {
+          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/8487279347e37c6b21cb038145cbe8fe.jpg",
           "originalWidth": 1366,
           "originalHeight": 767,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/24_7_wall_st__718/2b608dc56d73948182625af06c47032d.jpg",
+              "url": "https://media.zenfs.com/en/24_7_wall_st__718/8487279347e37c6b21cb038145cbe8fe.jpg",
               "width": 1366,
               "height": 767,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/d8549480d9d2c6d7417ec1140615d757c4a0e5d2337128af54199e36dda650d0/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F2b608dc56d73948182625af06c47032d.jpg",
+              "url": "https://s.yimg.com/lo/mysterio/api/31f566659ffa04d994214ed35744a58edb0b5aaeb99a4f806a8238a5c0f8b037/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F8487279347e37c6b21cb038145cbe8fe.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -2131,10 +2065,10 @@
           "url": "https://247wallst.com/"
         },
         "canonicalUrl": {
-          "url": "https://247wallst.com/investing/2026/12/31/trump-media-is-up-4-today-but-still-down-87-in-2026-after-the-nuclear-fusion-pivot-what-will-it-take-to-get-djt-stock-back-to-2/"
+          "url": "https://247wallst.com/investing/2027/01/01/amazon-was-the-only-hyperscaler-stock-to-beat-the-nasdaq-100-in-2026/"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/trump-media-4-today-still-185530119.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-only-hyperscaler-stock-beat-141237164.html"
         },
         "finance": {
           "premiumFinance": {
@@ -2142,49 +2076,49 @@
           },
           "stockTickers": [
             {
-              "symbol": "DJT"
+              "symbol": "AMZN"
+            },
+            {
+              "symbol": "GOOG"
             },
             {
               "symbol": "META"
             },
             {
-              "symbol": "OKLO"
+              "symbol": "MSFT"
             },
             {
-              "symbol": "RUM"
-            },
-            {
-              "symbol": "SMR"
+              "symbol": "ORCL"
             }
           ]
         }
       }
     },
     {
-      "id": "d68e7a14-9f2b-389f-bc48-fe5b8b36fb65",
+      "id": "b40bca36-db76-3958-b2ac-6a032c7f2edc",
       "content": {
-        "id": "d68e7a14-9f2b-389f-bc48-fe5b8b36fb65",
+        "id": "b40bca36-db76-3958-b2ac-6a032c7f2edc",
         "contentType": "STORY",
-        "title": "House Democrat has 3 blunt words for SpaceX and Anthropic",
+        "title": "AMD’s 2027 Bull Case Starts at $466—With Wall Street’s Top Target Sitting Much Higher",
         "description": null,
-        "summary": "SpaceX and Anthropic just picked up a February date that no earnings calendar shows. The wording hints at what comes next.",
-        "pubDate": "2026-12-31T18:33:00Z",
-        "displayTime": "2026-12-31T18:33:00Z",
+        "summary": "AMD more than doubled in 2026, yet the stock still trails its peak by nearly 30%. Getting to $700 next year demands a steep climb, and it hinges on Helios, Venice, and a supply gap that Lisa Su admits is real.",
+        "pubDate": "2027-01-01T12:49:12Z",
+        "displayTime": "2027-01-01T12:49:12Z",
         "isHosted": true,
         "previewUrl": null,
         "thumbnail": {
-          "originalUrl": "https://media.zenfs.com/en/thestreet_881/d6a125ec21888c9ab7df43808b152a64.jpg",
-          "originalWidth": 3840,
-          "originalHeight": 2560,
+          "originalUrl": "https://media.zenfs.com/en/24_7_wall_st__718/62d4646243f67e87d341147839de9495.jpg",
+          "originalWidth": 1366,
+          "originalHeight": 768,
           "resolutions": [
             {
-              "url": "https://media.zenfs.com/en/thestreet_881/d6a125ec21888c9ab7df43808b152a64.jpg",
-              "width": 3840,
-              "height": 2560,
+              "url": "https://media.zenfs.com/en/24_7_wall_st__718/62d4646243f67e87d341147839de9495.jpg",
+              "width": 1366,
+              "height": 768,
               "tag": "original"
             },
             {
-              "url": "https://s.yimg.com/lo/mysterio/api/c60bd8ff4dad399c6de367dc46d28e9a4c9347c7dba437565622a1e5059266a9/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2Fd6a125ec21888c9ab7df43808b152a64.jpg",
+              "url": "https://s.yimg.com/lo/mysterio/api/ec71216fea1f683c2e582dee382b1e00cf6991887009347a92d48a3d7d7dd9b7/lightyear_networkapi/resizefill_w170_h128/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F62d4646243f67e87d341147839de9495.jpg",
               "width": 170,
               "height": 128,
               "tag": "170x128"
@@ -2192,14 +2126,14 @@
           ]
         },
         "provider": {
-          "displayName": "TheStreet",
-          "url": "https://www.thestreet.com/"
+          "displayName": "24/7 Wall St.",
+          "url": "https://247wallst.com/"
         },
         "canonicalUrl": {
-          "url": "https://www.thestreet.com/technology/spacex-anthropic-3-blunt-words-house-democrat"
+          "url": "https://247wallst.com/investing/2027/01/01/amds-2027-bull-case-starts-at-466-with-wall-streets-top-target-sitting-much-higher/"
         },
         "clickThroughUrl": {
-          "url": "https://finance.yahoo.com/technology/ai/articles/house-democrat-3-blunt-words-183300525.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amd-2027-bull-case-starts-124912180.html"
         },
         "finance": {
           "premiumFinance": {
@@ -2207,19 +2141,16 @@
           },
           "stockTickers": [
             {
-              "symbol": "SPCX"
-            },
-            {
-              "symbol": "ANT"
-            },
-            {
-              "symbol": "OPAI.PVT"
-            },
-            {
-              "symbol": "GOOGN"
+              "symbol": "AMD"
             },
             {
               "symbol": "META"
+            },
+            {
+              "symbol": "MSFT"
+            },
+            {
+              "symbol": "ORCL"
             }
           ]
         }
